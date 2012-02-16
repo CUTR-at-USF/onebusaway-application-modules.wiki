@@ -16,7 +16,10 @@ The OneBusAway application suite's primary function is to share real-time public
 
 ## Status
 
-The OneBusAway application suite is presently at **version 1.0.2**.
+You can find the latest releases here:
+
+* [Latest Stable Release](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/)
+* [Latest Development Release](http://developer.onebusaway.org/modules/onebusaway-application-modules/current-SNAPSHOT/)
 
 ## Demos
 
@@ -27,7 +30,7 @@ OneBusAway is used in a number of places:
 
 ## Download
 
-* [Latest Stable Release](http://developer.onebusaway.org/modules/onebusaway-application-modules/current-/downloads.html)
+* [Latest Stable Release](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/downloads.html)
 * [Latest Development Release](http://developer.onebusaway.org/modules/onebusaway-application-modules/current-SNAPSHOT/downloads.html)
 
 Looking for a quick-start?
