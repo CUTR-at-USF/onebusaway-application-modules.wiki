@@ -6,7 +6,18 @@ Links to the Git repository for the  `onebusaway-application-modules` project ar
 
 `https://github.com/OneBusAway/onebusaway-application-modules`
 
-For general instructions on importing the source into Eclipse, check out [Importing Souce Code Into Eclipse](https://github.com/OneBusAway/onebusaway/wiki/Importing-Source-Code-Into-Eclipse).
+For general instructions on importing the source into Eclipse, check out [Importing Souce Code Into Eclipse](https://github.com/OneBusAway/onebusaway/wiki/Importing-Source-Code-Into-Eclipse).  
+
+## Setting up the Webapps
+
+The application suite is actually a series of Java webapps.  For general instructions on setting up a webapp in Eclipse, see [Setting Up a Tomcat Server in Eclipse](https://github.com/OneBusAway/onebusaway/wiki/Setting-Up-a-Tomcat-Server-in-Eclipse).  At a minimum, you'll need to setup two webapps:
+
+1. A transit data webapp: it should include the `onebusaway-transit-data-federation-webapp` module
+2. A user-interface webapp: it can include any of the user-interface webapps:
+  * `onebusaway-webapp`
+  * `onebusaway-api-webapp`
+  * `onebusaway-sms-webapp`
+  * `onebusaway-phone-webapp`
 
 ## Building a Transit Data Bundle
 
