@@ -6,7 +6,7 @@ This document serves to describe the architecture with a high-level overview as 
 
 Consider the following diagram:
 
-![OneBusAway High-Level Architecture Diagram](Architecture.png)
+![OneBusAway High-Level Architecture Diagram](ArchitectureDiagram.png)
 
 IVR = interactive voice response = phone system
 
