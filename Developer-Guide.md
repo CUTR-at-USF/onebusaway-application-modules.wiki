@@ -1,4 +1,4 @@
-This quick start guide is designed to get you up and running with the OneBusAway application suite source code as quickly as possible.  For more general documentation on OneBusAway development, check out ... .
+This quick start guide is designed to get you up and running with the OneBusAway application suite source code as quickly as possible.  For more general documentation on OneBusAway development, including details about contributing changes, code-style, and other details, check out the [General Developer Guide](https://github.com/OneBusAway/onebusaway/wiki/Developer-Guide) .
 
 ## Getting the Source and Importing it into Eclipse
 
