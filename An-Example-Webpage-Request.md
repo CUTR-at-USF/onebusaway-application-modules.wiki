@@ -109,9 +109,9 @@ If we examine the JSP file, you'll find the standar mix of HTML and custom JSP t
 
 We are using three sets of taglibs:
 
-# `<jsp:tags />` - the JSP xml-specific taglibs
-# `<c:tags />` - the JSP Standard Tag Library
-# `<s:tags />` - the Struts taglibs
+1. `<jsp:tags />` - the JSP xml-specific taglibs
+2. `<c:tags />` - the JSP Standard Tag Library
+3. `<s:tags />` - the Struts taglibs
 
 The Struts tags are the most complex tags but also the most frequently used, so we will discuss them in detail.
 
