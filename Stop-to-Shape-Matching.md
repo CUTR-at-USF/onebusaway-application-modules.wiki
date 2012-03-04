@@ -9,14 +9,14 @@ When OneBusAway detects such a matching problem, it spits out an error message a
     #   locationOnShapeLat locationOnShapeLon distanceAlongShape distanceFromShape shapePointIndex
     #   ...
     47.62 -122.32 0 1_9320
-      47.620079966001924 -122.32915494936833 1145.11 688.00 11
+      47.620079966001924 -122.32915494936833 1145.11 688.00 11
     47.61 -122.33 1 1_940
       47.607038769281715 -122.33691959492059 3503.08 615.47 43
     47.61 -122.34 2 1_1920
-      47.61012527189429 -122.33966533081063 3102.73 28.75 40
-      ^ potential problem here ^
+      47.61012527189429 -122.33966533081063 3102.73 28.75 40
+      ^ potential problem here ^
     47.61 -122.34 3 1_280
-      47.61012527189429 -122.33966533081063 3102.73 28.75 40
+      47.61012527189429 -122.33966533081063 3102.73 28.75 40
 
     # shape points:
     47.6109478971 -122.340454014 2993.7063787125153
@@ -34,8 +34,8 @@ The first bunch of debug output lists the lat-lon location of each stop for the 
 Let's look at our example debug output again.  We started with stop 1_9320, found a point along the shape that's 1145 meters in and all looks good so far.  Same for the second stop 1_940 (3503 meters along the shape at this point).  But then we look at stop 1_1920 and we see that the distance along the shape is 3102.73 aka the bus moved backwards 400 meters!  Something is not right here.
 
 So what's going on?  As mentioned, it's usually one of two things:
-# The shape data is wrong
-# The stop data is wrong
+1. The shape data is wrong
+2. The stop data is wrong
 
 At this point, it's usually best to visualize what's going on and I even wrote a simple tool to help:
 
@@ -45,24 +45,24 @@ This is a little widget I put together for quickly plotting things on a map
 
 ‪For example, you can copy the following stop locations into the big text box in the upper right:‬
 
-47.62 -122.32 0 1_9320
-47.61 -122.33 1 1_940
-47.61 -122.34 2 1_1920
-47.61 -122.34 3 1_280
+    47.62 -122.32 0 1_9320
+    47.61 -122.33 1 1_940
+    47.61 -122.34 2 1_1920
+    47.61 -122.34 3 1_280
 
 And hit "Map" with "Points" selected, and it should plot the position of the four stops.  It will even show the stop id in a pop-up info-window if you click on a marker, which is handy for figuring out which markers corresponds to which stop.
 
 We can also visualize some shape data.  Copy the following points into the text box in the upper right:
 
-47.6109478971 -122.340454014 2993.7063787125153
-47.610786218 -122.340274078 3016.1819026690114
-47.6107186651 -122.340210924 3025.060900783843
-47.6102675258 -122.339781771 3084.654962867508
-47.6092280261 -122.338930918 3216.673362909483
-47.6082381679 -122.338061536 3344.5895835571296
-47.6072657033 -122.337131968 3473.233312506266
-47.6065280165 -122.336441622 3570.2230287296
+    47.6109478971 -122.340454014 2993.7063787125153
+    47.610786218 -122.340274078 3016.1819026690114
+    47.6107186651 -122.340210924 3025.060900783843
+    47.6102675258 -122.339781771 3084.654962867508
+    47.6092280261 -122.338930918 3216.673362909483
+    47.6082381679 -122.338061536 3344.5895835571296
+    47.6072657033 -122.337131968 3473.233312506266
+    47.6065280165 -122.336441622 3570.2230287296
 
 Copy that into the maps widget but this time select "Polyline" and hit "Map" and you should get a nice black line.  ‪So hopefully at this point, your map should show some stop locations and the shape data.
 
-Most importantly, hopefully you'll notice that one of the stops is nowhere near the shape!  That's a bad thing.
+Most importantly, hopefully you'll notice that one of the stops is nowhere near the shape!  That's a bad thing.  In fact, the stop location for stop 1_1920 turned out to be wrong in our GTFS data.
