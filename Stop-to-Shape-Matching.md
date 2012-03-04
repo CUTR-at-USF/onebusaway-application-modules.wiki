@@ -68,3 +68,20 @@ Copy that into the maps widget but this time select "Polyline" and hit "Map" and
 ![Stop to Shape Matching](StopToShapeMatching.png)
 
 Most importantly, hopefully you'll notice that one of the stops is nowhere near the shape!  That's a bad thing.  In fact, the stop location for stop 1_940 turned out to be wrong in our GTFS data.
+
+## Building a Bundle with Bad Shape Data
+
+Sometimes, you receive a GTFS feed from an agency with bad stop locations, bad shape data, or possibly both.  And sometimes, even after you've carefully explained the issues with the data to the agency, they still won't fix it.  In these situations, we provide a few options to tweak how OneBusAway handles shape data.
+
+The first is to specify the following command-line option to the OneBusAway bundle builder:
+
+    -P tripEntriesFactory.throwExceptionOnInvalidStopToShapeMappingException=false
+
+This will tell the bundle builder NOT to throw an exception when a stop-to-shape mapping problem is found.
+
+The second options tweak how matching works.  
+
+    -P distanceAlongShapeLibrary.localMinimumThreshold=50
+    -P distanceAlongShapeLibrary.maxDistanceFromStopToShapePoint=1000
+
+The `localMinimumThreshold` threshold controls the situation where there are potentially more than one good assignment for a stop to the stop's location along the shape.  Typically, complex shape geometry such as loops, double-backs and overlapping paths can make it tricky to determine just where the best location lies.  We will look for multiple potential assignments when the distance from the stop to the shape is less than the `localMinimumThreshold`, in meters.  So if you have a stop that's 45 meters from one part of the shape but actually needs to be snapped to a section of the shape that's 55 meters away, you might bump the `localMinimumThreshold` accordingly.  The `maxDistanceFromStopToShapePoint` threshold causes an exception to be thrown if the closest match of any kind from a stop to a shape is more than the specified threshold.
