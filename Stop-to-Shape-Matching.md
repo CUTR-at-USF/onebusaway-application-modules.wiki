@@ -65,4 +65,6 @@ We can also visualize some shape data.  Copy the following points into the text 
 
 Copy that into the maps widget but this time select "Polyline" and hit "Map" and you should get a nice black line.  ‪So hopefully at this point, your map should show some stop locations and the shape data.
 
-Most importantly, hopefully you'll notice that one of the stops is nowhere near the shape!  That's a bad thing.  In fact, the stop location for stop 1_1920 turned out to be wrong in our GTFS data.
+![Stop to Shape Matching](StopToShapeMatching.png)
+
+Most importantly, hopefully you'll notice that one of the stops is nowhere near the shape!  That's a bad thing.  In fact, the stop location for stop 1_940 turned out to be wrong in our GTFS data.
