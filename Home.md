@@ -2,17 +2,17 @@
 
 The OneBusAway application suite's primary function is to share real-time public transit information with riders across a variety of interfaces:
 
-  * OneBusAway Web - A variety of web interfaces to transit data
+  * [OneBusAway Web](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/features/web.html) - A variety of web interfaces to transit data
     * A standard web interface to transit data, including maps and stop pages with real-time info
     * A mobile-optimized version of the web interface for mobile browsers
     * A text-only version of the web interface for more-basic mobile browsers
-  * OneBusAway REST API - A RESTful web-service that can be used to quickly write applications built on top of transit data. This API powers:
+  * [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) - A RESTful web-service that can be used to quickly write applications built on top of transit data. This API powers:
     * The [iPhone application](https://github.com/OneBusAway/onebusaway-iphone/wiki)
     * The [OneBusAway Android application](https://code.google.com/p/seattle-bus-bot/)
     * The [OneBusAway Windows Phone 7 application](https://onebusawaywp7.codeplex.com/)
-  * OneBusAway Phone - A Interactive Voice Response (IVR) phone application for accessing real-time transit information
-  * OneBusAway SMS - An SMS service for accessing real-time transit information
-  * OneBusAway Sign Mode - A interface mode optimized for large public displays
+  * [OneBusAway Phone](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/features/phone-and-sms.html) - A Interactive Voice Response (IVR) phone application for accessing real-time transit information
+  * [OneBusAway SMS](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/features/phone-and-sms.html) - An SMS service for accessing real-time transit information
+  * [OneBusAway Sign Mode](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/features/sign-mode.html) - A interface mode optimized for large public displays
 
 ## Quick-Start
 
