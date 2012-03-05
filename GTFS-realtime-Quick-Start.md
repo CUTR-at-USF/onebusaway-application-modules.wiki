@@ -37,5 +37,36 @@ This specifies that GTFS-realtime alerts and trip-updates should be pulled from 
 http://localhost:8080/api/where/agencies-with-coverage.xml?key=TEST
 
 ~~~
+<response>
+  <version>2</version>
+  <code>200</code>
+  <currentTime>1330944784228</currentTime>
+  <text>OK</text>
+  <data class="listWithReferences">
+    <references>
+      <agencies>
+        <agency>
+          <id>BART</id>
+          <name>Bay Area Rapid Transit</name>
+          <url>http://www.bart.gov</url>
+          <timezone>America/Los_Angeles</timezone>
+          <privateService>false</privateService>
+        </agency>
+        ...
+      </agencies>
+    </references>
+    <list>
+      <agencyWithCoverage>
+        <agencyId>BART</agencyId>
+        <lat>37.78813431035</lat>
+        <lon>-122.1847165965</lon>
+        <latSpan>0.46160005649999647</latSpan>
+        <lonSpan>0.5687281550000023</lonSpan>
+      </agencyWithCoverage>
+      ...
+    </list>
+    <limitExceeded>false</limitExceeded>
+  </data>
+</response>
 
 ~~~
