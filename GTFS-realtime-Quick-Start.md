@@ -34,85 +34,6 @@ java -jar onebusaway-quickstart-assembly.war \
 
 This specifies that GTFS-realtime alerts and trip-updates should be pulled from the BART GTFS-realtime feeds.  If everything goes well, you can now start making calls to the [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html).  Here are a few examples:
 
-### Agencies With Coverage
-
-Retrieve the set of agencies and the geographic extents using the [agencies-with-coverage](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/methods/agencies-with-coverage.html) method:
-
-[http://localhost:8080/api/where/agencies-with-coverage.xml?key=TEST](http://localhost:8080/api/where/agencies-with-coverage.xml?key=TEST)
-
-~~~
-<response>
-  <version>2</version>
-  <code>200</code>
-  <currentTime>1330944784228</currentTime>
-  <text>OK</text>
-  <data class="listWithReferences">
-    <references>
-      <agencies>
-        <agency>
-          <id>BART</id>
-          <name>Bay Area Rapid Transit</name>
-          <url>http://www.bart.gov</url>
-          <timezone>America/Los_Angeles</timezone>
-          <privateService>false</privateService>
-        </agency>
-        ...
-      </agencies>
-    </references>
-    <list>
-      <agencyWithCoverage>
-        <agencyId>BART</agencyId>
-        <lat>37.78813431035</lat>
-        <lon>-122.1847165965</lon>
-        <latSpan>0.46160005649999647</latSpan>
-        <lonSpan>0.5687281550000023</lonSpan>
-      </agencyWithCoverage>
-      ...
-    </list>
-    <limitExceeded>false</limitExceeded>
-  </data>
-</response>
-~~~
-
-### Routes For Agency
-
-Retrieve the set of routes associated with a particular agency using the [routes-for-agency](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/methods/routes-for-agency.html) method:
-
-[http://localhost:8080/api/where/routes-for-agency/BART.xml?key=TEST](http://localhost:8080/api/where/routes-for-agency/BART.xml?key=TEST)
-
-~~~
-<?xml version="1.0"?>
-<response>
-  <version>2</version>
-  <code>200</code>
-  <currentTime>1330944967504</currentTime>
-  <text>OK</text>
-  <data class="listWithReferences">
-    <references>...</references>
-    <list>
-      <route>
-        <id>BART_08</id>
-        <longName>MILLBRAE-DALY CITY TO RICHMOND</longName>
-        <type>1</type>
-        <url>http://www.bart.gov/schedules/bylineresults.aspx?route=8</url>
-        <color>ff0000</color>
-        <agencyId>BART</agencyId>
-      </route>
-      <route>
-        <id>BART_07</id>
-        <longName>RICHMOND TO DALY CITY-MILLBRAE</longName>
-        <type>1</type>
-        <url>http://www.bart.gov/schedules/bylineresults.aspx?route=7</url>
-        <color>ff0000</color>
-        <agencyId>BART</agencyId>
-      </route>
-      ...
-    </list>
-    <limitExceeded>false</limitExceeded>
-  </data>
-</response>
-~~~
-
 ### Stops for Location
 
 Retrieve the set of stops near a location using the [stops-for-location](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/methods/stops-for-location.html) method:
@@ -159,6 +80,54 @@ Retrieve the set of stops near a location using the [stops-for-location](http://
     </list>
     <limitExceeded>false</limitExceeded>
     <outOfRange>false</outOfRange>
+  </data>
+</response>
+~~~
+
+### Arrivals and Departures for Stop
+
+Retrieve the set of real-time arrivals and departures at a particular stop using the [arrivals-and-departures-for-stop](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/methods/arrival-and-departure-for-stop.html) method:
+
+
+[http://localhost:8080/api/where/arrivals-and-departures-for-stop/BART_POWL.xml?key=TEST](http://localhost:8080/api/where/arrivals-and-departures-for-stop/BART_POWL.xml?key=TEST)
+
+~~~
+
+<?xml version="1.0"?>
+<response>
+  <version>2</version>
+  <code>200</code>
+  <currentTime>1330945364170</currentTime>
+  <text>OK</text>
+  <data class="entryWithReferences">
+    <references>
+      ...
+      <situations>
+        <situation>
+          <id>BART_BSA_94422</id>
+          <creationTime>1330899176218</creationTime>
+          <reason>MAINTENANCE</reason>
+          <allAffects>
+            <affects>
+              <agencyId>BART</agencyId>
+            </affects>
+          </allAffects>
+          <consequences>
+            <consequence>
+              <condition>significant_delays</condition>
+            </consequence>
+          </consequences>
+        </situation>
+      </situations>
+    </references>
+    <entry class="stopWithArrivalsAndDepartures">
+      <stopId>BART_POWL</stopId>
+      <arrivalsAndDepartures/>
+      <nearbyStopIds/>
+      <situationIds>
+        <string>BART_BSA_94422</string>
+      </situationIds>
+    </entry>
   </data>
 </response>
 ~~~
