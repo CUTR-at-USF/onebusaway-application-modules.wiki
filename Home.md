@@ -14,6 +14,12 @@ The OneBusAway application suite's primary function is to share real-time public
   * OneBusAway SMS - An SMS service for accessing real-time transit information
   * OneBusAway Sign Mode - A interface mode optimized for large public displays
 
+## Quick-Start
+
+We provide a Quick-Start bundle designed to get you up and running quickly with OneBusAway:
+
+* [Quick-Start Guide](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/guides/quickstart-guide.html)
+
 ## Status
 
 You can find the latest releases here:
@@ -32,10 +38,6 @@ OneBusAway is used in a number of places:
 
 * [Latest Stable Release](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/downloads.html)
 * [Latest Development Release](http://developer.onebusaway.org/modules/onebusaway-application-modules/current-SNAPSHOT/downloads.html)
-
-Looking for a quick-start?
-
-* [Check out the Quick-Start Guide](http://developer.onebusaway.org/modules/onebusaway-quickstart/current/)
 
 ## Code Repository
 
