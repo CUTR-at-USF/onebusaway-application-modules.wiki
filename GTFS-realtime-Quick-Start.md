@@ -34,7 +34,11 @@ java -jar onebusaway-quickstart-assembly.war \
 
 This specifies that GTFS-realtime alerts and trip-updates should be pulled from the BART GTFS-realtime feeds.  If everything goes well, you can now start making calls to the [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html).  Here are a few examples:
 
-http://localhost:8080/api/where/agencies-with-coverage.xml?key=TEST
+### Agencies With Coverage
+
+Retrieve the set of agencies and the geographic extents using the [agencies-with-coverage](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/methods/agencies-with-coverage.html) method:
+
+[http://localhost:8080/api/where/agencies-with-coverage.xml?key=TEST](http://localhost:8080/api/where/agencies-with-coverage.xml?key=TEST)
 
 ~~~
 <response>
@@ -68,5 +72,43 @@ http://localhost:8080/api/where/agencies-with-coverage.xml?key=TEST
     <limitExceeded>false</limitExceeded>
   </data>
 </response>
+~~~
+
+### Routes For Agency
+
+Retrieve the set of routes associated with a particular agency using the [routes-for-agency](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/methods/routes-for-agency.html) method:
+
+[http://localhost:8080/api/where/routes-for-agency/BART.xml?key=TEST](http://localhost:8080/api/where/routes-for-agency/BART.xml?key=TEST)
 
 ~~~
+<?xml version="1.0"?>
+<response>
+  <version>2</version>
+  <code>200</code>
+  <currentTime>1330944967504</currentTime>
+  <text>OK</text>
+  <data class="listWithReferences">
+    <references>...</references>
+    <list>
+      <route>
+        <id>BART_08</id>
+        <longName>MILLBRAE-DALY CITY TO RICHMOND</longName>
+        <type>1</type>
+        <url>http://www.bart.gov/schedules/bylineresults.aspx?route=8</url>
+        <color>ff0000</color>
+        <agencyId>BART</agencyId>
+      </route>
+      <route>
+        <id>BART_07</id>
+        <longName>RICHMOND TO DALY CITY-MILLBRAE</longName>
+        <type>1</type>
+        <url>http://www.bart.gov/schedules/bylineresults.aspx?route=7</url>
+        <color>ff0000</color>
+        <agencyId>BART</agencyId>
+      </route>
+      ...
+    </list>
+    <limitExceeded>false</limitExceeded>
+  </data>
+</response>
+~~~ 
