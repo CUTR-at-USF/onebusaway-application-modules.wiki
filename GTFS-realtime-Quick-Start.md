@@ -1,1 +1,41 @@
-Here we go
+The OneBusAway application suite makes it easy to integrate [GTFS](https://developers.google.com/transit/gtfs/) and [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) data into a unified bundle that can power webapps, mobile apps through a REST API, SMS and phone interface, and large displays.  In this tutorial, we'll show you how you can be up and running in five minutes with your data and OneBusAway.
+
+## Getting the Quick-Start Bundle
+
+The first step is to download the latest Quick-Start bundle.  Check out the current Quick-Start Bundle page:
+
+[Quick-Start Bundle](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/guides/quickstart-guide.html)
+
+and download a bundle.  If you are just interested in using the [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) to power a mobile app, download the API-only bundle.  If you are interested in using all the features of OneBusAway, download the full bundle.  In our example, we'll use the API-only webapp.
+
+## Getting the Data
+
+To run the quick-start, you will need both a [GTFS](https://developers.google.com/transit/gtfs/) feed and a [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) feed.  For our quick-start, we'll use [BART's GTFS feed](http://www.bart.gov/schedules/developers/gtfs.aspx) and [BART's GTFS-realtime feed](http://www.bart.gov/schedules/developers/gtfs-realtime.aspx).
+
+## Building the Bundle
+
+To build the bundle, run the following:
+
+~~~
+java -jar onebusaway-quickstart-assembly.war -build path/to/gtfs.zip path/to/created-transit-bundle
+~~~
+
+## Running the Application Suite
+
+To run the application suite:
+
+~~~
+java -jar onebusaway-quickstart-assembly.war \
+ -webapp \
+ -gtfsRealtimeAlertsUrl=http://www.bart.gov/dev/gtrtfs/alerts.aspx \
+ -gtfsRealtimeTripUpdatesUrl=http://www.bart.gov/dev/gtrtfs/tripupdate.aspx \
+ path/to/created-transit-bundle
+~~~
+
+This specifies that GTFS-realtime alerts and trip-updates should be pulled from the BART GTFS-realtime feeds.  If everything goes well, you can now start making calls to the [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html).  Here are a few examples:
+
+http://localhost:8080/api/where/agencies-with-coverage.xml?key=TEST
+
+~~~
+
+~~~
