@@ -111,4 +111,54 @@ Retrieve the set of routes associated with a particular agency using the [routes
     <limitExceeded>false</limitExceeded>
   </data>
 </response>
-~~~ 
+~~~
+
+### Stops for Location
+
+Retrieve the set of stops near a location using the [stops-for-location](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/methods/stops-for-location.html) method:
+
+[http://localhost:8080/api/where/stops-for-location.xml?key=TEST&lat=37.785045&lon=-122.407049](http://localhost:8080/api/where/stops-for-location.xml?key=TEST&lat=37.785045&lon=-122.407049)
+
+~~~
+
+<?xml version="1.0"?>
+<response>
+  <version>2</version>
+  <code>200</code>
+  <currentTime>1330945230362</currentTime>
+  <text>OK</text>
+  <data class="listWithRangeAndReferences">
+    <references>...</references>
+    <list>
+      <stop>
+        <id>BART_MONT</id>
+        <lat>37.7893359611</lat>
+        <lon>-122.401485489</lon>
+        <name>Montgomery St. BART</name>
+        <code>MONT</code>
+        <locationType>0</locationType>
+        <routeIds>
+          <string>BART_12</string>
+          <string>BART_06</string>
+          ...
+        </routeIds>
+      </stop>
+      <stop>
+        <id>BART_POWL</id>
+        <lat>37.7849710021</lat>
+        <lon>-122.407012285</lon>
+        <name>Powell St. BART</name>
+        <code>POWL</code>
+        <locationType>0</locationType>
+        <routeIds>
+          <string>BART_12</string>
+          <string>BART_06</string>
+          ...
+        </routeIds>
+      </stop>
+    </list>
+    <limitExceeded>false</limitExceeded>
+    <outOfRange>false</outOfRange>
+  </data>
+</response>
+~~~
