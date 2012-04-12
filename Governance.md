@@ -52,3 +52,9 @@ OneBusAway uses a standard "major.minor.revision" versioning scheme.  Here are s
 * **Major** - Increment this for major changes in functionality or architecture that indicate not only a break with backwards compatibility but a major milestone in the project.  Used rarely
 * **Minor** - Increment this for changes that break backwards-compatibility for existing users (eg. change an external API or the transit data bundle format).
 * **Revision** - Bug fixes or small changes that add functionality without breaking backwards-compatibility for existing users.
+
+Through this scheme, we can provide more transparency about how much impact a new release will have on users.
+
+## Release Notes
+
+It's also critical to provide detailed release notes outlining what has changed in a given release.
