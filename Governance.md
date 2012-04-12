@@ -24,7 +24,7 @@ There may be times when consensus cannot be reached on an issue.  In these situa
 
 Most communication about development of OneBusAway should take place on the OneBusAway Developer Mailing List:
 
-https://groups.google.com/group/gtfs-developers
+[https://groups.google.com/group/gtfs-developers](https://groups.google.com/group/gtfs-developers)
 
 It's a good idea to have most discussions about OneBusAway on the list, even when the discussion is between just two developers, because it makes the decision making process more transparent and provides an archive for developers in the future.
 
