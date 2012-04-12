@@ -52,6 +52,7 @@ To create a local copy of the repository, use the following command:
 
  * [General Developers Guide](https://github.com/OneBusAway/onebusaway/wiki/Developer-Guide) - general code conventions, how to submit patches, etc
  * [[OneBusAway Application Suite Developer Guide|Developer Guide]] - specific developer guide for the OneBusAway application suite
+ * [[Project Governance|Governance]] - guide to project governance
  * Mailing lists:
      - [Developer discussion list](https://groups.google.com/group/onebusaway-developers)
      - [User discussion list](https://groups.google.com/group/onebusaway-users)
