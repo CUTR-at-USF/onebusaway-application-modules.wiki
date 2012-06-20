@@ -38,7 +38,7 @@ If you do choose a different database, note:
   * Make sure the JDBC adapter jar for your database is on your classpath and that you've set the appropriate Hibernate dialect.
   * See [Database Setup and Configuration Guide](Database-Guide) for more details.
 
-### Setting up a Tomcat server in Eclipse
+## Setting up a Tomcat server in Eclipse
 
 See the [Setting Up A Tomcat Server In Eclipse setup guide](https://github.com/OneBusAway/onebusaway/wiki/Setting-Up-a-Tomcat-Server-in-Eclipse).  You will need one server instance called `onebusaway` and it will need the following webapp modules:
 
@@ -46,23 +46,21 @@ See the [Setting Up A Tomcat Server In Eclipse setup guide](https://github.com/O
   * `onebusaway-api-webapp`
   * `onebusaway-webapp`
 
-= Configuring onebusaway-transit-data-federation-webapp =
+## Configuring onebusaway-transit-data-federation-webapp
 
 You'll need to create the following file:
 
-{{{
-onebusaway-transit-data-federation-webapp/src/main/resources/data-sources.xml
-}}}
+    onebusaway-transit-data-federation-webapp/src/main/resources/data-sources.xml
 
 Here is an example file to get you started:
-{{{
-<?xml version="1.0" encoding="UTF-8"?>
-<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:context="http://www.springframework.org/schema/context"
     xsi:schemaLocation="
         http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-3.0.xsd
         http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-3.0.xsd">
-
+    
     <!-- Database Connection Configuration -->
     <bean id="dataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource">
         <property name="driverClassName" value="org.hsqldb.jdbcDriver" />
@@ -94,24 +92,19 @@ Here is an example file to get you started:
             </props>
         </property>
     </bean>
+    </beans>
 
-</beans>
-}}}
-
-= Configuring onebusaway-api-webapp =
+## Configuring onebusaway-api-webapp
 
 You'll need to create the following file:
 
-{{{
-onebusaway-api-webapp/src/main/resources/data-sources.xml
-}}}
+    onebusaway-api-webapp/src/main/resources/data-sources.xml
 
 
 Here is an example file to get you started:
 
-{{{
-<?xml version="1.0" encoding="UTF-8"?>
-<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    <?xml version="1.0" encoding="UTF-8"?>
+    <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:context="http://www.springframework.org/schema/context"
     xsi:schemaLocation="
         http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-3.0.xsd
@@ -140,24 +133,18 @@ Here is an example file to get you started:
     </bean>
 
     <bean id="serviceArea" class="org.onebusaway.presentation.impl.DefaultServiceAreaServiceImpl" />
+    </beans>
 
-</beans>
-}}}
-
-
-= Configuring onebusaway-webapp =
+## Configuring onebusaway-webapp
 
 You'll need to create the following file:
 
-{{{
-onebusaway-webapp/src/main/resources/data-sources.xml
-}}}
+    onebusaway-webapp/src/main/resources/data-sources.xml
 
 Here is an example file to get you started:
 
-{{{
-<?xml version="1.0" encoding="UTF-8"?>
-<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    <?xml version="1.0" encoding="UTF-8"?>
+    <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:context="http://www.springframework.org/schema/context"
     xsi:schemaLocation="
         http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-3.0.xsd
@@ -186,17 +173,15 @@ Here is an example file to get you started:
     </bean>
 
     <bean id="serviceArea" class="org.onebusaway.presentation.impl.DefaultServiceAreaServiceImpl" />
-
-</beans>
-}}}
+    </beans>
 
 Notes:
   * Update the `dataSource` definitions to point to the database of your choice.
   * Make sure the port number and url in the `transitDataService` definition matches your Tomcat setup.
 
-= Running Tomcat =
+## Running Tomcat
 
-Hopefully you've now got a Tomcat instance called `onebusaway` that includes the following two webapp modules:
+Hopefully you've now got a Tomcat instance called `onebusaway` that includes the following three webapp modules:
 
   * `onebusaway-transit-data-federation-webapp`
   * `onebusaway-api-webapp`
@@ -204,4 +189,4 @@ Hopefully you've now got a Tomcat instance called `onebusaway` that includes the
 
 Start up the Tomcat instance within Eclispe and browse to:
 
-http://localhost:8080/onebusaway-webapp/
+    http://localhost:8080/onebusaway-webapp/
