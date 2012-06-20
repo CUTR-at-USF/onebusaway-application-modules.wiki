@@ -21,30 +21,26 @@ The application suite is actually a series of Java webapps.  For general instruc
 
 ## Building a Transit Data Bundle
 
-A transit data bundle collects all the transit data that is needed to power !OneBusAway, bundle into a series of files and optimized data structures.
+A transit data bundle collects all the transit data that is needed to power OneBusAway, bundle into a series of files and optimized data structures.
 
 At a minimum, you need a GTFS feed of static schedule data for your target transit agency.  You can quickly build a bundle with the following command:
 
-{{{
-org.onebusaway.transit_data_federation.bundle.FederatedTransitDataBundleCreatorMain
- /path/to/your/GTFS.zip
- /path/to/your/transit_data_bundle
-}}}
+    org.onebusaway.transit_data_federation.bundle.FederatedTransitDataBundleCreatorMain /path/to/your/GTFS.zip /path/to/your/transit_data_bundle
 
 See the [AdminTransitDataBundle general guide for creating a transit data bundle].
 
-= Choosing a Database =
+### Choosing a Database
 
-By default, !OneBusAway supports an embedded HSQLDB instance for building transit data bundles and persisting user data.  However, you may wish to use a more full-featured database for managing your persistent application data.
+By default, OneBusAway supports an embedded HSQLDB instance for building transit data bundles and persisting user data.  However, you may wish to use a more full-featured database for managing your persistent application data.
 
 If you do choose a different database, note:
 
   * Make sure the JDBC adapter jar for your database is on your classpath and that you've set the appropriate Hibernate dialect.
-  * See [DatabaseSetupAndConfiguration database setup and configuration] for more details.
+  * See [Database Setup and Configuration Guide](Database-Guide) for more details.
 
-= Setting up a Tomcat server in Eclipse =
+### Setting up a Tomcat server in Eclipse
 
-See the [SettingUpATomcatServerInEclipse Tomcat+Eclipse setup guide].  You will need one server instance called `onebusaway` and it will need the following webapp modules:
+See the [Setting Up A Tomcat Server In Eclipse setup guide](https://github.com/OneBusAway/onebusaway/wiki/Setting-Up-a-Tomcat-Server-in-Eclipse).  You will need one server instance called `onebusaway` and it will need the following webapp modules:
 
   * `onebusaway-transit-data-federation-webapp`
   * `onebusaway-api-webapp`
