@@ -29,7 +29,7 @@ At a minimum, you need a GTFS feed of static schedule data for your target trans
 
 See the [AdminTransitDataBundle general guide for creating a transit data bundle].
 
-### Choosing a Database
+## Choosing a Database
 
 By default, OneBusAway supports an embedded HSQLDB instance for building transit data bundles and persisting user data.  However, you may wish to use a more full-featured database for managing your persistent application data.
 
