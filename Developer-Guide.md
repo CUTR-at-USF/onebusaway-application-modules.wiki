@@ -29,7 +29,7 @@ At a minimum, you need a GTFS feed of static schedule data for your target trans
 
 If you get a "InvalidStopToShapeMappingException" during graph building, there are likely issues with your GTFS data.  See the [Stop to Shape Matching page] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/Stop-to-Shape-Matching) for help.
 
-See the [AdminTransitDataBundle general guide for creating a transit data bundle].
+See the [Transit Data Bundle Guide] (http://developer.onebusaway.org/modules/onebusaway-application-modules/1.0.7/guides/transit-data-bundle-guide.html) for further details on bundle building.
 
 ## Choosing a Database
 
