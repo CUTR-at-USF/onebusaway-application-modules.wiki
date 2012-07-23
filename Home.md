@@ -18,7 +18,7 @@ The OneBusAway application suite's primary function is to share real-time public
 
 We provide a Quick-Start bundle designed to get you up and running quickly with OneBusAway:
 
-* [Quick-Start Guide](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/guides/quickstart-guide.html)
+* [Quick-Start Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start)
 
 ## Status
 
