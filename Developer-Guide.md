@@ -134,7 +134,7 @@ Here is an example file to get you started:
         <property name="postalCode" value="10013" />
     </bean>
 
-    <!-- Allows the TEST key for OBA API testing -->
+    <!-- Allows the TEST key for OBA API testing.  Should be removed in production -->
     <bean class="org.onebusaway.users.impl.CreateApiKeyAction">
         <property name="key" value="TEST"/>
     </bean>
