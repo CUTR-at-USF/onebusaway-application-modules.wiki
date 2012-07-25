@@ -192,3 +192,7 @@ Hopefully you've now got a Tomcat instance called `onebusaway` that includes the
 Start up the Tomcat instance within Eclispe and browse to:
 
     http://localhost:8080/onebusaway-webapp/
+
+## Troubleshooting
+
+Have problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
