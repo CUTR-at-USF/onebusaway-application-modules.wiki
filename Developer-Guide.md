@@ -134,7 +134,11 @@ Here is an example file to get you started:
         <property name="postalCode" value="10013" />
     </bean>
 
-    <bean id="serviceArea" class="org.onebusaway.presentation.impl.DefaultServiceAreaServiceImpl" />
+    <!-- Allows the TEST key for OBA API testing -->
+    <bean class="org.onebusaway.users.impl.CreateApiKeyAction">
+        <property name="key" value="TEST"/>
+    </bean>
+
     </beans>
 
 ## Configuring onebusaway-webapp
@@ -173,8 +177,7 @@ Here is an example file to get you started:
         <property name="state" value="NY" />
         <property name="postalCode" value="10013" />
     </bean>
-
-    <bean id="serviceArea" class="org.onebusaway.presentation.impl.DefaultServiceAreaServiceImpl" />
+    
     </beans>
 
 Notes:
