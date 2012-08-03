@@ -6,7 +6,7 @@ In this tutorial, we'll show you how you can be up and running in five minutes w
 
 You must have Java installed to use OBA.  Please install [Java SE JDK 1.6 (i.e., Java 6)](http://www.oracle.com/technetwork/java/javase/downloads/index.html), since other versions of Java (1.5, 1.7) seem to have problems with annotations used in OBA.
 
-## Getting Started
+## Downloading Files You'll Need
 
 ### Downloading the OneBusAway Quick-Start Java Application
 
