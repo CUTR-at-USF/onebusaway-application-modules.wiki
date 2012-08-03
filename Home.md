@@ -10,8 +10,8 @@ The OneBusAway application suite's primary function is to share real-time public
     * The [iPhone application](https://github.com/OneBusAway/onebusaway-iphone/wiki)
     * The [OneBusAway Android application](https://code.google.com/p/seattle-bus-bot/)
     * The [OneBusAway Windows Phone 7 application](https://onebusawaywp7.codeplex.com/)
-  * [OneBusAway Phone](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/features/phone-and-sms.html) - A Interactive Voice Response (IVR) phone application for accessing real-time transit information
-  * [OneBusAway SMS](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/features/phone-and-sms.html) - An SMS service for accessing real-time transit information
+  * [OneBusAway Phone](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS) - A Interactive Voice Response (IVR) phone application for accessing real-time transit information
+  * [OneBusAway SMS](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS) - An SMS service for accessing real-time transit information
   * [OneBusAway Sign Mode](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/features/sign-mode.html) - A interface mode optimized for large public displays
 
 ## Quick-Start
