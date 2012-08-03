@@ -22,7 +22,18 @@ To run the quick-start, you will need both a [GTFS](https://developers.google.co
 
 For our quick-start, we'll use [BART's GTFS feed](http://www.bart.gov/schedules/developers/gtfs.aspx) and [BART's GTFS-realtime feed](http://www.bart.gov/schedules/developers/gtfs-realtime.aspx).
 
-## Building the Bundle
+## Let's Go!
+
+Running OneBusAway is a two-step process:
+
+* Build a transit data bundle: raw transit data is processed into an optimized bundle, geared for fast access.
+* Run the OneBusAway webapp: actually start the OneBusAway web applications, using the transit data bundle.
+
+You can perform these two steps either using our simple GUI configuration tool or from the command-line.
+
+### Using the GUI
+
+### Using the Command-Line
 
 To build the bundle, run the following:
 
@@ -30,7 +41,7 @@ To build the bundle, run the following:
 java -jar onebusaway-quickstart-assembly.war -build path/to/gtfs.zip path/to/created-transit-bundle
 ~~~
 
-## Running the Application Suite
+### Running the Application Suite
 
 To run the application suite:
 
@@ -43,6 +54,8 @@ java -jar onebusaway-quickstart-assembly.war \
 ~~~
 
 This specifies that GTFS-realtime alerts and trip-updates should be pulled from the BART GTFS-realtime feeds.  If everything goes well, you can now start making calls to the [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html).  Here are a few examples:
+
+## Testing the API
 
 ### Stops for Location
 
