@@ -16,9 +16,9 @@ The first step is to download the latest OneBusAway Quick-Start Java Application
 
 In our example, we'll use the API-only webapp.
 
-### Getting the Data
+### Getting Transit Data
 
-To run the quick-start, you will need both a [GTFS](https://developers.google.com/transit/gtfs/) feed and a [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) feed.  
+To run the quick-start, you will need both a [GTFS](https://developers.google.com/transit/gtfs/) feed and a [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) feed from a transit system.  
 
 For our quick-start, we'll use [BART's GTFS feed](http://www.bart.gov/schedules/developers/gtfs.aspx) and [BART's GTFS-realtime feed](http://www.bart.gov/schedules/developers/gtfs-realtime.aspx).
 
