@@ -6,13 +6,13 @@ In this tutorial, we'll show you how you can be up and running in five minutes w
 
 You must have Java installed to use OBA.  Please install [Java SE JDK 1.6 (i.e., Java 6)](http://www.oracle.com/technetwork/java/javase/downloads/index.html), since other versions of Java (1.5, 1.7) seem to have problems with annotations used in OBA.
 
-## Getting the Quick-Start Bundle
+## Getting the OneBusAway Quick-Start Java Application
 
-The first step is to download the latest Quick-Start bundle.  Check out the current Quick-Start Bundle page:
+The first step is to download the latest OneBusAway Quick-Start Java Application.  Pick a bundle based on what features you are interested in:
+* The full webapp (includes the [REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) and the [web interfaces](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/features/web.html)) - [onebusaway-quickstart-assembly-webapp.war](http://nexus.onebusaway.org/service/local/artifact/maven/content?r=public&g=org.onebusaway&a=onebusaway-quickstart-assembly&c=webapp&e=war&v=1.0.7)
+* The API-only webapp (no web user interface, just the [REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html)) - [onebusaway-quickstart-assembly-api-webapp.war](http://nexus.onebusaway.org/service/local/artifact/maven/content?r=public&g=org.onebusaway&a=onebusaway-quickstart-assembly&c=api-webapp&e=war&v=1.0.7)
 
-[Quick-Start Bundle](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/guides/quickstart-guide.html)
-
-and download a bundle.  If you are just interested in using the [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) to power a mobile app, download the API-only bundle.  If you are interested in using all the features of OneBusAway, download the full bundle.  In our example, we'll use the API-only webapp.
+In our example, we'll use the API-only webapp.
 
 ## Getting the Data
 
