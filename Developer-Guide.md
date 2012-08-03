@@ -29,7 +29,7 @@ At a minimum, you need a GTFS feed of static schedule data for your target trans
 
 If you get a "InvalidStopToShapeMappingException" during graph building, there are likely issues with your GTFS data.  See the [Stop to Shape Matching page] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/Stop-to-Shape-Matching) for help.
 
-See the [Transit Data Bundle Guide] (http://developer.onebusaway.org/modules/onebusaway-application-modules/1.0.7/guides/transit-data-bundle-guide.html) for further details on bundle building.
+See the [Transit Data Bundle Guide] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/Transit-Data-Bundle-Guide) for further details on bundle building.
 
 ## Choosing a Database
 
@@ -199,6 +199,7 @@ Start up the Tomcat instance within Eclispe and browse to:
 ## What's Next?
 
 Check out the following additional developer resources:
+* [Transit Data Bundle Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Transit-Data-Bundle-Guide) - More information about building a transit data bundle from static GTFS data.
 * [Real-time Data Configuration page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Real-Time-Data-Configuration-Guide) - Information about what real-time formats that OneBusAway supports, as well as how to configure OneBusAway to use these formats.
 * [API Webapp Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/API-Webapp-Configuration-Guide) - More information on how to set up the OneBusAway REST API webapp.
 * [Phone IVR Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Phone-Service-Configuration-Guide) - More information on how to configure the OneBusAway Phone webapp that uses an interactive-voice-response (IVR) interface.
