@@ -2,7 +2,7 @@
 
 The OneBusAway application suite's primary function is to share real-time public transit information with riders across a variety of interfaces:
 
-  * [OneBusAway Web](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/features/web.html) - A variety of web interfaces to transit data
+  * [OneBusAway Web](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Web) - A variety of web interfaces to transit data
     * A standard web interface to transit data, including maps and stop pages with real-time info
     * A mobile-optimized version of the web interface for mobile browsers
     * A text-only version of the web interface for more-basic mobile browsers
