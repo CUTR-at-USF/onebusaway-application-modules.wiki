@@ -11,7 +11,7 @@ You must have Java installed to use OBA.  Please install [Java SE JDK 1.6 (i.e.,
 ### Downloading the OneBusAway Quick-Start Java Application
 
 The first step is to download the latest OneBusAway Quick-Start Java Application.  Pick an application based on what features you are interested in:
-* The full webapp (includes the [REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) and the [web interfaces](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/features/web.html)) - [onebusaway-quickstart-assembly-webapp.war](http://nexus.onebusaway.org/service/local/artifact/maven/content?r=public&g=org.onebusaway&a=onebusaway-quickstart-assembly&c=webapp&e=war&v=1.0.7)
+* The full webapp (includes the [REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) and the [web interfaces](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Web)) - [onebusaway-quickstart-assembly-webapp.war](http://nexus.onebusaway.org/service/local/artifact/maven/content?r=public&g=org.onebusaway&a=onebusaway-quickstart-assembly&c=webapp&e=war&v=1.0.7)
 * The API-only webapp (no web user interface, just the [REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html)) - [onebusaway-quickstart-assembly-api-webapp.war](http://nexus.onebusaway.org/service/local/artifact/maven/content?r=public&g=org.onebusaway&a=onebusaway-quickstart-assembly&c=api-webapp&e=war&v=1.0.7)
 
 In our example, we'll use the API-only webapp.
@@ -166,7 +166,7 @@ Retrieve the set of real-time arrivals and departures at a particular stop using
 
 ## Testing the webapp
 
-If you deployed the full OneBusAway webapp Java application that contains the web user interface, you can open your browser to the below URL to see the interface:
+If you deployed the full OneBusAway webapp Java application that contains the [web user interfaces](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Web), you can open your browser to the below URL to see the interface:
 ~~~
 http://localhost:8080/
 ~~~
