@@ -1,5 +1,9 @@
 The OneBusAway application suite makes it easy to integrate [GTFS](https://developers.google.com/transit/gtfs/) and [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) data into a unified bundle that can power webapps, mobile apps through a REST API, SMS and phone interface, and large displays.  In this tutorial, we'll show you how you can be up and running in five minutes with your data and OneBusAway.
 
+## Installing Java
+
+You must have Java installed to use OBA.  Please install JDK 1.6 (i.e., Java 6), since other versions of Java (1.5, 1.7) seem to have problems with annotations used in OBA.
+
 ## Getting the Quick-Start Bundle
 
 The first step is to download the latest Quick-Start bundle.  Check out the current Quick-Start Bundle page:
