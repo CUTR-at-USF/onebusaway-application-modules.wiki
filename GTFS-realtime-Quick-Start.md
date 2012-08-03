@@ -183,4 +183,4 @@ Also, check out the main [OneBusAway Troubleshooting page](https://github.com/On
 
 If you want to get your hands dirty with the code, head over to the [OBA Developer Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) for a tutorial on deploying the web applications discussed here from the source code using Eclipse.
 
-Also, check out the [other real-time transit data formats](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/guides/realtime-configuration-guide.html) that OneBusAway supports.
+Also, check out the [other real-time transit data formats](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Real-Time-Data-Configuration-Guide) that OneBusAway supports.
