@@ -180,6 +180,11 @@ Here is an example file to get you started:
         <property name="state" value="NY" />
         <property name="postalCode" value="10013" />
     </bean>
+    
+    <bean id="serviceAreaServiceImpl" class="org.onebusaway.presentation.impl.ServiceAreaServiceImpl">    
+        <property name="calculateDefaultBoundsFromAgencyCoverage" value="true" />
+    </bean>
+
     <bean id="wikiDocumentService" class="org.onebusaway.wiki.xwiki.impl.XWikiDocumentServiceImpl">
         <property name="xwikiUrl" value="http://wiki.onebusaway.org" />
     </bean>
