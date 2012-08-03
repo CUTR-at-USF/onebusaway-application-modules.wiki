@@ -35,8 +35,9 @@ The default Asterisk text-to-speech is not great. Brian had better luck using a 
 Next, Brian overrided the default text-to-speech factory by adding the following to the data-sources.xml file:
 ~~~
 <bean id="textToSpeechFactory" class="org.onebusaway.phone.impl.SwiftAndSoxTextToSpeechFactoryImpl"/>
-This will instruct the OneBusAway phone application to generate a sound file for a snippet of text, save it to the Asterisk cache directory, and instruct Asterisk to play the sound file.
 ~~~
+
+This will instruct the OneBusAway phone application to generate a sound file for a snippet of text, save it to the Asterisk cache directory, and instruct Asterisk to play the sound file.
 
 # Tweaking Pronunciation
 
