@@ -177,15 +177,15 @@ Here is an example file to get you started:
         <property name="state" value="NY" />
         <property name="postalCode" value="10013" />
     </bean>
- <bean id="wikiDocumentService" class="org.onebusaway.wiki.xwiki.impl.XWikiDocumentServiceImpl">
-    <property name="xwikiUrl" value="http://wiki.onebusaway.org" />
-  </bean>
+    <bean id="wikiDocumentService" class="org.onebusaway.wiki.xwiki.impl.XWikiDocumentServiceImpl">
+        <property name="xwikiUrl" value="http://wiki.onebusaway.org" />
+    </bean>
 
-  <bean id="wikiRenderingService" class="org.onebusaway.wiki.xwiki.impl.XWikiRenderingServiceImpl">
-    <property name="wikiDocumentViewUrl" value="/onebusaway-webapp/p/%{documentName}.action" />
-    <property name="wikiDocumentEditUrl" value="http://wiki.onebusaway.org/bin/edit/Main/%{documentName}" />
-    <property name="wikiAttachmentUrl" value="http://wiki.onebusaway.org/bin/download/Main/%{documentName}/%{attachmentName}" />
-  </bean>
+    <bean id="wikiRenderingService" class="org.onebusaway.wiki.xwiki.impl.XWikiRenderingServiceImpl">
+        <property name="wikiDocumentViewUrl" value="/onebusaway-webapp/p/%{documentName}.action" />
+        <property name="wikiDocumentEditUrl" value="http://wiki.onebusaway.org/bin/edit/Main/%{documentName}" />
+        <property name="wikiAttachmentUrl" value="http://wiki.onebusaway.org/bin/download/Main/%{documentName}/%{attachmentName}" />
+    </bean>
     
     </beans>
 
