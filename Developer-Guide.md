@@ -174,15 +174,23 @@ Here is an example file to get you started:
         The Geocoder is used in the SMS interface for determining your default search location. The DefaultGeocoderImpl doesn't actually do much geocoding... it's just there for testing
     -->
     <bean id="externalGeocoderImpl" class="org.onebusaway.geocoder.impl.FixedGeocoderImpl">
-        <property name="lat" value="40.71951191642972" />
-        <property name="lon" value="-73.99991512298584" />
-        <property name="city" value="New York" />
-        <property name="state" value="NY" />
-        <property name="postalCode" value="10013" />
+        <property name="lat" value="42.345" />
+        <property name="lon" value="-71.083" />
+        <property name="city" value="Boston" />
+        <property name="state" value="MA" />
+        <property name="postalCode" value="02116" />
     </bean>
-    
-    <bean id="serviceAreaServiceImpl" class="org.onebusaway.presentation.impl.ServiceAreaServiceImpl">    
-        <property name="calculateDefaultBoundsFromAgencyCoverage" value="true" />
+  
+    <bean id="serviceAreaServiceImpl" class="org.onebusaway.presentation.impl.ServiceAreaServiceImpl">
+        <property name="defaultBounds">
+          <bean class="org.onebusaway.geospatial.model.CoordinateBounds">
+            <property name="minLat" value="42.237" />
+            <property name="minLon" value="-71.247" />
+            <property name="maxLat" value="42.452" />
+            <property name="maxLon" value="-70.945" />
+          </bean>
+        </property>
+        <property name="calculateDefaultBoundsFromAgencyCoverage" value="false" />
     </bean>
 
     <bean id="wikiDocumentService" class="org.onebusaway.wiki.xwiki.impl.XWikiDocumentServiceImpl">
