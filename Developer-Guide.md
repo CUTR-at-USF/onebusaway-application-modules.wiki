@@ -148,7 +148,7 @@ You'll need to create the following file:
     onebusaway-webapp/src/main/resources/data-sources.xml
 
 Here is an example file to get you started:
-
+~~~
     <?xml version="1.0" encoding="UTF-8"?>
     <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:context="http://www.springframework.org/schema/context"
@@ -177,9 +177,18 @@ Here is an example file to get you started:
         <property name="state" value="NY" />
         <property name="postalCode" value="10013" />
     </bean>
+ <bean id="wikiDocumentService" class="org.onebusaway.wiki.xwiki.impl.XWikiDocumentServiceImpl">
+    <property name="xwikiUrl" value="http://wiki.onebusaway.org" />
+  </bean>
+
+  <bean id="wikiRenderingService" class="org.onebusaway.wiki.xwiki.impl.XWikiRenderingServiceImpl">
+    <property name="wikiDocumentViewUrl" value="/onebusaway-webapp/p/%{documentName}.action" />
+    <property name="wikiDocumentEditUrl" value="http://wiki.onebusaway.org/bin/edit/Main/%{documentName}" />
+    <property name="wikiAttachmentUrl" value="http://wiki.onebusaway.org/bin/download/Main/%{documentName}/%{attachmentName}" />
+  </bean>
     
     </beans>
-
+~~~
 Notes:
   * Update the `dataSource` definitions to point to the database of your choice.
   * Make sure the port number and url in the `transitDataService` definition matches your Tomcat setup.
