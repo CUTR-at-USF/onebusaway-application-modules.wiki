@@ -41,8 +41,6 @@ To build the bundle, run the following:
 java -jar onebusaway-quickstart-assembly.war -build path/to/gtfs.zip path/to/created-transit-bundle
 ~~~
 
-### Running the Application Suite
-
 To run the application suite:
 
 ~~~
@@ -53,7 +51,7 @@ java -jar onebusaway-quickstart-assembly.war \
  path/to/created-transit-bundle
 ~~~
 
-This specifies that GTFS-realtime alerts and trip-updates should be pulled from the BART GTFS-realtime feeds.  If everything goes well, you can now start making calls to the [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html).  Here are a few examples:
+This specifies that GTFS-realtime alerts and trip-updates should be pulled from the BART GTFS-realtime feeds.  If everything goes well, you can now start making calls to the [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html), which is discussed below.
 
 ## Testing the API
 
