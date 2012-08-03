@@ -14,11 +14,11 @@ The OneBusAway application suite's primary function is to share real-time public
   * [OneBusAway SMS](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS) - An SMS service for accessing real-time transit information
   * [OneBusAway Sign Mode](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Sign-Mode) - A interface mode optimized for large public displays
 
-## Quick-Start
+## Getting Started
 
-We provide a Quick-Start bundle designed to get you up and running quickly with OneBusAway:
-
-* [Quick-Start Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start)
+There are two options for setting up your own OneBusAway instance:
+* [Quick-Start Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start) - We provide a Quick-Start bundle designed to get you up and running quickly with OneBusAway.
+* [Developer Installation Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) - If you want to get your hands dirty with code, this guide will help you get a OneBusAway instance set up using the source-code and Eclipse.
 
 ## Status
 
