@@ -14,6 +14,8 @@ The OneBusAway application suite's primary function is to share real-time public
   * [OneBusAway SMS](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS) - An SMS service for accessing real-time transit information
   * [OneBusAway Sign Mode](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Sign-Mode) - A interface mode optimized for large public displays
 
+Watch the [YouTube video](http://www.youtube.com/watch?v=CBctcyE7Am4&feature=player_embedded).
+
 ## Getting Started
 
 There are two options for setting up your own OneBusAway instance:
