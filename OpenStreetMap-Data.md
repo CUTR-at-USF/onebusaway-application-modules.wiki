@@ -2,7 +2,9 @@ By default, when building a transit data bundle, the builder process will automa
 
 In these situations, one option is to download the OSM data you need directly and feed it into the transit data bundle. While its possible to download the [entire OSM planet file](http://wiki.openstreetmap.org/wiki/Planet.osm), its more sensible to download a specific extract for your country or state.
 
-Even then, the resulting OSM extract will have more data than you want. However, Ive got a procedure for selecting a subset of data relevant to your transit network. Its a two step process:
+Even then, the resulting OSM extract will have more data than you want. However, Brian used a procedure for selecting a subset of data relevant to your transit network. 
+
+Its a two step process:
 
 * Generate a Bounding Polygon
 
