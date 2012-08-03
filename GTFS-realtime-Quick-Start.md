@@ -47,7 +47,7 @@ java -Xmx1G -server -jar onebusaway-quickstart-assembly.war
 To build the bundle, run the following:
 
 ~~~
-java -jar onebusaway-quickstart-assembly.war -build path/to/gtfs.zip path/to/created-transit-bundle
+java -Xmx1G -server -jar onebusaway-quickstart-assembly.war -build path/to/gtfs.zip path/to/created-transit-bundle
 ~~~
 
 To run the application suite:
@@ -62,7 +62,9 @@ java -jar onebusaway-quickstart-assembly.war \
 
 This specifies that GTFS-realtime alerts and trip-updates should be pulled from the BART GTFS-realtime feeds.  If everything goes well, you can now start making calls to the [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html), which is discussed below.
 
-## Testing the API
+## Testing the REST API
+
+The REST API should now be up and running, so you can query the OBA REST API for a variety of transit information via pasting the below URLs into your web browser.
 
 ### Stops for Location
 
@@ -161,6 +163,21 @@ Retrieve the set of real-time arrivals and departures at a particular stop using
   </data>
 </response>
 ~~~
+
+## Testing the webapp
+
+If you deployed the full OneBusAway webapp Java application that contains the web user interface, you can open your browser to the below URL to see the interface:
+~~~
+http://localhost:8080/
+~~~
+
+## Troubleshooting
+To see more options for configuring the build and the webapp, including adding real-time information, specify the -help option to get full usage instructions:
+~~~
+java -jar onebusaway-quickstart-assembly.war -help
+~~~
+
+Also, check out the main [OneBusAway Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting).
 
 ## What's Next?
 
