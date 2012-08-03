@@ -1,4 +1,4 @@
-The OneBusAway application suite makes it easy to integrate [GTFS](https://developers.google.com/transit/gtfs/) and [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) data into a unified bundle that can power webapps, mobile apps through a REST API, SMS and phone interface, and large displays.  In this tutorial, we'll show you how you can be up and running in five minutes with your data and OneBusAway.
+The OneBusAway application suite makes it easy to integrate [GTFS](https://developers.google.com/transit/gtfs/) and [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) data into a unified bundle that can power webapps, mobile apps through a REST API, SMS and phone interface, and large displays.  In this tutorial, we'll show you how you can be up and running in five minutes with your data and OneBusAway (OBA).
 
 ## Installing Java
 
