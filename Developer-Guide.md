@@ -148,7 +148,7 @@ You'll need to create the following file:
     onebusaway-webapp/src/main/resources/data-sources.xml
 
 Here is an example file to get you started:
-~~~
+
     <?xml version="1.0" encoding="UTF-8"?>
     <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:context="http://www.springframework.org/schema/context"
@@ -188,7 +188,7 @@ Here is an example file to get you started:
   </bean>
     
     </beans>
-~~~
+
 Notes:
   * Update the `dataSource` definitions to point to the database of your choice.
   * Make sure the port number and url in the `transitDataService` definition matches your Tomcat setup.
