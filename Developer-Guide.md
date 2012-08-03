@@ -198,7 +198,9 @@ Start up the Tomcat instance within Eclispe and browse to:
 
 ## What's Next?
 
-Check out the [Real-time Data Configuration page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Real-Time-Data-Configuration-Guide) for more information about what real-time formats that OneBusAway supports, as well as how to configure OneBusAway to use these formats.
+Check out the following additional developer resources:
+* [Real-time Data Configuration page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Real-Time-Data-Configuration-Guide) - more information about what real-time formats that OneBusAway supports, as well as how to configure OneBusAway to use these formats.
+* [SMS Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/SMS-Configuration-Guide) - Information on how to configure the OneBusAway SMS webapp.
 
 ## Troubleshooting
 
