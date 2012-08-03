@@ -33,6 +33,15 @@ You can perform these two steps either using our simple GUI configuration tool o
 
 ### Using the GUI
 
+We provide a simple wizard to help you configure and run the OneBusAway quick-start application. Simply double-click the downloaded quick-start war file. Follow the steps and youll be up and running in no time.
+
+![OneBusAway QuickStart wizard opening screenshot](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/guides/QuickStartGui.png)
+
+**NOTE: ** You may need to run the OneBusAway quick-start GUI from the command-line if you want to pass additional options to java, like specifying more memory or server optimization:
+~~~
+java -Xmx1G -server -jar onebusaway-quickstart-assembly.war 
+~~~
+
 ### Using the Command-Line
 
 To build the bundle, run the following:
