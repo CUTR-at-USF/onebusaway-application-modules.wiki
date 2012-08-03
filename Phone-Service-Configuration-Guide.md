@@ -17,7 +17,7 @@ exten => 200,3,Hangup
 
 Here, `localhost` is the hostname where you are running your server and `8001` is the default AGI port used by the phone application. 
 
-You can change the default port by adding the following snippet to your data-sources.xml config file:
+You can change the default port by adding the following snippet to your `data-sources.xml` config file:
 ~~~
 <bean class="org.onebusaway.container.spring.PropertyOverrideConfigurer">
   <property name="properties">
