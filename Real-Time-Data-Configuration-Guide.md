@@ -66,9 +66,49 @@ Here is a full example:
 ~~~
 
 # MyBus
+
 Back in the day, OneBusAway supported just one kind of real-time data: the legacy MyBus system used by King County Metro. If you want to relive the glory days (and the MyBus servers are still up), you can enable the MyBus real-time feed by adding the following bean to your `data-sources.xml` file:
 ~~~
 <bean id="king_county_metro_avl" class="org.onebusaway.transit_data_federation.impl.realtime.mybus.TimepointPredictionServiceImpl" />
 ~~~
 
 # Custom Implementation
+
+Interested in adapting your own real-time system to OneBusAway? The best option is to create an adapter between your system and an existing specification like [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) or [SIRI](http://www.kizoom.com/standards/siri/) and then use OneBusAways native support for those formats.
+
+However, if thats not going to cut it, you can create your own custom real-time data-source plugin to OneBusAway. This might be a good solution if you need direct access to OneBusAway data-structures and service interfaces to process your real-time data.
+
+Creating a custom implementation typically involves the following steps:
+
+Create a Java class that implements your real-time data-source.
+Add your class to the OneBusAway application server class path.
+Create an instance of your class in your data-source.xml file.
+Have your implementation periodically notify OneBusAway of new real-time data using the [VehicleLocationListener](https://github.com/OneBusAway/onebusaway-application-modules/blob/master/onebusaway-realtime-api/src/main/java/org/onebusaway/realtime/api/VehicleLocationListener.java) interface.
+
+Here is a quick example to get you started:
+~~~
+public MyRealTimeSource {
+
+  private VehicleLocationListener _listener
+
+  @Autowired
+  public void setVehicleLocationListener(VehicleLocationListener listener) {
+    _listener = listener;
+  }
+  
+  @PostConstruct
+  public void start() {
+    // Span a thread that periodically poll your data-source, or some other method of receiving data
+  }
+  
+  @PreDestroy {
+  public void stop() {
+    // Shut-down any threads you started
+  }
+  
+  public void processRealTimeData(...) {
+    VehicleLocationRecord record = createRercordFromRealTimeData(...);
+    _listener.handleVehicleLocationRecord(record);
+  }
+}
+~~~
