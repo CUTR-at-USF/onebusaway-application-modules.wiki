@@ -37,7 +37,7 @@ We provide a simple wizard to help you configure and run the OneBusAway quick-st
 
 ![OneBusAway QuickStart wizard opening screenshot](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/guides/QuickStartGui.png)
 
-**NOTE: ** You may need to run the OneBusAway quick-start GUI from the command-line if you want to pass additional options to java, like specifying more memory or server optimization:
+**NOTE:** You may need to run the OneBusAway quick-start GUI from the command-line if you want to pass additional options to java, like specifying more memory or server optimization:
 ~~~
 java -Xmx1G -server -jar onebusaway-quickstart-assembly.war 
 ~~~
