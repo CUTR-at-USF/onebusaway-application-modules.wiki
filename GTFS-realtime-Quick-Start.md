@@ -33,7 +33,7 @@ You can perform these two steps either using our simple GUI configuration tool o
 
 ### Using the GUI
 
-We provide a simple wizard to help you configure and run the OneBusAway quick-start application. Simply double-click the downloaded quick-start war file. Follow the steps and youll be up and running in no time.
+We provide a simple wizard to help you configure and run the OneBusAway quick-start application. Simply double-click the downloaded quick-start war file. Follow the steps and you'll be up and running in no time.
 
 ![OneBusAway QuickStart wizard opening screenshot](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/guides/QuickStartGui.png)
 
