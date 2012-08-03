@@ -26,8 +26,9 @@ You can change the default port by adding the following snippet to your data-sou
     </props>
   </property>
 </bean>
-Text-to-Speech Tips
 ~~~
+
+### Text-to-Speech Tips
 
 The default Asterisk text-to-speech is not great. Brian had better luck using a text-to-speech engine from Cepstral to generate the speech for the text in my IVR system. Cepstral has products that can probably directly integrate into Asterisk, but they are a bit pricey when you budget is as close to free as possible. Instead, Brian opted for a license that only allows you to run one text-to-speech session at a time on the command-line and just cache all the results, since most of the text in the IVR system ends up being largely static over time. To configure, Brian installed swift, the Cepstral text-to-speech application and configured my license. Brian also installed sox, which will be used to convert the files produced by swift into a form more usable by Asterisk.
 
