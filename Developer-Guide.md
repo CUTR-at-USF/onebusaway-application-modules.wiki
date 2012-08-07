@@ -23,7 +23,7 @@ The application suite is actually a series of Java webapps.  For general instruc
 
 A transit data bundle collects all the transit data that is needed to power OneBusAway, bundle into a series of files and optimized data structures.
 
-At a minimum, you need a GTFS feed of static schedule data for your target transit agency.  You can use [MBTA's GTFS data](http://www.mbta.com/rider_tools/developers/default.asp?id=21895) for this example deployment (MBTA also has a [MBTA GTFS-realtime](http://www.mbta.com/rider_tools/developers/default.asp?id=22393) feed that you can test with later - see the Real-time Data Configuration link at the bottom of this page under "What's Next?".
+At a minimum, you need a GTFS feed of static schedule data for your target transit agency.  You can use [MBTA's GTFS data](http://www.mbta.com/rider_tools/developers/default.asp?id=21895) for this example deployment (MBTA also has a [MBTA GTFS-realtime](http://www.mbta.com/rider_tools/developers/default.asp?id=22393) feed that you can test with later - see the Real-time Data Configuration link at the bottom of this page under "What's Next?").
 
 You can quickly build a bundle with the following command:
 
