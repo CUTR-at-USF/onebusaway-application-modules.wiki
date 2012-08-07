@@ -2,7 +2,9 @@ While OneBusAway can work with just static schedule data, all the most interesti
 
 # GTFS-realtime
 
-We support [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) out of the box, including support for trip updates, vehicle positions, and alerts. To add support, create a [GtfsRealtimeSource](https://github.com/OneBusAway/onebusaway-application-modules/blob/master/onebusaway-transit-data-federation/src/main/java/org/onebusaway/transit_data_federation/impl/realtime/gtfs_realtime/GtfsRealtimeSource.java) bean in your `data-sources.xml` file. Then specify URLs for the three different types of GTFS-realtime data as properties of the bean. 
+We support [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) out of the box, including support for trip updates, vehicle positions, and alerts. To add support, create a [GtfsRealtimeSource](https://github.com/OneBusAway/onebusaway-application-modules/blob/master/onebusaway-transit-data-federation/src/main/java/org/onebusaway/transit_data_federation/impl/realtime/gtfs_realtime/GtfsRealtimeSource.java) bean in your `data-sources.xml` file. Then specify URLs for the three different types of GTFS-realtime data as properties of the bean.
+
+You can use [GTFS-realtime data from MBTA](http://www.mbta.com/rider_tools/developers/default.asp?id=22393) for this example.
 
 Here is a full example:
 ~~~
