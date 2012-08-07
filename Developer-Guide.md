@@ -25,9 +25,23 @@ A transit data bundle collects all the transit data that is needed to power OneB
 
 At a minimum, you need a GTFS feed of static schedule data for your target transit agency.  You can use [MBTA's GTFS data](http://www.mbta.com/rider_tools/developers/default.asp?id=21895) for this example deployment (MBTA also has a [MBTA GTFS-realtime](http://www.mbta.com/rider_tools/developers/default.asp?id=22393) feed that you can test with later - see the Real-time Data Configuration link at the bottom of this page under "What's Next?").
 
-You can quickly build a bundle with the following command:
+### Command-line
+
+If you're running from the command-line, you can quickly build a bundle with the following command:
 
     org.onebusaway.transit_data_federation.bundle.FederatedTransitDataBundleCreatorMain /path/to/your/GTFS.zip /path/to/your/transit_data_bundle
+
+### In Eclipse
+
+If you're building from within Eclipse, right-click on the "onebusaway-transit-data-federation-builder" project, then "Run As->Run Configurations."  You'll need to create a new Run Configuration.  To do this, right-click on "Java Application" in the left pane, and click on "New".  Click on the new configuration that appears under the "Java Application Node."  Change the "Name" at the top to "OneBusAway_GraphBuilder".  Set the "Project:" field to `onebusaway-transit-data-federation-builder`, and the "Main class:" field to `org.onebusaway.transit_data_federation.bundle.FederatedTransitDataBundleCreatorMain`.  Click on the "Arguments" tab, and add the following to the "Program Arguments:" field:
+~~~
+C:\path\to\GTFS\zip\file\google_transit.zip C:\path\to\onebusaway\bundle 
+~~~
+For example, `C:\OneBusAway\MBTA_GTFS\MBTA_GTFS.zip C:\OneBusAway\bundle`.
+
+In the "VM arguments:" field, enter `-Xmx2000m`, or however much memory you have available on your computer (and need to build your transit bundle based on the size of your GTFS dataset.
+
+### Common problems building bundle
 
 If you get a "InvalidStopToShapeMappingException" during graph building, there are likely issues with your GTFS data.  See the [Stop to Shape Matching page] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/Stop-to-Shape-Matching) for help.
 
