@@ -23,7 +23,9 @@ The application suite is actually a series of Java webapps.  For general instruc
 
 A transit data bundle collects all the transit data that is needed to power OneBusAway, bundle into a series of files and optimized data structures.
 
-At a minimum, you need a GTFS feed of static schedule data for your target transit agency.  You can quickly build a bundle with the following command:
+At a minimum, you need a GTFS feed of static schedule data for your target transit agency.  You can use [MBTA's GTFS data](http://www.mbta.com/rider_tools/developers/default.asp?id=21895) for this example deployment (MBTA also has a [MBTA GTFS-realtime](http://www.mbta.com/rider_tools/developers/default.asp?id=22393) feed that you can test with later - see the Real-time Data Configuration link at the bottom of this page under "What's Next?".
+
+You can quickly build a bundle with the following command:
 
     org.onebusaway.transit_data_federation.bundle.FederatedTransitDataBundleCreatorMain /path/to/your/GTFS.zip /path/to/your/transit_data_bundle
 
@@ -92,7 +94,7 @@ Here is an example file to get you started:
     </bean>
     </beans>
 
-Be sure to change path/to/your/transit_data_bundle to the path to your transit bundle on your computer.  For example, if the bundle is in "C:\OneBusAway\bundle", the dataSource url value would read `jdbc:hsqldb:file:/OneBusAway/bundle/org_onebusaway_database` and the bundlePath prop key would be `/OneBusAway/bundle`
+Be sure to change path/to/your/transit_data_bundle to the path to your transit bundle on your computer.  For example, if the bundle is in "C:\OneBusAway\bundle", the dataSource url value would read `jdbc:hsqldb:file:/OneBusAway/bundle/org_onebusaway_database` and the bundlePath prop key would be `/OneBusAway/bundle`.
 
 ## Configuring onebusaway-api-webapp
 
@@ -109,14 +111,16 @@ Here is an example file to get you started:
     xsi:schemaLocation="
         http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-3.0.xsd
         http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-3.0.xsd">
-
+    <!-- Specify our transit data source (from the onebusaway-transit-data-federation-webapp)-->
     <bean id="transitDataService" class="org.springframework.remoting.caucho.HessianProxyFactoryBean">
         <property name="serviceUrl"
             value="http://localhost:8080/onebusaway-transit-data-federation-webapp/remoting/transit-data-service" />
         <property name="serviceInterface" value="org.onebusaway.transit_data.services.TransitDataService" />
     </bean>
 
-    <!-- Database Connection Configuration -->
+    <!-- Database Connection Configuration - Used to manage user account information.  
+    (NOTE: It's recommended to use a stand-alone DBMS instead of embedded HSQLDB for a production instance
+    -->
     <bean id="dataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource">
         <property name="driverClassName" value="org.hsqldb.jdbcDriver" />
         <property name="url" value="jdbc:hsqldb:file:/path/to/your/transit_data_bundle/org_onebusaway_users" />
@@ -125,19 +129,33 @@ Here is an example file to get you started:
     </bean>
 
     <bean id="externalGeocoderImpl" class="org.onebusaway.geocoder.impl.FixedGeocoderImpl">
-        <property name="lat" value="40.71951191642972" />
-        <property name="lon" value="-73.99991512298584" />
-        <property name="city" value="New York" />
-        <property name="state" value="NY" />
-        <property name="postalCode" value="10013" />
+        <property name="lat" value="42.345" />
+        <property name="lon" value="-71.083" />
+        <property name="city" value="Boston" />
+        <property name="state" value="MA" />
+        <property name="postalCode" value="02116" />
     </bean>
+
+    <!-- Service that is used to verify API keys -->
+    <bean id="apiKeyValidationService" class="org.onebusaway.users.impl.validation.KeyValidationServiceImpl" />
 
     <!-- Allows the TEST key for OBA API testing.  Should be removed in production -->
     <bean class="org.onebusaway.users.impl.CreateApiKeyAction">
         <property name="key" value="TEST"/>
     </bean>
 
+    <!-- Tells ehCache to use a different name for the cache (to avoid conflicting with other onebusaway webapps)  -->
+    <bean class="org.onebusaway.container.spring.PropertyOverrideConfigurer">
+      <property name="properties">
+        <props>
+          <prop key="cacheManager.cacheManagerName">org.onebusaway.api_webapp.cacheManager</prop>
+        </props>
+      </property>
+    </bean>
+
     </beans>
+
+Be sure to change path/to/your/transit_data_bundle to the path to your transit bundle on your computer.  For example, if the bundle is in "C:\OneBusAway\bundle", the dataSource url value would read `jdbc:hsqldb:file:/OneBusAway/bundle/org_onebusaway_database`.  Also, make sure the port number in the transitDataService serviceUrl value is set to the port number that your `onebusaway-transit-data-federation-webapp` is deployed to.
 
 ## Configuring onebusaway-webapp
 
