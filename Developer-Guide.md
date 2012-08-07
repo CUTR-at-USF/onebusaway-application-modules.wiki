@@ -39,7 +39,7 @@ C:\path\to\GTFS\zip\file\google_transit.zip C:\path\to\onebusaway\bundle
 ~~~
 For example, `C:\OneBusAway\MBTA_GTFS\MBTA_GTFS.zip C:\OneBusAway\bundle`.
 
-In the "VM arguments:" field, enter `-Xmx2000m`, or however much memory you have available on your computer (and need to build your transit bundle based on the size of your GTFS dataset.
+In the "VM arguments:" field, enter `-Xmx2000m`, or however much memory you have available on your computer (and need to build your transit bundle based on the size of your GTFS dataset).
 
 Click on "Apply", and then "Run" to start building your bundle.  
 
