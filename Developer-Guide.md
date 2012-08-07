@@ -96,6 +96,8 @@ Here is an example file to get you started:
     </bean>
     </beans>
 
+Be sure to change path/to/your/transit_data_bundle to the path to your transit bundle on your computer.  For example, if the bundle is in "C:\OneBusAway\bundle", the dataSource url value would read `jdbc:hsqldb:file:/OneBusAway/bundle/org_onebusaway_database` and the bundlePath prop key would be `/OneBusAway/bundle`
+
 ## Configuring onebusaway-api-webapp
 
 You'll need to create the following file:
