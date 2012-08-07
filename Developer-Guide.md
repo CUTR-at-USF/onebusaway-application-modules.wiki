@@ -71,12 +71,7 @@ Here is an example file to get you started:
         <property name="password" value="" />
     </bean>
 
-    <bean id="mutableDataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource">
-        <property name="driverClassName" value="org.hsqldb.jdbcDriver" />
-        <property name="url" value="jdbc:hsqldb:file:/path/to/your/transit_data_bundle/org_onebusaway_database_mutable" />
-        <property name="username" value="sa" />
-        <property name="password" value="" />
-    </bean>
+    <alias name="dataSource" alias="mutableDataSource" />
 
     <bean class="org.onebusaway.container.spring.SystemPropertyOverrideConfigurer">
         <property name="order" value="-2" />
