@@ -82,6 +82,7 @@ Here is an example file to get you started:
         </property>
     </bean>
 
+    <!-- Tells ehCache to use a different name for the cache (to avoid conflicting with other onebusaway webapps)  -->
     <bean class="org.onebusaway.container.spring.PropertyOverrideConfigurer">
         <property name="properties">
             <props>
