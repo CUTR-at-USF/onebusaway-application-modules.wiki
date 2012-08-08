@@ -53,6 +53,9 @@ See the [Transit Data Bundle Guide] (https://github.com/OneBusAway/onebusaway-ap
 
 By default, OneBusAway supports an embedded HSQLDB instance for building transit data bundles and persisting user data.  HSQLDB works well for OneBusAway demos.  However, it is recommended that you use a more full-featured database for managing your persistent application data in a production deployment of OneBusAway.
 
+If you keep the embedded HSQLDB, note:
+* You CANNOT use the same bundle directory for all the webapp projects.  Therefore, you'll need to copy your bundle directory into new directories, with only ONE directory per webapp.  At the end of this step, if you're deploying the transit-data-federation webapp, the api-webapp, and the normal webapp, you should have three bundle directories that are identical (e.g., C:\oba\bundle_fed, C:\oba\bundle_api, and C:\oba\bundle_webapp).  You'll need to reference this unique directory differently in each of the data-sources.xml files specified in the following sections.
+
 If you do choose a different database, note:
 
   * Make sure the JDBC adapter jar for your database is on your classpath and that you've set the appropriate Hibernate dialect.
@@ -110,7 +113,7 @@ Here is an example file to get you started:
     </bean>
     </beans>
 
-Be sure to change path/to/your/transit_data_bundle to the path to your transit bundle on your computer.  For example, if the bundle is in "C:\OneBusAway\bundle", the dataSource url value would read `jdbc:hsqldb:file:/OneBusAway/bundle/org_onebusaway_database` and the bundlePath prop key would be `/OneBusAway/bundle`.
+Be sure to change path/to/your/transit_data_bundle to the path to your transit bundle on your computer.  For example, if the bundle is in "C:\oba\bundle_fed", the dataSource url value would read `jdbc:hsqldb:file:/oba/bundle_fed/org_onebusaway_database` and the bundlePath prop key would be `/OneBusAway/bundle`.  Remember that if you're using the embedded HSQLDB, you can only have one webapp per bundle directory.
 
 ## Configuring onebusaway-api-webapp
 
@@ -172,7 +175,7 @@ Here is an example file to get you started:
 
     </beans>
 
-Be sure to change path/to/your/transit_data_bundle to the path to your transit bundle on your computer.  For example, if the bundle is in "C:\OneBusAway\bundle", the dataSource url value would read `jdbc:hsqldb:file:/OneBusAway/bundle/org_onebusaway_database`.  Also, make sure the port number in the transitDataService serviceUrl value is set to the port number that your `onebusaway-transit-data-federation-webapp` is deployed to.
+Be sure to change path/to/your/transit_data_bundle to the path to your transit bundle on your computer.  For example, if the bundle is in "C:\oba\bundle_api", the dataSource url value would read `jdbc:hsqldb:file:/oba/bundle_api/org_onebusaway_database`.  Also, make sure the port number in the transitDataService serviceUrl value is set to the port number that your `onebusaway-transit-data-federation-webapp` is deployed to.  Remember that if you're using the embedded HSQLDB, you can only have one webapp per bundle directory.
 
 ## Configuring onebusaway-webapp
 
@@ -247,9 +250,7 @@ Here is an example file to get you started:
     
     </beans>
 
-Notes:
-  * Update the `dataSource` definitions to point to the database of your choice.
-  * Make sure the port number and url in the `transitDataService` definition matches your Tomcat setup.
+Be sure to change path/to/your/transit_data_bundle to the path to your transit bundle on your computer.  For example, if the bundle is in "C:\oba\bundle_webapp", the dataSource url value would read `jdbc:hsqldb:file:/oba/bundle_webapp/org_onebusaway_database`.  Also, make sure the port number in the transitDataService serviceUrl value is set to the port number that your `onebusaway-transit-data-federation-webapp` is deployed to.  Remember that if you're using the embedded HSQLDB, you can only have one webapp per bundle directory.
 
 ## Running Tomcat
 
