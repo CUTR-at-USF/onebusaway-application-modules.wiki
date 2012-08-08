@@ -51,7 +51,7 @@ See the [Transit Data Bundle Guide] (https://github.com/OneBusAway/onebusaway-ap
 
 ## Choosing a Database
 
-By default, OneBusAway supports an embedded HSQLDB instance for building transit data bundles and persisting user data.  However, you may wish to use a more full-featured database for managing your persistent application data.
+By default, OneBusAway supports an embedded HSQLDB instance for building transit data bundles and persisting user data.  HSQLDB works well for OneBusAway demos.  However, it is recommended that you use a more full-featured database for managing your persistent application data in a production deployment of OneBusAway.
 
 If you do choose a different database, note:
 
