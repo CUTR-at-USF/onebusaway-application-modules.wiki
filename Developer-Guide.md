@@ -261,9 +261,18 @@ Hopefully you've now got a Tomcat instance called `onebusaway` that includes the
   * `onebusaway-api-webapp`
   * `onebusaway-webapp`
 
-Start up the Tomcat instance within Eclispe and browse to:
+To test the main webapp (i.e., `onebusaway-webapp`), start up the Tomcat instance within Eclispe and browse to:
 
     http://localhost:8080/onebusaway-webapp/
+
+If this is the first visit to that page, you'll be prompted to create an admin user.  Do this, and then login with your newly created user.  Then, return to `http://localhost:8080/onebusaway-webapp/` to see the OneBusAway homepage.
+
+To test the REST API (i.e., `onebusaway-api-webapp`), make sure the Tomcat instance is started and enter:
+~~~
+http://localhost:8080/onebusaway-api-webapp/api/where/agencies-with-coverage.xml?key=TEST
+~~~
+
+You should see a list of the supported agencies (based on the GTFS data you used to build the bundle) in XML format.
 
 ## What's Next?
 
@@ -273,6 +282,7 @@ Check out the following additional developer resources for the API and webapp pr
 * [API Webapp Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/API-Webapp-Configuration-Guide) - More information on how to set up the OneBusAway REST API webapp.
 * [Database Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Database-Guide) - More information on using different types of database management systems with OneBusAway.
 * [Wiki Configuration Guide](https://github.com/OneBusAway/onebusaway/wiki/Wiki-Integration) - Information on how to configure the OneBusAway integrated wiki.
+* [REST API Documentation](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) - Info on all the API calls that are supported by the `onebusaway-api-webapp`.
 
 And check out the other ways to share OneBusAway info via SMS and Phone IVR:
 * [Phone IVR Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Phone-Service-Configuration-Guide) - More information on how to configure the OneBusAway Phone webapp that uses an interactive-voice-response (IVR) interface.
