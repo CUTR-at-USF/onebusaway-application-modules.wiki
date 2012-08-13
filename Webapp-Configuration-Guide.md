@@ -36,7 +36,7 @@ The bulk of configuration is performed in the file:
 
 Again, by default, this file is not actually included in the source tree.  We do, however, provide a default starting point in `onebusaway-webapp/src/main/default-resources/data-sources.xml`.  Simply copy the `data-sources.xml` file into the `src/main/resources` and begin editing.  We'll walk through the sections in that default file, describing what they are up to.
 
-First, we specify out transit data source (more details at AdminTransitDataServiceConfiguration):
+First, we specify out transit data source:
 
     <bean id="transitDataService" class="org.springframework.remoting.caucho.HessianProxyFactoryBean">
       <property name="serviceUrl" value="http://soak-transit-data.onebusaway.org/puget_sound/remoting/transit-data-service" />
