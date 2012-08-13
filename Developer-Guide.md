@@ -288,13 +288,16 @@ Then, just add "onebusaway-webapp" to the end, so you have the full path:
 Copy this path, since you'll need it when setting up the "Run Configuration" below.
 
 Now, you can set set up a new "Run Configuration" in Eclipse:
-* Click on "Run->Run Configurations..."
-* Right-click on the "Java Application" node in the left column, and click "New".  
-* In the "Name:" field, enter `CopyCompiledGwtResources`.  
-* On the "Main" tab, in the "Project:" field enter `onebusaway-webapp` and in the "Main class:" field enter `org.onebusaway.presentation.impl.CopyCompiledGwtResourcesMain`.
-* On the "Arguments:" tab, in the "Program Arguments:" field enter the full path to your deployed webapp, which you found earlier (e.g., `D:\Eclipse_Juno\.metadata\.plugins\org.eclipse.wst.server.core\tmp1\wtpwebapps\onebusaway-webapp`)
+  
+  1. Click on "Run->Run Configurations..."
+  2. Right-click on the "Java Application" node in the left column, and click "New".  
+  3. In the "Name:" field, enter `CopyCompiledGwtResources`.  
+  4. On the "Main" tab, in the "Project:" field enter `onebusaway-webapp` and in the "Main class:" field enter `org.onebusaway.presentation.impl.CopyCompiledGwtResourcesMain`.
+  5. On the "Arguments:" tab, in the "Program Arguments:" field enter the full path to your deployed webapp, which you found earlier (e.g., `D:\Eclipse_Juno\.metadata\.plugins\org.eclipse.wst.server.core\tmp1\wtpwebapps\onebusaway-webapp`)
 
 Click "Apply", and then "Run".  In the console window, you should see the helper application copying the GWT output to the deployed onebusaway-webapp location.
+
+*NOTE:* If you're interested in editing the onebusaway-webapp GWT content, check out the [Webapp Config. Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Webapp-Configuration-Guide) which includes more info on developing and debugging with OBA and GWT.
 
 ## Running Tomcat
 
@@ -325,7 +328,7 @@ Add real-time data:
 Check out the following additional developer resources for the API and webapp projects:
 * [Transit Data Bundle Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Transit-Data-Bundle-Guide) - More info about building a transit data bundle from static GTFS data.
 * [API Webapp Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/API-Webapp-Configuration-Guide) - More info on setting up the OneBusAway REST API webapp.
-* [Webapp Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Webapp-Configuration-Guide) - More info on setting up the OneBusAway Webapp for the main website.
+* [Webapp Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Webapp-Configuration-Guide) - More info on setting up the OneBusAway Webapp for the main website, including Google Web Toolkit (GWT) setup and debugging.
 * [Database Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Database-Guide) - Info on using different types of database management systems with OneBusAway.
 * [Wiki Configuration Guide](https://github.com/OneBusAway/onebusaway/wiki/Wiki-Integration) - Information on how to configure the OneBusAway integrated wiki.
 * [REST API Documentation](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) - Info on all the API calls that are supported by the `onebusaway-api-webapp`.
