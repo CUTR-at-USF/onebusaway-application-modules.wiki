@@ -2,7 +2,7 @@ This guide is designed to get you up and running with the OneBusAway application
 
 ## Getting the Source and Importing it into Eclipse
 
-Links to the Git repository for the  `onebusaway-application-modules` project are available at:
+The Git repository for the `onebusaway-application-modules` project is available at:
 
 `https://github.com/OneBusAway/onebusaway-application-modules`
 
