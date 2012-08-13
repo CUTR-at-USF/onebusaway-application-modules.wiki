@@ -107,7 +107,7 @@ http://onebusaway.googlecode.com/svn/wiki/images/ModuleWebapp/RunProjectMavenBui
 This will bring up a screen where you can configure a specific Maven build task.  More details on tasks you might like to run follow:
 
 
-### Running a GWT Application in Hosted Mode
+#### Running a GWT Application in Hosted Mode
 
 The general pattern for running a GWT application in hosted mode is to use the "gwt:run" Maven goal.  Configure a new Maven build task as specified in the previous section.  Set the goal to "gwt:run" and then add the following parameters:
 
@@ -132,7 +132,7 @@ The OOPHM GWT Development Plugin detects that you are loading GWT code and makes
 
 Note that you will already need to be running the general `onebusaway-webapp` as a server process to serve both static HTML files like the one above and also respond to incoming remote-procedure-calls from the GWT app.
 
-### Running a GWT Application in off the Soak Development Server
+#### Running a GWT Application in off the Soak Development Server
 
 The examples above assume you are running a onebusaway-webapp server instance locally at http://localhost:8080/onebusaway-webapp/.  That's a reasonable way to set things up if you need to edit data and resources from the webapp itself, such as RPC methods, or if you need to run with your own data source.
 
@@ -140,7 +140,7 @@ If you just want to tweak the functionality of a GWT app and don't care so much 
 
 The key here is to replace the http://localhost:8080/onebusaway-webapp/ in the above urls with http://soak.onebusaway.org/.  That way, GWT will read initial data files from the soak webserver, but still run Java code locally.  Additionally, RPC calls will go back to the soak server as well, freeing you from having to configure a datasource.
 
-### Deploying Compiled GWT to your Dev Webapp
+#### Deploying Compiled GWT to your Dev Webapp
 
 If you are doing development work with `onebusaway-webapp` and want to use the GWT modules in your running webapp (as opposed to modifying the GWT modules and running them within GWT dev mode), things are unfortunately more complicated than they could be.  The GWT modules are included in source form, which means they are not compiled by default.  To compile them, you need to run the following from the root `onebusaway-application-modules` parent module:
 
