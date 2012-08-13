@@ -26,9 +26,7 @@ Checkout the [Developer's Installation Guide](https://github.com/OneBusAway/oneb
 
 The webapp module won't just run out of the box.  You need to configure the various data sources it will use to retrieve transit data, user data, and other configuration information.
 
-Because this configuration information is typically specific to each developer, many of the files controlling configuration are not included in the source tree.  However, default files that should serve as a good starting point can be found in
-
-    onebusaway-webapp/src/main/default-resources
+Because this configuration information is typically specific to each developer, many of the files controlling configuration are not included in the source tree.  However, check out the [Developer's Installation Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) page for some sample data-sources.xml files.
 
 ### data-sources.xml
 
