@@ -64,7 +64,7 @@ The final entry specifies a default search location object:
 
 ## Google Web Toolkit
 
-We use [Google Web Toolkit](http://code.google.com/webtoolkit/) (GWT) for writing much of the AJAX-ified tools and pages in the webaoo.  GWT development involves writing Java code that gets compiled to optimized Javascript.  It's a development model that too complicated to explain in specific detail here, so definitely check out the docs at the GWT website.
+We use [Google Web Toolkit](http://code.google.com/webtoolkit/) (GWT) for writing much of the AJAX-ified tools and pages in the webapp.  GWT development involves writing Java code that gets compiled to optimized Javascript.  It's a development model that's too complicated to explain in specific detail here, so definitely check out the docs at the GWT website.
 
 The one complication is that we are using a beta release of GWT 2.0.  The upcoming release adds a lot of cool features, but brings some changes in development that we'll be discussing here. 
 
