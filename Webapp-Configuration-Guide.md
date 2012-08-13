@@ -104,7 +104,9 @@ To do so, you need to setup a Maven run tasks.  To run a specific Maven goal, ri
 
 http://onebusaway.googlecode.com/svn/wiki/images/ModuleWebapp/RunProjectMavenBuild.png
 
-This will bring up a screen where you can configure a specific Maven build task.  More details on tasks you might like to run follow:
+This will bring up a screen where you can configure a specific Maven build task.  
+
+More details on tasks you might like to run follow:
 
 
 #### Running a GWT Application in Hosted Mode
@@ -132,7 +134,7 @@ The OOPHM GWT Development Plugin detects that you are loading GWT code and makes
 
 Note that you will already need to be running the general `onebusaway-webapp` as a server process to serve both static HTML files like the one above and also respond to incoming remote-procedure-calls from the GWT app.
 
-#### Running a GWT Application in off the Soak Development Server
+### Running a GWT Application in off the Soak Development Server
 
 The examples above assume you are running a onebusaway-webapp server instance locally at http://localhost:8080/onebusaway-webapp/.  That's a reasonable way to set things up if you need to edit data and resources from the webapp itself, such as RPC methods, or if you need to run with your own data source.
 
