@@ -253,6 +253,14 @@ Here is an example file to get you started:
 
 Be sure to change path/to/your/transit_data_bundle to the path to your transit bundle on your computer.  For example, if the bundle is in "C:\oba\bundle_webapp", the dataSource url value would read `jdbc:hsqldb:file:/oba/bundle_webapp/org_onebusaway_database`.  Also, make sure the port number in the transitDataService serviceUrl value is set to the port number that your `onebusaway-transit-data-federation-webapp` is deployed to.  Remember that if you're using the embedded HSQLDB, you can only have one webapp per bundle directory.
 
+### onebusaway-webapp Google Web Toolkit configuration
+
+Before you can deploy the OneBusAway webapp for the main OneBusAway web page interface, you need to do some additional configuration for the [Google Web Toolkit (GWT)](https://developers.google.com/web-toolkit/).  GWT is used to build and optimize complex browser-based applications from Java code.  Therefore, you need to generate the OBA JavaScript using GWT.
+
+**Note**:  You'll need the Google Plugins for Eclipse and the GWT SDK for this, which you can install from [here](https://developers.google.com/eclipse/docs/getting_started).  Make sure you download the version that matches your Eclipse version.  When installing in Eclipse, make sure you install the "Google Plugin for Eclipse", the "GWT Designer for GPE", and the "SDKs->Google Web Toolkit".
+
+
+
 ## Running Tomcat
 
 Hopefully you've now got a Tomcat instance called `onebusaway` that includes the following three webapp modules:
