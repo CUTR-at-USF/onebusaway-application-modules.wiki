@@ -52,7 +52,7 @@ Next, we specify a database data source that will be used by various components 
       <property name="password" value="" />
     </bean>
 
-By default, we specify an in-process HSQLDB, because it's the easiest to setup.  However, this convenience comes with a loss of flexibility (can't connect to the db with command-line tools, can't share the db between multiple processes), so feel free to switch the datasource to something different (a stand-alone HSQLDB instance, a MySQL database, your favorite database...).  Note that you'll need to update the `hibernate.dialect` property to match the Hibernate dialect appropriate for your data source.
+By default, we specify an in-process HSQLDB, because it's the easiest to setup.  However, this convenience comes with a loss of flexibility (can't connect to the db with command-line tools, can't share the db between multiple processes), so feel free to switch the datasource to something different (a stand-alone HSQLDB instance, a MySQL database, your favorite database...).  Note that you'll need to update the `hibernate.dialect` property to match the Hibernate dialect appropriate for your data source.  Check out the [Database Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Database-Guide) for more info on setting up OBA with different databases.
 
 The next entry sets up a geocoder used by the SMS interface.  The default geocoder implementation has VERY limited functionality, but is sufficient for testing.
 
