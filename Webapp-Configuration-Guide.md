@@ -154,10 +154,20 @@ Once compiled, you need to copy them into your deployed webapp .  Unfortunately,
 
     org.onebusaway.presentation.impl.CopyCompiledGwtResourcesMain
 
-By running this class from within Eclipse, the class will examine the `onebusaway-webapp/pom.xml` and figure out where to copy GWT resources into the deployed webapp, where the single argument to the app is the path to your deployed webapp.  For example, mine is:
+By running this class from within Eclipse, the class will examine the `onebusaway-webapp/pom.xml` and copy the GWT resources into the deployed webapp.
+
+This application takes a single argument, which is the path to your deployed webapp.  For example:
 
     /Users/bdferris/oba/apache-tomcat-config/onebusaway-webapp/wtpwebapps/onebusaway-webapp
 
-*CRITICAL*: For this to work properly, you must setting the Project to `onebusaway-webapp` in the Eclipse run dialog to make sure the `CopyCompiledGwtResourcesMain` is run relative to the `onebusaway-webapp` directory.
+You can find the path to your deployed webapp in Eclipse by double-clicking on your server in your "Servers" tab where you deploy your apps, and this will open the server configuration window.  Click on "Open launch configuration," and then click on the "Arguments" tab.  Under VM arguments, find the "-Dwtp.deploy" argument and copy the following string, which will look like:
+
+    D:\Eclipse_Juno\.metadata\.plugins\org.eclipse.wst.server.core\tmp1\wtpwebapps
+
+Then, just add "onebusaway-webapp" to the end, so you have the full path:
+
+    D:\Eclipse_Juno\.metadata\.plugins\org.eclipse.wst.server.core\tmp1\wtpwebapps\onebusaway-webapp
+
+**CRITICAL**: For this to work properly, you must setting the Project to `onebusaway-webapp` in the Eclipse run dialog to make sure the `CopyCompiledGwtResourcesMain` is run relative to the `onebusaway-webapp` directory.
 
 If you have ideas for improving this, I'm all ears.
