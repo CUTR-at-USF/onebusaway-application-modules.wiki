@@ -255,11 +255,48 @@ Be sure to change path/to/your/transit_data_bundle to the path to your transit b
 
 ### onebusaway-webapp Google Web Toolkit configuration
 
-Before you can deploy the OneBusAway webapp for the main OneBusAway web page interface, you need to do some additional configuration for the [Google Web Toolkit (GWT)](https://developers.google.com/web-toolkit/).  GWT is used to build and optimize complex browser-based applications from Java code.  Therefore, you need to generate the OBA JavaScript using GWT.
+Before you can deploy the OneBusAway webapp for the main OneBusAway web page interface, you need to do some additional configuration for the [Google Web Toolkit (GWT)](https://developers.google.com/web-toolkit/).  GWT is used to build and optimize complex browser-based applications from Java code.  Therefore, you need to generate the OBA webapp JavaScript using GWT.
 
 **Note**:  You'll need the Google Plugins for Eclipse and the GWT SDK for this, which you can install from [here](https://developers.google.com/eclipse/docs/getting_started).  Make sure you download the version that matches your Eclipse version.  When installing in Eclipse, make sure you install the "Google Plugin for Eclipse", the "GWT Designer for GPE", and the "SDKs->Google Web Toolkit".
 
+To compile the GWT sources, you need to run the following from the command line for the root `onebusaway-application-modules` parent module:
 
+    mvn -am -pl onebusaway-webapp package
+
+This will compile and package the GWT modules in the `onebusaway-webapp/target/gwt` directory.
+
+Once compiled, you need to copy them into your deployed webapp.  
+
+There is a helper Java class that will examine the `onebusaway-webapp/pom.xml` and copy the GWT resources into the deployed webapp:
+
+    org.onebusaway.presentation.impl.CopyCompiledGwtResourcesMain
+
+This application takes a single argument, which is the path to your deployed webapp.
+
+Before we set up a Run Configuration for this, you need to find the path to your deployed onebusaway-webapp in Eclipse.
+
+For example:
+
+    /Users/bdferris/oba/apache-tomcat-config/onebusaway-webapp/wtpwebapps/onebusaway-webapp
+
+You can find the path to your deployed webapp in Eclipse by double-clicking on your server in your "Servers" tab where you deploy your apps, and this will open the server configuration window.  Click on "Open launch configuration," and then click on the "Arguments" tab.  Under VM arguments, find the "-Dwtp.deploy" argument and copy the following string, which will look something like:
+
+    D:\Eclipse_Juno\.metadata\.plugins\org.eclipse.wst.server.core\tmp1\wtpwebapps
+
+Then, just add "onebusaway-webapp" to the end, so you have the full path:
+
+    D:\Eclipse_Juno\.metadata\.plugins\org.eclipse.wst.server.core\tmp1\wtpwebapps\onebusaway-webapp
+
+Copy this path, since you'll need it when setting up the Run Configuration below.
+
+Now, you can set set up a new Run Configuration in Eclipse:
+* Click on "Run->Run Configurations..."
+* Right-click on the "Java Application" node in the left column, and click "New".  
+* In the "Name:" field, enter `CopyCompiledGwtResources`.  
+* On the "Main" tab, in the "Project:" field enter `onebusaway-webapp` and in the "Main class:" field enter `org.onebusaway.presentation.impl.CopyCompiledGwtResourcesMain`.
+* On the "Arguments:" tab, in the "Program Arguments:" field enter the full path to your deployed webapp, which you found earlier (e.g., `D:\Eclipse_Juno\.metadata\.plugins\org.eclipse.wst.server.core\tmp1\wtpwebapps\onebusaway-webapp`)
+
+Click "Apply", and then "Run".  In the console window, you should see the application copying the GWT output to the deployed webapp.
 
 ## Running Tomcat
 
