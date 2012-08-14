@@ -14,8 +14,8 @@ For much of the AJAX-ified tools in the standard web interface, we use the [Goog
 
 To run the OneBusAway webapp, you need to follow a couple of steps:
 
-1. [Check out the OneBusAway source into Eclipse](https://github.com/OneBusAway/onebusaway/wiki/Importing-source-code-into-eclipse)
-2. [Setup a Tomcat server instance](https://github.com/OneBusAway/onebusaway/wiki/Setting-Up-a-Tomcat-Server-in-Eclipse).  Be sure to add the `onebusaway-webapp` project to the server you setup
+1. [Check out the OneBusAway source from Github into Eclipse](https://github.com/OneBusAway/onebusaway/wiki/Importing-source-code-into-eclipse)
+2. [Setup a Tomcat server instance in Eclipse](https://github.com/OneBusAway/onebusaway/wiki/Setting-Up-a-Tomcat-Server-in-Eclipse).  Be sure to add the `onebusaway-webapp` project to the server you setup
 3. Configure appropriate data sources for the webapp
 4. Start the server and check for exceptions
 5. Browse to the results at http://localhost:8080/onebusaway-webapp
