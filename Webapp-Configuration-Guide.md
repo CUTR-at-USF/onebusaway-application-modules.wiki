@@ -16,7 +16,7 @@ To run the OneBusAway webapp, you need to follow a couple of steps:
 
 1. [Check out the OneBusAway source from Github into Eclipse](https://github.com/OneBusAway/onebusaway/wiki/Importing-source-code-into-eclipse)
 2. [Setup a Tomcat server instance in Eclipse](https://github.com/OneBusAway/onebusaway/wiki/Setting-Up-a-Tomcat-Server-in-Eclipse).  Be sure to add the `onebusaway-webapp` project to the server you setup
-3. Configure appropriate data sources for the webapp
+3. [Configure appropriate data sources for the webapp](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide)
 4. Start the server and check for exceptions
 5. Browse to the results at http://localhost:8080/onebusaway-webapp
 
@@ -171,3 +171,7 @@ Then, just add "onebusaway-webapp" to the end, so you have the full path:
 **CRITICAL**: For this to work properly, you must setting the Project to `onebusaway-webapp` in the Eclipse "Run As" dialog to make sure the `CopyCompiledGwtResourcesMain` is run relative to the `onebusaway-webapp` directory.
 
 If you have ideas for improving this, I'm all ears.
+
+## Troubleshooting
+
+Have problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
