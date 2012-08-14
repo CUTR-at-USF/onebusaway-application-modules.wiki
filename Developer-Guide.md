@@ -297,7 +297,9 @@ Now, you can set set up a new "Run Configuration" in Eclipse:
 
 Click "Apply", and then "Run".  In the console window, you should see the helper application copying the GWT output to the deployed onebusaway-webapp location.
 
-*NOTE:* If you're interested in editing the onebusaway-webapp GWT content, check out the [Webapp Config. Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Webapp-Configuration-Guide) which includes more info on developing and debugging with OBA and GWT.  Also note that if you edit any of the GWT content, you'll need to run both the mvn command as well as the helper copy app to regenerate and update the output in the server deploy directory.
+#### Important General OBA & GWT notes
+* If you edit any of the GWT content, or clean the onebusaway-webapp project, you'll need to run both the mvn command as well as the helper copy app to regenerate and update the output in the server deploy directory.
+* Check out the [Webapp Config. Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Webapp-Configuration-Guide) which includes more info on developing and debugging with OBA and GWT.  
 
 ## Running Tomcat
 
