@@ -175,8 +175,8 @@ The bulk of database operations happen in one of two modules:
 The `onebusaway-users` module uses a database to manage user account information.  This module is included by three of the major UI modules:
 
 * [[onebusaway-sms-webapp]]
-* [[onebusaway-phone-webapp]]
-* [[onebusaway-webapp]]
+* [onebusaway-phone-webapp](https://github.com/OneBusAway/onebusaway-application-modules/wiki/onebusaway-phone)
+* [onebusaway-webapp](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Webapp-Configuration-Guide)
 
 As such, each of the three application modules typically need a `data-sources.xml` resource with the appropriate `dataSource` definition pointing to your user database.
 
