@@ -33,3 +33,7 @@ The primary method is our standard web interface.  Screenshots of this web inter
 * For more modern mobile browsers with more capabilities, we also offer a custom mobile web interface:
 
 ![Screenshot of OneBusAway interface on a modern mobile web browser from a smart-phone](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/features/Web-MobileWeb.png)
+
+### Developers
+
+Please see the OneBusAway [Web Application Configuration Page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Webapp-Configuration-Guide)
