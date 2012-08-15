@@ -6,5 +6,5 @@ Additional features include:
 * bookmarking frequently access stops for quick access
 * search for stop by route when stop codes arent available
 
-## Developers
+### Developers
 See the OneBusAway [Phone Service Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Phone-Service-Configuration-Guide) and the [SMS Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/SMS-Configuration-Guide).
