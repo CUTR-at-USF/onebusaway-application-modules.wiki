@@ -176,4 +176,4 @@ If you have ideas for improving this, I'm all ears.
 
 ## Troubleshooting
 
-Have problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
+Having problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
