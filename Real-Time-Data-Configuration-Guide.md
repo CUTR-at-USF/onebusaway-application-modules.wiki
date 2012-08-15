@@ -114,3 +114,11 @@ public MyRealTimeSource {
   }
 }
 ~~~
+
+## Data Processing Tools
+
+Need to modify data?  OneBusAway also provides many tools to process various types of data sources:
+* GTFS - A Java-based library for reading, writing, and transforming GTFS data, including database support. Check out the [**onebusaway-gtfs-modules**](https://github.com/OneBusAway/onebusaway-gtfs-modules/wiki) project for more info.
+* GTFS-realtime - A number of tools to import and export GTFS-realtime data.  Check out the [GTFS-Real-time resources page](https://github.com/OneBusAway/onebusaway/wiki/GTFS-Realtime-Resources).
+* SIRI - A number of tools to process SIRI data are on the [SIRI Resources page](https://github.com/OneBusAway/onebusaway/wiki/SIRI-Resources)
+* ATCO-CIF to GTFS Converter - We provide a utility to convert public transit schedule data in the [ATCO-CIF](http://travelinedata.org.uk/CIF/atco-cif-spec.pdf) format into the [GTFS](https://developers.google.com/transit/gtfs) format.  Check out [**onebusaway-atco-cif-to-gtfs-converter** wiki](https://github.com/OneBusAway/onebusaway-atco-cif-to-gtfs-converter/wiki) for more information.
