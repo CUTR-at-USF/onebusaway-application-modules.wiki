@@ -328,6 +328,7 @@ Add real-time data:
 * [Real-time Data Configuration page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Real-Time-Data-Configuration-Guide) - Info on configuring OneBusAway to use real-time transit data.
 
 Check out the following additional developer resources for the API and webapp projects:
+* [OBA Architecture](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Architecture) - A high-level overview of the current OBA architecture design.
 * [Transit Data Bundle Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Transit-Data-Bundle-Guide) - More info about building a transit data bundle from static GTFS data.
 * [API Webapp Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/API-Webapp-Configuration-Guide) - More info on setting up the OneBusAway REST API webapp.
 * [Webapp Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Webapp-Configuration-Guide) - More info on setting up the OneBusAway Webapp for the main website, including Google Web Toolkit (GWT) setup and debugging.
