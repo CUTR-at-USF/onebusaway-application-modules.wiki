@@ -22,3 +22,7 @@ Its possible to create an API key directly in your `data-sources.xml` configurat
 ~~~
 
 On application startup, an API key with the specified name will be created if it does not already exist.
+
+## Troubleshooting
+
+Having problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
