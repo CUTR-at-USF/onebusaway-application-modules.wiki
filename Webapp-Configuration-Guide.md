@@ -1,6 +1,6 @@
 The `onebusaway-webapp` module provides all the web-based user interfaces.  That includes:
 
-  * standard web interface
+  * standard web interface (including a ["Sign-Mode"](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Sign-Mode) for large displays)
   * iPhone-optimized web interface
   * text-only web interface
 
