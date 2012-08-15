@@ -1,5 +1,8 @@
 This guide will instruct you on how to configure an instance of the onebusaway-phone-webapp interactive-voice-response (IVR) phone interface, as described in the [OneBusAway Phone Feature page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS).
 
+# OneBusAway IVR Phone Architecture
+Please see the [OneBusAway IVR Phone Architecture page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/onebusaway-phone).
+
 # IVR Providers
 
 There is no standard for writing IVR applications, so the configuration will largely depend on which IVR provider you go with. OneBusAway supports the following providers by default:
