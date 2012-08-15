@@ -37,7 +37,7 @@ OneBusAway is used in a number of places:
 * http://onebusaway.org - the original Seattle-area deployment that started it all
 * http://bustime.mta.info - real-time info for NYC MTA buses
 
-Check out the full list one the [OneBusAway Deployments page](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments).
+Check out the full list on the [OneBusAway Deployments page](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments).
 
 ## Download
 
