@@ -10,6 +10,8 @@ We use the [Apache Struts 2.x framework](http://struts.apache.org/2.x/) for mapp
 
 For much of the AJAX-ified tools in the standard web interface, we use the [Google Web Tool](http://code.google.com/webtoolkit/), which compiles Java code into optimized javascript.  See some specific notes on working with GWT below.
 
+For a deep-dive through the OBA technology stack, check out the [An Example Webpage Request page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/An-Example-Webpage-Request) that details how a HTTP request in processed and turned into a response.
+
 ## Running the Webapp
 
 To run the OneBusAway webapp, you need to follow a couple of steps:
