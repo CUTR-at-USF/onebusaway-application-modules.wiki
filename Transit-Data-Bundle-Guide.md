@@ -162,3 +162,7 @@ You can add your own custom build phases into the build process. To do so, you s
 As you can see, the TaskDefinition bean allows you to define custom tasks and optionally control where they appear in the build order. The only requirement is that your task instance implement `Runnable`.
 
 In addition to adding your task definition to your `bundle.xml`, youll also need to add the jar or class files with your task implementation to the classpath when you run the build process.
+
+## Troubleshooting
+
+Having problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
