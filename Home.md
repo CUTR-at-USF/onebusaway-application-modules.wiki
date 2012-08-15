@@ -56,9 +56,9 @@ To create a local copy of the repository, use the following command:
 ## Developer Information
 
  * [Installation Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) - How to set up your own OneBusAway instance using the code and Eclipse.
- * [Troubleshooting tips](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting)
+ * [Troubleshooting tips](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) - Having problems?  Check out this guide.
  * [Contribution Guide](https://github.com/OneBusAway/onebusaway/wiki/Developer-Guide) - Information for developers on how to contribute code to OneBusAway, including general code conventions, how to submit patches, etc.
- * [Project Governance](https://github.com/OneBusAway/onebusaway/wiki/Governance) - guide to OneBusAway project governance
+ * [Project Governance](https://github.com/OneBusAway/onebusaway/wiki/Governance) - Guide to OneBusAway project governance
  * [Maven Repository Info](https://github.com/OneBusAway/onebusaway/wiki/Maven-Repository) - Where the release and snapshot artifacts of OneBusAway libraries are found.
  * Mailing lists:
      - [Developer discussion list](https://groups.google.com/group/onebusaway-developers)
