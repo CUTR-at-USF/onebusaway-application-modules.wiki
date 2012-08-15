@@ -342,4 +342,4 @@ And check out the other ways to share OneBusAway info via SMS and Phone IVR weba
 
 ## Troubleshooting
 
-Have problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
+Having problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
