@@ -183,8 +183,4 @@ Also, check out the main [OneBusAway Troubleshooting page](https://github.com/On
 
 If you want to get your hands dirty with the code, head over to the [OBA Developer Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) for a tutorial on deploying the web applications discussed here from the source code using Eclipse.
 
-OneBusAway also provides many tools to work with data sources:
-* GTFS - A Java-based library for reading, writing, and transforming GTFS data, including database support. Check out the [**onebusaway-gtfs-modules**](https://github.com/OneBusAway/onebusaway-gtfs-modules/wiki) project for more info.
-* GTFS-realtime - A number of tools to import and export GTFS-realtime data.  Check out the [GTFS-Real-time resources page](https://github.com/OneBusAway/onebusaway/wiki/GTFS-Realtime-Resources).
-
-Also, check out the [other real-time transit data formats](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Real-Time-Data-Configuration-Guide) that OneBusAway supports.
+Also, see how to configure OneBusAway to consume other [other real-time transit data formats](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Real-Time-Data-Configuration-Guide).
