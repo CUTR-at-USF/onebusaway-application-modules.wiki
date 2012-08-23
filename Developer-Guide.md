@@ -2,7 +2,7 @@ This guide is designed to get you up and running with the OneBusAway application
 
 ## Getting the Source and Importing it into Eclipse
 
-This tutorial was tested using [Eclipse IDE for Java EE Developers Juno (4.2) 64-bit](http://www.eclipse.org/downloads/) on Windows 7 64-bit.
+This tutorial was tested using [Eclipse IDE for Java EE Developers Juno (4.2) 64-bit](http://www.eclipse.org/downloads/) on Windows 7 64-bit with the most recent release version of all plugins as of early August 2012.
 
 The Git repository for the `onebusaway-application-modules` project is available at:
 
