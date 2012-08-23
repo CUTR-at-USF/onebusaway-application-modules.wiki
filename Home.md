@@ -4,7 +4,7 @@ The OneBusAway application suite's primary function is to share real-time public
 
   * [OneBusAway Web](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Web) - A variety of web interfaces to transit data
     * A standard web interface to transit data, including maps and stop pages with real-time info
-    * [Sign-mode](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Sign-Mode) - Same information as the standard web interface, but in a large format for large digital signs
+    * [Sign-mode](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Sign-Mode) - Same information as the standard web interface, but in a large format for large displays (e.g., large televisions)
     * A mobile-optimized version of the web interface for smart phone mobile browsers
     * A text-only version of the web interface for more-basic mobile browsers
   * [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) - A RESTful web-service that can be used to quickly write applications built on top of transit data. This API powers the:
