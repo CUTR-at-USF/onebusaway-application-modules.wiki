@@ -311,7 +311,7 @@ Hopefully you've now got a Tomcat instance called `onebusaway` that includes the
   * `onebusaway-api-webapp`
   * `onebusaway-webapp`
 
-To test the main webapp (i.e., `onebusaway-webapp`), start up the Tomcat instance within Eclispe and browse to:
+To test the main webapp (i.e., `onebusaway-webapp`), start up the Tomcat instance within Eclispe and use your favorite Internet browser to visit:
 
     http://localhost:8080/onebusaway-webapp/
 
