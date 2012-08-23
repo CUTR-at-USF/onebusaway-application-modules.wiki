@@ -13,7 +13,6 @@ The OneBusAway application suite's primary function is to share real-time public
     * [OneBusAway Windows Phone 7 mobile app](https://onebusawaywp7.codeplex.com/)
   * [OneBusAway Phone](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS) - A Interactive Voice Response (IVR) phone application for accessing real-time transit information
   * [OneBusAway SMS](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS) - An SMS service for accessing real-time transit information
-  * [OneBusAway Sign Mode](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Sign-Mode) - A interface mode optimized for large public displays
 
 Watch the [YouTube video](http://www.youtube.com/watch?v=CBctcyE7Am4&feature=player_embedded).
 
