@@ -20,14 +20,20 @@ Check out the [OneBusAway REST API documentation](http://developer.onebusaway.or
 
 In general, we suggest using the JSON interfaces for OneBusAway.  JSON is a more compact representation of data than XML, and therefore more efficient.  This means less data sent over the wireless network and better battery life for a mobile phone.
 
-Below are some pointers for developing OneBusAway apps on various mobile platforms:
+Below are some pointers for developing OneBusAway apps on various mobile platforms.
 
-* Android - Real-time SIRI API
+### Android - Real-time mobile SIRI API - JSON format
 
-We it looks like you can indeed use the PropertyNamingStrategy in Jackson to support parsing JSON formatted with the PascalCase convention, which should allow Android developers to use this to easily parse the OBA-NY SIRI API JSON responses.
+While you can use any JSON processor, we suggest that you check out the [Jackson Java JSON-processor](http://jackson.codehaus.org/), or the [Spring for Android](http://www.springsource.org/spring-android) project, which can use Jackson for JSON parsing.
 
-Right now I'm testing this from a Java desktop app.  You basically define a class that extends PropertyNamingStrategyBase and does a translation from camelCase to PascalCase:
+TODO - add info about POJOs and Jackson on Android, lack of support for JAXB, etc.
 
+Note that the mobile SIRI API returns elements in PascalCase (i.e., first letter capitol), not camelCase (i.e., first letter lower-case).  You'll probably need to make adjustments in your JSON processor to take this into account.
+
+In Jackson, you can use the [PropertyNamingStrategy](http://fasterxml.github.com/jackson-databind/javadoc/2.0.5/com/fasterxml/jackson/databind/PropertyNamingStrategy.html) in Jackson to support parsing JSON formatted with the PascalCase convention.
+
+To do this, you define a class that extends PropertyNamingStrategyBase and does a translation from camelCase to PascalCase:
+~~~
 public class PascalCaseStrategy extends PropertyNamingStrategyBase  {
 
     /**
@@ -48,9 +54,9 @@ public class PascalCaseStrategy extends PropertyNamingStrategyBase  {
         return input.substring(0, 1).toUpperCase() + input.substring(1);
     }    
 }
-
-And my code to parse the JSON from a file (the file path is passed in via argument in main):
-
+~~~
+In your main JSON parsing code, you define an ObjectMapper, set it to use your custom PascalCaseStrategy, and then bind it to your SIRI POJOs.  The following is a Java desktop application showing a demonstration of the JSON parsing from a file (the file path is passed in via argument in main):
+~~~
 public static void main(String[] args) {
 
     //Get JSON example from file
@@ -72,13 +78,11 @@ public static void main(String[] args) {
         System.err.println("Error reading JSON input file" + e);
     }
 }
+~~~
 
-I've also talked to cowtowncoder at FasterXML that owns the jackson-databind project, and I have submitted a pull request that adds the PascalCaseStrategy to the official Jackson project:
-https://github.com/FasterXML/jackson-databind/pull/64
+The above PascalCaseStrategy class has been [added to the official Jackson project](https://github.com/FasterXML/jackson-databind/pull/64) has been submitted, so the next release of Jackson after the current version of 2.0.5 should include this class as part of the main library.
 
-So, PascalCase support should hopefully be included in the next release of Jackson after the current version of 2.0.5.
-
-Some catches, useful for others if they find this while googling:
-1) Jackson package names changed in version 2.0, so if you're using Maven be careful which artifacts you include from the Central Repository.  All packages for v2.0 and higher should be under com.fasterxml.jackson.*.  The above code is for v2.0.5.  
-2) The artifacts under the package name org.codehaus.jackson.* are for version 1.9.9 and lower - don't use these.  PropertyNamingStrategy was introduced in 1.8, but apparently there were some issues in the first releases related to this.
-2) When using PropertyNamingStrategy, note that in the translate() method you need to convert from camelCase to PascalCase (not the other way around).  It took me a while to realize that I was first converting from PascalCase to camelCase in this method, which is incorrect.
+Other items of note:
+1. Jackson package names changed in version 2.0, so if you're using Maven be careful which artifacts you include from the Central Repository.  All packages for v2.0 and higher should be under com.fasterxml.jackson.*.  The above code is for v2.0.5.  
+2. The artifacts under the package name org.codehaus.jackson.* are for version 1.9.9 and lower - don't use these.  PropertyNamingStrategy was introduced in 1.8, but apparently there were some issues in the first releases related to this.
+3. When using PropertyNamingStrategy, note that in the translate() method you need to convert from camelCase to PascalCase (not the other way around).  It took me a while to realize that I was first converting from PascalCase to camelCase in this method, which is incorrect.
