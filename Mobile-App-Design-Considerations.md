@@ -88,4 +88,4 @@ Other items of note:
 
 2. The artifacts under the package name org.codehaus.jackson.* are for version 1.9.9 and lower - don't use these.  PropertyNamingStrategy was introduced in 1.8, but apparently there were some issues in the first releases related to this.
 
-3. When using PropertyNamingStrategy, note that in the translate() method you need to convert from camelCase to PascalCase (not the other way around).  It took me a while to realize that I was first converting from PascalCase to camelCase in this method, which is incorrect.
+3. When using PropertyNamingStrategy, note that in the translate() method you need to convert from camelCase to PascalCase (not the other way around).
