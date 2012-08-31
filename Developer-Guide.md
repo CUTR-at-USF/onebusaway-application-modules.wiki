@@ -342,7 +342,8 @@ And check out the other ways to share OneBusAway info via SMS and Phone IVR weba
 * [Phone IVR Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Phone-Service-Configuration-Guide) - More information on how to configure the OneBusAway Phone webapp that uses an interactive-voice-response (IVR) interface.
 * [SMS Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/SMS-Configuration-Guide) - Information on how to configure the OneBusAway SMS webapp.
 
-Want to create a mobile app for OneBusAway?  Check out our [Mobile App Design Considerations](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Mobile-App-Design-Considerations) guide first.
+Want to create a mobile app for OneBusAway?
+* [Mobile App Design Considerations](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Mobile-App-Design-Considerations)
 
 ## Troubleshooting
 
