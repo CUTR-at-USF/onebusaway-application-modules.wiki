@@ -70,7 +70,7 @@ public static void main(String[] args) {
         mapper.configure(DeserializationFeature.ACCEPT_EMPTY_STRING_AS_NULL_OBJECT, true);
         mapper.configure(DeserializationFeature.USE_JAVA_ARRAY_FOR_JSON_ARRAY, true);
  
-       mapper.setPropertyNamingStrategy(new PascalCaseStrategy());
+        mapper.setPropertyNamingStrategy(new PascalCaseStrategy());
 
         Siri siri = mapper.readValue(file, Siri.class);
 
@@ -80,7 +80,7 @@ public static void main(String[] args) {
 }
 ~~~
 
-The above PascalCaseStrategy class has been [added to the official Jackson project](https://github.com/FasterXML/jackson-databind/pull/64) has been submitted, so the next release of Jackson after the current version of 2.0.5 should include this class as part of the main library.
+The above PascalCaseStrategy class has been [added to the official Jackson project](https://github.com/FasterXML/jackson-databind/pull/64), so the next release of Jackson after v2.0.5 should include this class.
 
 Other items of note:
 1. Jackson package names changed in version 2.0, so if you're using Maven be careful which artifacts you include from the Central Repository.  All packages for v2.0 and higher should be under com.fasterxml.jackson.*.  The above code is for v2.0.5.  
