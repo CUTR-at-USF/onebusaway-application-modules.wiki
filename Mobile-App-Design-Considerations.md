@@ -2,7 +2,7 @@ Interesting in creating a mobile app that uses [OneBusAway](https://github.com/O
 
 Before you start your own app, check out the existing open-source OneBusAway (OBA) apps to get ideas, and make sure you're not duplicating features that already exist:
  * [OneBusAway iPhone mobile app](https://github.com/OneBusAway/onebusaway-iphone/wiki)
- * [OneBusAway Android mobile app](https://code.google.com/p/seattle-bus-bot/)
+ * [OneBusAway Android mobile app](https://github.com/paulcwatts/onebusaway-android)
  * [OneBusAway Windows Phone 7 mobile app](https://onebusawaywp7.codeplex.com/)
 
 You might even want to contact the developers and see if you can pitch in to add new features to the existing apps.
