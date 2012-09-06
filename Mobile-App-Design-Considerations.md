@@ -32,7 +32,9 @@ Note that the mobile SIRI API returns elements in PascalCase (i.e., first letter
 
 In Jackson, you can use the [PropertyNamingStrategy](http://fasterxml.github.com/jackson-databind/javadoc/2.0.5/com/fasterxml/jackson/databind/PropertyNamingStrategy.html) in Jackson to support parsing JSON formatted with the PascalCase convention.
 
-To do this, you define a class that extends PropertyNamingStrategyBase and does a translation from camelCase to PascalCase:
+Check out [a simple demo open-source Java desktop project](https://github.com/CUTR-at-USF/SiriParserJacksonExample) that illustrates how to parse SIRI JSON responses using Jackson.
+
+As you can see in the above demo project, you define a class that extends PropertyNamingStrategyBase and does a translation from camelCase to PascalCase:
 ~~~
 public class PascalCaseStrategy extends PropertyNamingStrategyBase  {
 
