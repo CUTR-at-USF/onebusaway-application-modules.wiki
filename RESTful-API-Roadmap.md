@@ -4,7 +4,7 @@ Here's a list of what APIs will remain in the core OBA project (labeled with ***
 
 * [OBA Discovery APIs](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) (***KEEP***, with exception of plan-trip) - a set of APIs used to "discover" the type of service available at an agency.  This is static (i.e. not realtime) data such as a list of all bus stops or all bus routes that an agency operates, based on the agency's [General Transit Feed Specification (GTFS)](https://developers.google.com/transit/gtfs/reference) data.  These APIs were first deployed as part of the initial Puget Sound OBA deployment, and are currently used by the above-mentioned open-source mobile OBA apps.  These APIs will remain in OBA core project.
   
-  Here's a list of OBA Discovery APIs (but see the [REST API documentation]((http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html)) for full details):
+  Here's a list of OBA Discovery APIs (but see the [REST API documentation](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) for full details):
   * agencies-with-coverage - list all supported agencies along with the center of their coverage area
   * agency - get details for a specific agency
   * plan-trip - plan a trip (BETA) (***DEPRECATE***.  Check out [OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/) if you're interested in trip planning).
@@ -24,7 +24,7 @@ Here's a list of what APIs will remain in the core OBA project (labeled with ***
 
 * [OBA Real-time APIs](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) (***DEPRECATE***) - a set of APIs used to retrieve the real-time state of the transit system (e.g., what time is the bus estimated to arrive at my stop?).  These APIs were first deployed as part of the initial Puget Sound OBA deployment, and are currently used by the above-mentioned open-source OBA apps.  These APIs will eventually be replaced by the Mobile SIRI APIs (see next section).
   
-  Here's a list of OBA Real-time APIs (but see the [REST API documentation]((http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html)) for full details):
+  Here's a list of OBA Real-time APIs (but see the [REST API documentation](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) for full details):
   * arrival-and-departure-for-stop - details about a specific arrival/departure at a stop
   * arrivals-and-departures-for-stop - get current arrivals and departures for a stop
   * cancel-alarm - cancel a registered alarm
