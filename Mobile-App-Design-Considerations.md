@@ -15,7 +15,7 @@ We will refer to several different types of APIs in context of the OBA project, 
   Here's a list of OBA Discovery APIs (but see the [REST API documentation]((http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html)) for full details):
   * agencies-with-coverage - list all supported agencies along with the center of their coverage area
   * agency - get details for a specific agency
-  * plan-trip - plan a trip (BETA)
+  * plan-trip - plan a trip (BETA - will likely be deprecated in future OBA interfaces.  Check out [OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/) if you're interested in trip planning).
   * route-ids-for-agency - get a list of all route ids for an agency
   * route - get details for a specific route
   * routes-for-agency - get a list of all routes for an agency
