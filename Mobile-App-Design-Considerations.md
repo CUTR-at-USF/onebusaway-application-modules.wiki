@@ -21,7 +21,7 @@ Below are some pointers for developing OneBusAway apps on various mobile platfor
 
 TODO - add info about POJOs and Jackson on Android, lack of support for JAXB, etc.
 
-While you can use any JSON processor, we suggest that you check out the [Jackson Java JSON-processor](http://jackson.codehaus.org/).
+While you can use any JSON processor, we suggest that you check out the [Jackson Java JSON-processor](https://github.com/FasterXML/jackson-core).
 
 Note that the mobile SIRI API returns elements in PascalCase (i.e., first letter capitol), not camelCase (i.e., first letter lower-case).  You'll probably need to make adjustments in your JSON processor to take this into account.
 
