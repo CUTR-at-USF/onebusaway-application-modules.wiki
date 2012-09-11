@@ -24,7 +24,7 @@ These API's will be modified to remove any real-time data.  They are to be kept 
 
 * trip-details - get extended details for a specific trip.  _The ability to receive tripStatus information will be removed._
 * trip - get details for a specific trip.  _The ability to receive tripStatus information will be removed._
-_* arrival-and-departure-for-stop - details about a specific arrival/departure at a stop.  The ability to receive tripStatus, predicted arrival and departure times, and vehicle distance from the stop will be removed._
+* arrival-and-departure-for-stop - details about a specific arrival/departure at a stop.  The ability to receive tripStatus, predicted arrival and departure times, and vehicle distance from the stop will be removed._
 * arrivals-and-departures-for-stop - get current arrivals and departures for a stop.  _The ability to receive tripStatus, predicted arrival and departure times, and vehicle distance from the stop will be removed._
 * trips-for-location - get active trips near a location.  _The ability to receive tripStatus information will be removed._
 * trips-for-route - get active trips for a route.  _The ability to receive tripStatus information will be removed._
