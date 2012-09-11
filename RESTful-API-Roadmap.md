@@ -2,7 +2,7 @@ In the current [OneBusAway roadmap](https://github.com/OneBusAway/onebusaway/wik
 
 Below is a list of all of the current OBA API services, grouped by the degree of planned deprecation.A list of APIs to be added (i.e. SIRI services) follows after.  Check out the [OneBusAway REST API documentation](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) for information about the OBA APIs as they exist today.  If you're interested in the mobile SIRI API, check out MTA's Bus Time [SIRI API developer site](http://bustime.mta.info/wiki/Developers/SIRIIntro).
 
-### OBA API's to Keep ###
+### OBA API's to Keep Entirely###
 These API's will be kept in their entirety because they have no real-time information and serve purely "Discovery" purposes.
 
 * agencies-with-coverage - list all supported agencies along with the center of their coverage area
@@ -22,12 +22,12 @@ These API's will be kept in their entirety because they have no real-time inform
 ### OBA API's to Partially Deprecate ###
 These API's will be modified to remove any real-time data.  They are to be kept in part because they do provide some useful "Discovery" purposes.
 
-* trip-details - get extended details for a specific trip.  The ability to receive tripStatus information will be removed.
-* trip - get details for a specific trip.  The ability to receive tripStatus information will be removed.
-* arrival-and-departure-for-stop - details about a specific arrival/departure at a stop.  The ability to receive tripStatus, predicted arrival and departure times, and vehicle distance from the stop will be removed.
-* arrivals-and-departures-for-stop - get current arrivals and departures for a stop.  The ability to receive tripStatus, predicted arrival and departure times, and vehicle distance from the stop will be removed.
-* trips-for-location - get active trips near a location.  The ability to receive tripStatus information will be removed.
-* trips-for-route - get active trips for a route.  The ability to receive tripStatus information will be removed.
+* trip-details - get extended details for a specific trip.  _The ability to receive tripStatus information will be removed._
+* trip - get details for a specific trip.  _The ability to receive tripStatus information will be removed._
+_* arrival-and-departure-for-stop - details about a specific arrival/departure at a stop.  The ability to receive tripStatus, predicted arrival and departure times, and vehicle distance from the stop will be removed._
+* arrivals-and-departures-for-stop - get current arrivals and departures for a stop.  _The ability to receive tripStatus, predicted arrival and departure times, and vehicle distance from the stop will be removed._
+* trips-for-location - get active trips near a location.  _The ability to receive tripStatus information will be removed._
+* trips-for-route - get active trips for a route.  _The ability to receive tripStatus information will be removed._
 
 ### OBA API's to Entirely Deprecate ###
 These API's will be removed in their entirety because they serve no "Discovery" purposes.
