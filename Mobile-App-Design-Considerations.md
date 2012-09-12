@@ -77,7 +77,7 @@ public static void main(String[] args) {
 }
 ~~~
 
-The above PascalCaseStrategy class has been [added to the official Jackson project](https://github.com/FasterXML/jackson-databind/pull/64), so the next release of Jackson after v2.0.5 should include this class.
+The above PascalCaseStrategy class has been [added to the official Jackson project](https://github.com/FasterXML/jackson-databind/pull/64), so Jackson v2.1 should include this class.
 
 Other items of note:
  
