@@ -52,6 +52,8 @@ public class PascalCaseStrategy extends PropertyNamingStrategyBase  {
     }    
 }
 ~~~
+The above PascalCaseStrategy class has been [added to the official Jackson project](https://github.com/FasterXML/jackson-databind/pull/64), so Jackson v2.1 should include this class.
+
 In your main JSON parsing code, you define an ObjectMapper, set it to use your custom PascalCaseStrategy, and then bind it to your SIRI POJOs.  The following is a Java desktop application showing a demonstration of the JSON parsing from a file (the file path is passed in via argument in main):
 ~~~
 public static void main(String[] args) {
@@ -76,8 +78,6 @@ public static void main(String[] args) {
     }
 }
 ~~~
-
-The above PascalCaseStrategy class has been [added to the official Jackson project](https://github.com/FasterXML/jackson-databind/pull/64), so Jackson v2.1 should include this class.
 
 Other items of note:
  
