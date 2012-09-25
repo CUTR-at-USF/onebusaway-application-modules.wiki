@@ -50,7 +50,28 @@ These fields are common to both Distance-based and Time-based SIRI deployments:
 
 These fields are specific to Distance-based SIRI deployments:
 
-TODO - fill in these fields
+* **MonitoredVehicleJourney.MonitoredCall.Extensions.Distances.CallDistanceAlongRoute** -> The distance of the stop from the beginning of the trip/route in meters, such as `3267.1`.
+
+* **MonitoredVehicleJourney.MonitoredCall.Extensions.Distances.DistanceFromCall** -> The distance from the vehicle to the stop along the route in meters, such as `1329.9`.
+
+* **MonitoredVehicleJourney.MonitoredCall.Extensions.Distances.PresentableDistance** -> The distance of a vehicle from a stop shown to a user, such as `6 stops away`.  [MTA's logic](http://bustime.mta.info/wiki/Developers/SIRIMonitoredVehicleJourney) that determines whether stops or miles are shown in the PresentableDistance field is below:
+    * Show distance in miles if and only if:
+        * `(distance in miles to _immediate next stop_ is > D) OR (distance in stops to current stop is > N AND distance in miles to current stop > E)`
+    * In other words, show distance in stops if and only if (the below is just the inverse of the above, according to DeMorgan's law):
+        `(distance in miles to _immediate next stop_ is <= D) AND (distance in stops to current stop <= N OR distance in miles to current stop <= E)`
+    * Show "approaching" if and only if:
+        * `distance_in_miles to immediate next stop < P`
+    * Show "at stop" if and only if:
+        * `distance_in_miles to immediate next stop < T`
+    * Current Parameter Values:
+        * Parameter	Value    
+            * D	        .5 miles
+            * N	        3 stops
+            * E	        .5 miles
+            * P	        500 feet
+            * T	        100 feet
+
+* **MonitoredVehicleJourney.MonitoredCall.Extensions.Distances.StopsFromCall** -> The number of stops on the vehicle's current trip until the stop in question, starting from 0, such as `6`.
 
 ### Time-based fields
 
