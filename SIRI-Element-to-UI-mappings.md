@@ -6,7 +6,7 @@ We reference the [General Transit Feed Specification (GTFS)](https://developers.
 
 In the current [OBA roadmap](https://github.com/OneBusAway/onebusaway/wiki/Roadmap), we expect that the RESTful Mobile SIRI APIs (currently in use in OBA-NYC) will replace the existing "Real-time APIs" in the onebusaway-api-webapp project.  However, the OBA "Discovery APIs" for static transit information (generated from a GTFS feed) will remain in use.  Some of the existing OBA API's provide a mix of real-time and "discovery" information; these will be partially deprecated.
 
-A full description of what fields will be kept and which fields will be discarded is discussed in the [RESTful API Roadmap](https://github.com/OneBusAway/onebusaway-application-modules/wiki/RESTful-API-Roadmap)
+A full description of what fields will be kept and which fields will be discarded is discussed in the [RESTful API Roadmap](https://github.com/OneBusAway/onebusaway-application-modules/wiki/RESTful-API-Roadmap).
 
 ## SIRI Element to UI Mappings
 
