@@ -1,10 +1,14 @@
+This page discusses how the SIRI element fields, especially the `MonitoredVehicleJourney` element, will be mapped to human-readable UI fields.  This is important to document so there is an understanding of data flow from OBA servers to mobile applications, which can be implemented by separate parties.
+
+## Background
+
 In the current [OneBusAway (OBA) roadmap](https://github.com/OneBusAway/onebusaway/wiki/Roadmap), we expect that the RESTful Mobile SIRI APIs (currently in use in OBA-NYC) will replace the existing "Real-time APIs" in the onebusaway-api-webapp project.  However, the OBA "Discovery APIs" for static transit information (generated from a GTFS feed) will remain in use.  Some of the existing OBA API's provide a mix of real-time and "discovery" information; these will be partially deprecated.
 
 A full description of what fields will be kept and which fields will be discarded is discussed in the [RESTful API Roadmap](https://github.com/OneBusAway/onebusaway-application-modules/wiki/RESTful-API-Roadmap)
 
-This page discusses how the SIRI element fields, especially the `MonitoredVehicleJourney` element, will be mapped to human-readable UI fields.  This is important to document so there is an understanding of data flow from OBA servers to mobile application, which can be implemented by separate parties.
+## SIRI Element to UI Mappings
 
-We divide the SIRI fields into three categories:
+We divide the SIRI elements and fields into three categories:
 
 1. *Common fields* - fields that appear in both distance and time-based SIRI user interfaces
 2. *Distance-based fields* - fields that appear in distance-based SIRI deployments (e.g., "your bus is one stop away")
@@ -22,23 +26,31 @@ For example:
 
 * `MonitoredVehicleJourney.PublishedLineName` -> Same as GTFS `routes.txt route_short_name` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), this should be "The route_short_name contains the short name of a route. This will often be a short, abstract identifier like '32', '100X', or 'Green' that riders use to identify a route, but which doesn't give any indication of what places the route serves."
 
-## Common fields
+This page may also contain field descriptions that are not directly shown to the user, but are necessary for a mobile application to logically organize data that will be presented to the user.
+
+An example of a field that's not user-facing, but is necessary for organizing user-facing data:
+
+* `MonitoredVehicleJourney.LineRef` -> Same as GTFS `routes.txt route_id` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), "The route_id field contains an ID that uniquely identifies a route. The route_id is dataset unique."  Not intended to be customer-facing.  Customer-facing route descriptions should use `MonitoredVehicleJourney.PublishedLineName`, which is analogous to `routes.txt route_short_name`, or `MonitoredVehicleJourney.DestinationName`, which is analogous  to `routes.txt route_long_name`.
+
+### Common fields
   
 These fields are common to both Distance-based and Time-based SIRI deployments:
 
+* `MonitoredVehicleJourney.LineRef` -> Same as GTFS `routes.txt route_id` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), "The route_id field contains an ID that uniquely identifies a route. The route_id is dataset unique."  Not intended to be customer-facing.  Customer-facing route descriptions should use `MonitoredVehicleJourney.PublishedLineName`, which is analogous to `routes.txt route_short_name`, or `MonitoredVehicleJourney.DestinationName`, which is analogous  to `routes.txt route_long_name`.
+
+* `MonitoredVehicleJourney.OperatorRef` -> Same as GTFS `routes.txt agency_id` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), "The agency_id field defines an agency for the specified route. This value is referenced from the [agency.txt file](https://developers.google.com/transit/gtfs/reference#agency_fields). Use this field when you are providing data for routes from more than one agency."
+
 * `MonitoredVehicleJourney.PublishedLineName` -> Same as GTFS `routes.txt route_short_name` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), this should be "The route_short_name contains the short name of a route. This will often be a short, abstract identifier like '32', '100X', or 'Green' that riders use to identify a route, but which doesn't give any indication of what places the route serves."
 
+* `MonitoredVehicleJourney.DestinationName` -> Same as GTFS `routes.txt route_long_name` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), "The route_long_name contains the full name of a route. This name is generally more descriptive than the route_short_name and will often include the route's destination or stop. If the route does not have a long name, please specify a route_short_name and use an empty string as the value for this field."
 
-
-TODO - fill in these fields
-
-## Distance-based fields
+### Distance-based fields
 
 These fields are specific to Distance-based SIRI deployments:
 
 TODO - fill in these fields
 
-## Time-based fields
+### Time-based fields
 
 These fields are specific to Time-based SIRI deployments:
 
