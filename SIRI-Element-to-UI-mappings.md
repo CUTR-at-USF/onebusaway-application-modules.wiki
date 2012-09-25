@@ -20,7 +20,7 @@ We use the format of:
 
 For example:
 
-`MonitoredVehicleJourney.PublishedLineName` -> GTFS route_short_name.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), this should be "The route_short_name contains the short name of a route. This will often be a short, abstract identifier like '32', '100X', or 'Green' that riders use to identify a route, but which doesn't give any indication of what places the route serves."
+`MonitoredVehicleJourney.PublishedLineName` -> GTFS route_short_name.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), this should be `The route_short_name contains the short name of a route. This will often be a short, abstract identifier like '32', '100X', or 'Green' that riders use to identify a route, but which doesn't give any indication of what places the route serves.`
 
 ## Common fields
   
