@@ -11,6 +11,8 @@ You might even want to contact the developers and see if you can pitch in to add
 
 Like many open-source projects, OneBusAway is changing quickly.  Check out the [OBA RESTful API Roadmap] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/RESTful-API-Roadmap) for a list of APIs that are currently supported in OneBusAway, as well as the plan for what APIs will be supported in the future.
 
+Also check out the [SIRI Element to UI Mappings](https://github.com/OneBusAway/onebusaway-application-modules/wiki/SIRI-Element-to-UI-mappings) for a description of the SIRI element fields and how they should be shown to transit riders.
+
 ## Design Considerations
 
 In general, we suggest using the JSON interfaces for OneBusAway.  JSON is a more compact representation of data than XML, and therefore more efficient.  This means less data sent over the wireless network and better battery life for a mobile phone.
