@@ -15,9 +15,11 @@ It should be noted that an OBA server could generate both time and distance-base
 As of September 2012, [MTA's Bus Time](http://bustime.mta.info/wiki/Developers/SIRIIntro) system, based on OBA software, is the only production deployment of the OBA SIRI APIs.  Currently, MTA's Bus Time system displays distance-based transit information  rather than time-based information.  As a result, we do not currently have a working implementation of a SIRI time-based interface to test against.
 
 We use the format of:
+
 `Element.Field` -> Description of field in user interface
 
 For example:
+
 `MonitoredVehicleJourney.PublishedLineName` -> GTFS route_short_name.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), this should be "The route_short_name contains the short name of a route. This will often be a short, abstract identifier like '32', '100X', or 'Green' that riders use to identify a route, but which doesn't give any indication of what places the route serves."
 
 ## Common fields
