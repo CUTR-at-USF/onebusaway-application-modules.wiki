@@ -19,72 +19,10 @@ In general, we suggest using the JSON interfaces for OneBusAway.  JSON is a more
 
 Below are some pointers for developing OneBusAway apps on various mobile platforms.
 
-### Android - Real-time mobile SIRI API - JSON format
+### Android - Real-time mobile SIRI API - JSON and XML parsing
 
-TODO - add info about POJOs and Jackson on Android, lack of support for JAXB, etc.
+We've created [Siri Rest Client](https://github.com/CUTR-at-USF/SiriRestClient/wiki), an open-source reference implementation Android app that shows how to access and parse SIRI data in both JSON and XML format.  Feel free to use this project as a basis for your app, as the source code is licensed under [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html).
 
-While you can use any JSON processor, we suggest that you check out the [Jackson Java JSON-processor](https://github.com/FasterXML/jackson-core).
-
-Note that the mobile SIRI API returns elements in PascalCase (i.e., first letter capitol), not camelCase (i.e., first letter lower-case).  You'll probably need to make adjustments in your JSON processor to take this into account.
-
-In Jackson, you can use the [PropertyNamingStrategy](http://fasterxml.github.com/jackson-databind/javadoc/2.0.5/com/fasterxml/jackson/databind/PropertyNamingStrategy.html) in Jackson to support parsing JSON formatted with the PascalCase convention.
-
-Check out [a simple demo open-source Java desktop project](https://github.com/CUTR-at-USF/SiriParserJacksonExample) that illustrates how to parse SIRI JSON responses using Jackson.
-
-As you can see in the above demo project, you define a class that extends PropertyNamingStrategyBase and does a translation from camelCase to PascalCase:
-~~~
-public class PascalCaseStrategy extends PropertyNamingStrategyBase  {
-
-    /**
-     * Converts camelCase to PascalCase
-     * 
-     * For example, "responseTimestamp" would be converted to
-     * "ResponseTimestamp".
-     * 
-     * This allows Jackson to expect the PascalCase version of the class
-     * field and method names instead of the camelCase version.
-     * 
-     * @param input formatted as camelCase string
-     * @return input converted to PascalCase format
-     */
-    @Override
-    public String translate(String input) {
-        // Replace first lower-case letter with upper-case equivalent
-        return input.substring(0, 1).toUpperCase() + input.substring(1);
-    }    
-}
-~~~
-The above PascalCaseStrategy class has been [added to the official Jackson project](https://github.com/FasterXML/jackson-databind/pull/64), so Jackson v2.1 should include this class.
-
-In your main JSON parsing code, you define an ObjectMapper, set it to use your custom PascalCaseStrategy, and then bind it to your SIRI POJOs.  The following is a Java desktop application showing a demonstration of the JSON parsing from a file (the file path is passed in via argument in main):
-~~~
-public static void main(String[] args) {
-
-    //Get JSON example from file
-    try {                   
-        File file = new File(args[0]);
-
-        ObjectMapper mapper = new ObjectMapper();
-
-        mapper.configure(DeserializationFeature.UNWRAP_ROOT_VALUE, true);            
-        mapper.configure(DeserializationFeature.ACCEPT_SINGLE_VALUE_AS_ARRAY, true);
-        mapper.configure(DeserializationFeature.ACCEPT_EMPTY_STRING_AS_NULL_OBJECT, true);
-        mapper.configure(DeserializationFeature.USE_JAVA_ARRAY_FOR_JSON_ARRAY, true);
- 
-        mapper.setPropertyNamingStrategy(new PascalCaseStrategy());
-
-        Siri siri = mapper.readValue(file, Siri.class);
-
-    } catch (IOException e) {
-        System.err.println("Error reading JSON input file" + e);
-    }
-}
-~~~
-
-Other items of note:
- 
-1. Jackson package names changed in version 2.0, so if you're using Maven be careful which artifacts you include from the Central Repository.  All packages for v2.0 and higher should be under com.fasterxml.jackson.*.  The above code is for v2.0.5.  
-
-2. The artifacts under the package name org.codehaus.jackson.* are for version 1.9.9 and lower - don't use these.  PropertyNamingStrategy was introduced in 1.8, but apparently there were some issues in the first releases related to this.
-
-3. When using PropertyNamingStrategy, note that in the translate() method you need to convert from camelCase to PascalCase (not the other way around).
+We've developed several tutorials based on what we've learned implementing the SiriRestClient, especially in the area of JSON and XML parsing on Android:
+* [Parsing JSON and XML on Android](https://github.com/CUTR-at-USF/SiriRestClient/wiki/Parsing-JSON-and-XML-on-Android) - Discusses how to use Jackson data binding to parse JSON and XML data in an Android app
+* [Modifying XML libraries for Android](https://github.com/CUTR-at-USF/SiriRestClient/wiki/Modifying-XML-libraries-for-Android) - Discusses the challenges of using XML parsing libraries on Android and how to overcome them
