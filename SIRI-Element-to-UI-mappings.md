@@ -20,29 +20,29 @@ As of September 2012, [MTA's Bus Time](http://bustime.mta.info/wiki/Developers/S
 
 We use the format of:
 
-`Element.Field` -> Description of field in user interface
+**Element.Field** -> Description of field in user interface
 
 For example:
 
-* `MonitoredVehicleJourney.PublishedLineName` -> Same as GTFS `routes.txt route_short_name` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), this should be "The route_short_name contains the short name of a route. This will often be a short, abstract identifier like '32', '100X', or 'Green' that riders use to identify a route, but which doesn't give any indication of what places the route serves."
+* **MonitoredVehicleJourney.PublishedLineName** -> Same as GTFS `routes.txt route_short_name` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), this should be "The route_short_name contains the short name of a route. This will often be a short, abstract identifier like '32', '100X', or 'Green' that riders use to identify a route, but which doesn't give any indication of what places the route serves."
 
 This page may also contain field descriptions that are not directly shown to the user, but are necessary for a mobile application to logically organize data that will be presented to the user.
 
 An example of a field that's not user-facing, but is necessary for organizing user-facing data:
 
-* `MonitoredVehicleJourney.LineRef` -> Same as GTFS `routes.txt route_id` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), "The route_id field contains an ID that uniquely identifies a route. The route_id is dataset unique."  Not intended to be customer-facing.  Customer-facing route descriptions should use `MonitoredVehicleJourney.PublishedLineName`, which is analogous to `routes.txt route_short_name`, or `MonitoredVehicleJourney.DestinationName`, which is analogous  to `routes.txt route_long_name`.
+* **MonitoredVehicleJourney.LineRef** -> Same as GTFS `routes.txt route_id` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), "The route_id field contains an ID that uniquely identifies a route. The route_id is dataset unique."  Not intended to be customer-facing.  Customer-facing route descriptions should use **MonitoredVehicleJourney.PublishedLineName**, which is analogous to `routes.txt route_short_name`, or **MonitoredVehicleJourney.DestinationName**, which is analogous  to `routes.txt route_long_name`.
 
 ### Common fields
   
 These fields are common to both Distance-based and Time-based SIRI deployments:
 
-* `MonitoredVehicleJourney.LineRef` -> Same as GTFS `routes.txt route_id` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), "The route_id field contains an ID that uniquely identifies a route. The route_id is dataset unique."  Not intended to be customer-facing.  Customer-facing route descriptions should use `MonitoredVehicleJourney.PublishedLineName`, which is analogous to `routes.txt route_short_name`, or `MonitoredVehicleJourney.DestinationName`, which is analogous  to `routes.txt route_long_name`.
+* **MonitoredVehicleJourney.LineRef** -> Same as GTFS `routes.txt route_id` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), "The route_id field contains an ID that uniquely identifies a route. The route_id is dataset unique."  Not intended to be customer-facing.  Customer-facing route descriptions should use **MonitoredVehicleJourney.PublishedLineName**, which is analogous to `routes.txt route_short_name`, or **MonitoredVehicleJourney.DestinationName**, which is analogous  to `routes.txt route_long_name`.
 
-* `MonitoredVehicleJourney.OperatorRef` -> Same as GTFS `routes.txt agency_id` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), "The agency_id field defines an agency for the specified route. This value is referenced from the [agency.txt file](https://developers.google.com/transit/gtfs/reference#agency_fields). Use this field when you are providing data for routes from more than one agency."
+* **MonitoredVehicleJourney.OperatorRef** -> Same as GTFS `routes.txt agency_id` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), "The agency_id field defines an agency for the specified route. This value is referenced from the [agency.txt file](https://developers.google.com/transit/gtfs/reference#agency_fields). Use this field when you are providing data for routes from more than one agency."
 
-* `MonitoredVehicleJourney.PublishedLineName` -> Same as GTFS `routes.txt route_short_name` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), this should be "The route_short_name contains the short name of a route. This will often be a short, abstract identifier like '32', '100X', or 'Green' that riders use to identify a route, but which doesn't give any indication of what places the route serves."
+* **MonitoredVehicleJourney.PublishedLineName** -> Same as GTFS `routes.txt route_short_name` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), this should be "The route_short_name contains the short name of a route. This will often be a short, abstract identifier like '32', '100X', or 'Green' that riders use to identify a route, but which doesn't give any indication of what places the route serves."
 
-* `MonitoredVehicleJourney.DestinationName` -> Same as GTFS `routes.txt route_long_name` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), "The route_long_name contains the full name of a route. This name is generally more descriptive than the route_short_name and will often include the route's destination or stop. If the route does not have a long name, please specify a route_short_name and use an empty string as the value for this field."
+* **MonitoredVehicleJourney.DestinationName** -> Same as GTFS `routes.txt route_long_name` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), "The route_long_name contains the full name of a route. This name is generally more descriptive than the route_short_name and will often include the route's destination or stop. If the route does not have a long name, please specify a route_short_name and use an empty string as the value for this field."
 
 ### Distance-based fields
 
@@ -54,12 +54,12 @@ TODO - fill in these fields
 
 These fields are specific to Time-based SIRI deployments:
 
-* `TODO - fill in` -> The *scheduled* arrival/departure times
-* `TODO - fill in` -> The *predicted* arrival/departure times
-* `TODO - fill in` -> Indicates that a trip shown in the results is *only* per the schedule.  That is, it is not currently being monitored by the real-time system.
+* **TODO - fill in** -> The *scheduled* arrival/departure times
+* **TODO - fill in** -> The *predicted* arrival/departure times
+* **TODO - fill in** -> Indicates that a trip shown in the results is *only* per the schedule.  That is, it is not currently being monitored by the real-time system.
 
 TODO - fill in these fields
 
 ## References
 
-* [MTA's Bus Time API - SIRI MonitoredVehicleJourney field definitions for Bus Time](http://bustime.mta.info/wiki/Developers/SIRIMonitoredVehicleJourney)
+* [MTA's Bus Time API - SIRI MonitoredVehicleJourney field definitions for Bus Time system](http://bustime.mta.info/wiki/Developers/SIRIMonitoredVehicleJourney)
