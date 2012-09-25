@@ -46,6 +46,8 @@ These fields are common to both Distance-based and Time-based SIRI deployments:
 
 * **MonitoredVehicleJourney.DestinationName** -> Same as GTFS `routes.txt route_long_name` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), "The route_long_name contains the full name of a route. This name is generally more descriptive than the route_short_name and will often include the route's destination or stop. If the route does not have a long name, please specify a route_short_name and use an empty string as the value for this field."
 
+TODO - finish these fields
+
 ### Distance-based fields
 
 These fields are specific to Distance-based SIRI deployments:
@@ -73,6 +75,8 @@ These fields are specific to Distance-based SIRI deployments:
 
 * **MonitoredVehicleJourney.MonitoredCall.Extensions.Distances.StopsFromCall** -> The number of stops on the vehicle's current trip until the stop in question, starting from 0, such as `6`.
 
+TODO - finish these fields
+
 ### Time-based fields
 
 These fields are specific to Time-based SIRI deployments:
@@ -81,7 +85,7 @@ These fields are specific to Time-based SIRI deployments:
 * **TODO - fill in** -> The *predicted* arrival/departure times
 * **TODO - fill in** -> Indicates that a trip shown in the results is *only* per the schedule.  That is, it is not currently being monitored by the real-time system.
 
-TODO - fill in these fields
+TODO - finish these fields
 
 ## References
 
