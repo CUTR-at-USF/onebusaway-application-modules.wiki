@@ -30,12 +30,14 @@ These fields are common to both Distance-based and Time-based SIRI deployments:
 
 TODO - fill in these fields
 
-## Distance-based
+## Distance-based fields
 
 These fields are specific to Distance-based SIRI deployments:
 
+TODO - fill in these fields
 
-## Time-based
+## Time-based fields
 
 These fields are specific to Time-based SIRI deployments:
 
+TODO - fill in these fields
