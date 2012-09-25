@@ -28,6 +28,8 @@ These fields are common to both Distance-based and Time-based SIRI deployments:
 
 * `MonitoredVehicleJourney.PublishedLineName` -> GTFS route_short_name.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), this should be "The route_short_name contains the short name of a route. This will often be a short, abstract identifier like '32', '100X', or 'Green' that riders use to identify a route, but which doesn't give any indication of what places the route serves."
 
+
+
 TODO - fill in these fields
 
 ## Distance-based fields
@@ -40,4 +42,12 @@ TODO - fill in these fields
 
 These fields are specific to Time-based SIRI deployments:
 
+* `TODO - fill in` -> The *scheduled* arrival/departure times
+* `TODO - fill in` -> The *predicted* arrival/departure times
+* `TODO - fill in` -> Indicates that a trip shown in the results is *only* per the schedule.  That is, it is not currently being monitored by the real-time system.
+
 TODO - fill in these fields
+
+## References
+
+* [MTA's Bus Time API - SIRI MonitoredVehicleJourney field definitions for Bus Time](http://bustime.mta.info/wiki/Developers/SIRIMonitoredVehicleJourney)
