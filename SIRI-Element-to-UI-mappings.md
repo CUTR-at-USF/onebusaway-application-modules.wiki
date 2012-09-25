@@ -1,5 +1,7 @@
 This page discusses how the SIRI element fields, especially the `MonitoredVehicleJourney` element, will be mapped to human-readable UI fields.  This is important to document so there is an understanding of data flow from OBA servers to mobile applications, which can be implemented by separate parties.
 
+We will reference the [General Transit Feed Specification (GTFS)](https://developers.google.com/transit/gtfs/) on this page where SIRI elements and fields map to GTFS fields, since GTFS is a well-understood transit data spec that is used in many user-facing applications such as [Google Transit](http://www.google.com/intl/en/landing/transit/#mdy), [OpenTripPlanner](http://opentripplanner.org), and [other applications](http://www.tinyurl.com/leverage-gtfs).
+
 ## Background
 
 In the current [OneBusAway (OBA) roadmap](https://github.com/OneBusAway/onebusaway/wiki/Roadmap), we expect that the RESTful Mobile SIRI APIs (currently in use in OBA-NYC) will replace the existing "Real-time APIs" in the onebusaway-api-webapp project.  However, the OBA "Discovery APIs" for static transit information (generated from a GTFS feed) will remain in use.  Some of the existing OBA API's provide a mix of real-time and "discovery" information; these will be partially deprecated.
