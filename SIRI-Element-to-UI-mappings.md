@@ -1,6 +1,6 @@
 This page discusses how the SIRI element fields, especially the `MonitoredVehicleJourney` element, will be mapped to human-readable UI fields.  This is important to document so there is an understanding of data flow from OBA servers to mobile applications, which can be implemented by separate parties.
 
-We will reference the [General Transit Feed Specification (GTFS)](https://developers.google.com/transit/gtfs/) on this page where SIRI elements and fields map to GTFS fields, since GTFS is a well-understood transit data spec that is used in many user-facing applications such as [Google Transit](http://www.google.com/intl/en/landing/transit/#mdy), [OpenTripPlanner](http://opentripplanner.org), and [other applications](http://www.tinyurl.com/leverage-gtfs).
+We reference the [General Transit Feed Specification (GTFS)](https://developers.google.com/transit/gtfs/) on this page where SIRI elements and fields map to GTFS fields, since GTFS is a well-understood transit data spec that is used in many user-facing applications such as [Google Transit](http://www.google.com/intl/en/landing/transit/#mdy), [OpenTripPlanner](http://opentripplanner.org), and [other applications](http://www.tinyurl.com/leverage-gtfs).
 
 ## Background
 
