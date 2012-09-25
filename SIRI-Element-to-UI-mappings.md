@@ -20,13 +20,13 @@ We use the format of:
 
 For example:
 
-* `MonitoredVehicleJourney.PublishedLineName` -> Same as GTFS `routes.txt route_short_name`.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), this should be "The route_short_name contains the short name of a route. This will often be a short, abstract identifier like '32', '100X', or 'Green' that riders use to identify a route, but which doesn't give any indication of what places the route serves."
+* `MonitoredVehicleJourney.PublishedLineName` -> Same as GTFS `routes.txt route_short_name` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), this should be "The route_short_name contains the short name of a route. This will often be a short, abstract identifier like '32', '100X', or 'Green' that riders use to identify a route, but which doesn't give any indication of what places the route serves."
 
 ## Common fields
   
 These fields are common to both Distance-based and Time-based SIRI deployments:
 
-* `MonitoredVehicleJourney.PublishedLineName` -> Same as GTFS `routes.txt route_short_name`.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), this should be "The route_short_name contains the short name of a route. This will often be a short, abstract identifier like '32', '100X', or 'Green' that riders use to identify a route, but which doesn't give any indication of what places the route serves."
+* `MonitoredVehicleJourney.PublishedLineName` -> Same as GTFS `routes.txt route_short_name` field.  Per [GTFS routes.txt spec](https://developers.google.com/transit/gtfs/reference#routes_fields), this should be "The route_short_name contains the short name of a route. This will often be a short, abstract identifier like '32', '100X', or 'Green' that riders use to identify a route, but which doesn't give any indication of what places the route serves."
 
 
 
