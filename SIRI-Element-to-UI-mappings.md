@@ -58,18 +58,18 @@ These fields are specific to Distance-based SIRI deployments:
     * Show distance in miles if and only if:
         * `(distance in miles to _immediate next stop_ is > D) OR (distance in stops to current stop is > N AND distance in miles to current stop > E)`
     * In other words, show distance in stops if and only if (the below is just the inverse of the above, according to DeMorgan's law):
-        `(distance in miles to _immediate next stop_ is <= D) AND (distance in stops to current stop <= N OR distance in miles to current stop <= E)`
+        * `(distance in miles to _immediate next stop_ is <= D) AND (distance in stops to current stop <= N OR distance in miles to current stop <= E)`
     * Show "approaching" if and only if:
         * `distance_in_miles to immediate next stop < P`
     * Show "at stop" if and only if:
         * `distance_in_miles to immediate next stop < T`
     * Current Parameter Values:
-        * Parameter	Value    
-            * D	        .5 miles
-            * N	        3 stops
-            * E	        .5 miles
-            * P	        500 feet
-            * T	        100 feet
+        * Parameter - Value    
+            * D - .5 miles
+            * N - 3 stops
+            * E	- .5 miles
+            * P	- 500 feet
+            * T	- 100 feet
 
 * **MonitoredVehicleJourney.MonitoredCall.Extensions.Distances.StopsFromCall** -> The number of stops on the vehicle's current trip until the stop in question, starting from 0, such as `6`.
 
