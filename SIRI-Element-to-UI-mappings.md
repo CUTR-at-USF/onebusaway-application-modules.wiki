@@ -75,8 +75,6 @@ These fields are specific to Distance-based SIRI deployments:
 
 * **MonitoredVehicleJourney.MonitoredCall.Extensions.Distances.StopsFromCall** -> The number of stops on the vehicle's current trip until the stop in question, starting from 0, such as `6`.
 
-TODO - finish these fields
-
 ### Time-based fields
 
 These fields are specific to Time-based SIRI deployments:
