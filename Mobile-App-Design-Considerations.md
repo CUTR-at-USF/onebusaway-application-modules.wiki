@@ -15,13 +15,23 @@ Also check out the [SIRI Element to UI Mappings](https://github.com/OneBusAway/o
 
 ## Design Considerations
 
+### Overview
+
 In general, we suggest using the JSON interfaces for OneBusAway.  JSON is a more compact representation of data than XML, and therefore more efficient.  This means less data sent over the wireless network and better battery life for a mobile phone.
+
+### Format of SIRI responses
+
+To conform with the SIRI standard, XML content is in PascalCase (i.e., not camelCase).
+
+However this presents a problem for certain attributes, as the `xml:lang` attribute must remain lower-case because of [XML language attribute definition](http://www.w3.org/TR/REC-xml/#sec-lang-tag).
+
+### Platform-specific information
 
 Below are some pointers for developing OneBusAway apps on various mobile platforms.
 
-### Android
+#### Android
 
-##### Real-time mobile SIRI API - JSON and XML parsing
+###### Real-time mobile SIRI API - JSON and XML parsing
 
 We've created [Siri Rest Client](https://github.com/CUTR-at-USF/SiriRestClient/wiki), an open-source reference implementation Android app that shows how to access and parse SIRI data in both JSON and XML format.  Feel free to use this project as a basis for your app, as the source code is licensed under [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html).
 
