@@ -45,7 +45,7 @@ Below are some pointers for developing OneBusAway apps on various mobile platfor
 
 ##### Android
 
-####### Real-time mobile SIRI API - JSON and XML parsing
+###### Real-time mobile SIRI API - JSON and XML parsing
 
 We've created [Siri Rest Client](https://github.com/CUTR-at-USF/SiriRestClient/wiki), an open-source reference implementation Android app that shows how to access and parse SIRI data in both JSON and XML format.  Feel free to use this project as a basis for your app, as the source code is licensed under [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html).
 
