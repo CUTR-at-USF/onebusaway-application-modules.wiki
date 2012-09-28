@@ -35,7 +35,12 @@ JSON:
 
 Java-based JSON and XML data binding parsers such as Jackson can [typically be configured to handle PascalCase](https://github.com/CUTR-at-USF/SiriRestClient/wiki/Parsing-JSON-and-XML-on-Android), even though they typically expect camelCase, since the Java POJOs used in data binding typically define fields in camelCase.
 
-However this presents a problem for certain attributes, as the `xml:lang` attribute must remain lower-case because of [XML language attribute definition defined by W3C](http://www.w3.org/TR/REC-xml/#sec-lang-tag).  Therefore, if you configure your JSON or XML parser to use PascalCase for elements, be aware that you will need to configure it to make an exception for attributes such as `xml:lang`.
+However this presents a problem for certain attributes.  Consider the following XML:
+~~~
+<Summary xml:lang="EN">b/d 1:00pm until f/n. local and express buses run w/delays & detours. POTUS visit in MANH. Allow additional travel time Details at www.mta.info</Summary>
+~~~
+
+The `xml:lang` attribute must remain lower-case because of [XML language attribute definition defined by W3C](http://www.w3.org/TR/REC-xml/#sec-lang-tag).  Therefore, if you configure your JSON or XML parser to use PascalCase for elements, be aware that you will need to configure it to make an exception for attributes such as `xml:lang`.
 
 TODO - add how to handle xml:lang in Jackson, also add this to SiriRestClient pages.
 
