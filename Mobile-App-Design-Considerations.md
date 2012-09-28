@@ -21,17 +21,31 @@ In general, we suggest using the JSON interfaces for OneBusAway.  JSON is a more
 
 ### Format of SIRI responses
 
-To conform with the SIRI standard, XML content is in PascalCase (i.e., not camelCase).
+To conform with the [SIRI standard](http://www.kizoom.com/standards/siri/), XML and JSON element labels are in PascalCase (i.e., not camelCase, where the first letter is lower-case).
 
-However this presents a problem for certain attributes, as the `xml:lang` attribute must remain lower-case because of [XML language attribute definition](http://www.w3.org/TR/REC-xml/#sec-lang-tag).
+XML:
+~~~
+<RecordedAtTime>2012-09-12T09:27:52.867-04:00</RecordedAtTime>
+~~~
+
+JSON:
+~~~
+"RecordedAtTime":"2012-08-21T12:07:21.485-04:00"
+~~~
+
+Java-based JSON and XML data binding parsers such as Jackson can [typically be configured to handle PascalCase](https://github.com/CUTR-at-USF/SiriRestClient/wiki/Parsing-JSON-and-XML-on-Android), even though they typically expect camelCase, since the Java POJOs used in data binding typically define fields in camelCase.
+
+However this presents a problem for certain attributes, as the `xml:lang` attribute must remain lower-case because of [XML language attribute definition](http://www.w3.org/TR/REC-xml/#sec-lang-tag).  Therefore, if you configure your JSON or XML parser to use PascalCase for elements, be aware that you will need to configure it to make an exception for attributes such as `xml:lang`.
+
+TODO - add how to handle xml:lang in Jackson, also add this to SiriRestClient pages.
 
 ### Platform-specific information
 
 Below are some pointers for developing OneBusAway apps on various mobile platforms.
 
-#### Android
+##### Android
 
-###### Real-time mobile SIRI API - JSON and XML parsing
+####### Real-time mobile SIRI API - JSON and XML parsing
 
 We've created [Siri Rest Client](https://github.com/CUTR-at-USF/SiriRestClient/wiki), an open-source reference implementation Android app that shows how to access and parse SIRI data in both JSON and XML format.  Feel free to use this project as a basis for your app, as the source code is licensed under [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html).
 
