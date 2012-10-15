@@ -2,7 +2,11 @@ In the current [OneBusAway roadmap](https://github.com/OneBusAway/onebusaway/wik
 
 Below is a list of all of the current OBA API services, grouped by the degree of planned deprecation.A list of APIs to be added (i.e. SIRI services) follows after.  Check out the [OneBusAway REST API documentation](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) for information about the OBA APIs as they exist today.  If you're interested in the mobile SIRI API, check out the [SIRI Web Service API](https://github.com/OneBusAway/onebusaway/wiki/SIRI-Web-Service-API) page.  If you're interested in how the SIRI APIs Elements and fields map to user-facing transit information, please see the [SIRI Element to UI Mappings](https://github.com/OneBusAway/onebusaway-application-modules/wiki/SIRI-Element-to-UI-mappings) page.
 
-### OBA API's to Keep Entirely###
+##Deprecation vs Configuration##
+While there is general agreement that the exclusive use of standards-based API's for real-time information is a good goal, it is also recognized by the OBA community that a number of live deployments include the full OBA API, which is being used by a local ecosystem of app developers.  As such, a short/medium-term approach to unifying the OBA codebase across a range of deployments is to make the elements described below as deprecated configurable.  In other words, allow these elements to be removed by configuration actions taken at deploy-time.
+
+
+## OBA API's to Keep Entirely##
 These API's will be kept in their entirety because they have no real-time information and serve purely "Discovery" purposes.
 
 * agencies-with-coverage - list all supported agencies along with the center of their coverage area
@@ -19,7 +23,7 @@ These API's will be kept in their entirety because they have no real-time inform
 * schedule-for-stop - get the full schedule for a stop on a particular day
 * current-time - retrieve the current system time
 
-### OBA API's to Partially Deprecate ###
+## OBA API's to Partially Deprecate ##
 These API's will be modified to remove any real-time data.  They are to be kept in part because they do provide some useful "Discovery" purposes.
 
 * trip-details - get extended details for a specific trip.  _The ability to receive tripStatus information will be removed._
@@ -29,7 +33,7 @@ These API's will be modified to remove any real-time data.  They are to be kept 
 * trips-for-location - get active trips near a location.  _The ability to receive tripStatus information will be removed._
 * trips-for-route - get active trips for a route.  _The ability to receive tripStatus information will be removed._
 
-### OBA API's to Entirely Deprecate ###
+## OBA API's to Entirely Deprecate ##
 These API's will be removed in their entirety because they serve no "Discovery" purposes.
 
 * trip-for-vehicle - get extended trip details for current trip of a specific transit vehicle
@@ -38,7 +42,7 @@ These API's will be removed in their entirety because they serve no "Discovery" 
 * cancel-alarm - cancel a registered alarm
 
 
-### SIRI API's to Support or Add ###
+## SIRI API's to Support or Add ##
 [Mobile SIRI APIs](http://bustime.mta.info/wiki/Developers/SIRIIntro) (***ADD***) - a set of APIs to retrieve real-time transit data (e.g., what time is the bus estimated to arrive at my stop? How far is the bus from my stop?) that were ratified as an official ["Service Interface for Real Time Information (SIRI)"](http://www.kizoom.com/standards/siri/) standard by the [CEN European Committee for Standardization](http://www.cen.eu/cen/pages/default.aspx).  These APIs were first deployed as part of the MTA Bus Time project, and they will eventually replace the OBA real-time APIs in the main OBA project.
 
 These APIs differ from the standard SIRI specification since the mobile SIRI API is designed to be REST-ful and supports Javascript Object Notation (JSON) encoding as well as XML encoding.  However, the forthcoming 2.0 version of the SIRI specification explicitly allows for these mobile/developer-friendly changes.
