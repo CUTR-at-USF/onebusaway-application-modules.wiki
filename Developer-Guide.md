@@ -267,9 +267,7 @@ To compile the GWT sources, go to the command line and go to the **root** `onebu
 
 This will compile and package the GWT modules in the `onebusaway-webapp/target/gwt` directory.
 
-Once compiled, you need to copy the GWT output into your deployed webapp.  
-
-There is a helper Java class that will examine the `onebusaway-webapp/pom.xml` and copy the GWT resources into the deployed webapp:
+Once compiled, you need to copy the GWT output into your deployed webapp.  There is a helper Java class that will examine the `onebusaway-webapp/pom.xml` and copy the GWT resources into the deployed webapp:
 
     org.onebusaway.presentation.impl.CopyCompiledGwtResourcesMain
 
