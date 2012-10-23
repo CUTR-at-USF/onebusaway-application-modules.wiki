@@ -2,6 +2,35 @@ This is project is OneBusAway software modified for a Tampa, FL deployment.
 
 If you're looking for the main OneBusAway project, please see the [OneBusAway Application Suite wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki).
 
-## Deployment
+## OneBusAway Tampa Website
 
 You can find the active OneBusAway instance for Tampa, FL at http://www.usf.edu/onebusaway.
+
+## Deployment Instructions - For the OBA Tampa team
+
+To deploy new WAR files to OBA Tampa, use the code in this Github repository and the [data-sources.xml] files [here](https://docs.google.com/open?id=0B8oU647elPShaU9fSDJmR3U5bmM).  You'll need to rename each of the XML files to just `data-sources.xml` and put in the respective project `/src/main/resources folders`.
+
+Then, build the projects using the instructions at the primary [OBA Developer Installation page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) (be sure to follow the instructions for building the Google Web Toolkit components).
+
+For the onebusaway-transit-data-federation webapp, onebusaway-api-webapp, and the onebusaway-webapp projects, you'll need to right-click on each and do "Export->WAR file".  Select a place to save the WAR file on your local computer, and select the option to "Optimize for Tomcat v6".
+
+Remote desktop into `onebusaway.forest.usf.edu`.
+
+Stop the Tomcat server by right-clicking on the `OneBusAway - Tomcat port 80` icon in the lower-right hand corner of the screen and then clicking `Stop service`.  Wait for the service to stop.
+
+Delete the current WAR files and folders for onebusaway-transit-data-federation webapp, onebusaway-api-webapp, and the onebusaway-webapp from the server directory `C:\Program Files\Apache Software Foundation\Tomcat 6.0\webapps`.  Place the 3 new WAR files in this directory, and then re-start Tomcat by right-clicking on the `OneBusAway - Tomcat port 80` icon in the lower-right hand corner of the screen and then clicking `Start service`.  This may take several minutes for the server to initialize and the website to come back up.
+
+### Adding real-time data
+
+We're using our [HART-GTFS-realtime-Generator software](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki) to make HART's AVL data available to OBA via a GTFS-realtime feed.  This software also runs on the same server `onebusaway.forest.usf.edu`, but uses an embedded [Jetty](http://jetty.codehaus.org/jetty/) web server running on port 8088.
+
+To deploy a new version of the HART-GTFS-realtime-Generator software, the following two updated files should be placed in the `C:\OneBusAway\GTFS-realtimeGenerator\application` folder on the server:
+
+* cutr-gtfs-realtime-hart-0.0.1-SNAPSHOT-withAllDependencies.jar - Java file that contains the HART-GTFS-realtime-Generator software
+* cutr-gtfs-realtime-hart-autorun.bat - batch file that is executed by a Windows Service on startup to configure and start the HART-GTFS-realtime-Generator software by executing the cutr-gtfs-realtime-hart-0.0.1-SNAPSHOT-withAllDependencies.jar file.
+
+You should be able to see the GTFS-realtime feed in plain text format by visiting the below two links:
+
+* http://onebusaway.forest.usf.edu:8088/trip-updates?debug - For estimate arrival time updates
+* http://onebusaway.forest.usf.edu:8088/vehicle-positions?debug - For vehicle positions
+
