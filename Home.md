@@ -8,7 +8,7 @@ You can find the active OneBusAway instance for Tampa, FL at http://www.usf.edu/
 
 ## Deployment Instructions - For the OBA Tampa team
 
-To deploy new WAR files to OBA Tampa, use the code in this Github repository and the [data-sources.xml] files [here](https://docs.google.com/open?id=0B8oU647elPShaU9fSDJmR3U5bmM).  You'll need to rename each of the XML files to just `data-sources.xml` and put in the respective project `/src/main/resources folders`.
+To deploy new WAR files to OBA Tampa, use the code in this Github repository and the data-sources.xml files [here](https://docs.google.com/open?id=0B8oU647elPShaU9fSDJmR3U5bmM).  You'll need to rename each of the XML files to just `data-sources.xml` and put in the respective project `/src/main/resources folders`.
 
 Then, build the projects using the instructions at the primary [OBA Developer Installation page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) (be sure to follow the instructions for building the Google Web Toolkit components).
 
