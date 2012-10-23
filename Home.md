@@ -26,11 +26,11 @@ We're using our [HART-GTFS-realtime-Generator software](https://github.com/CUTR-
 
 To deploy a new version of the HART-GTFS-realtime-Generator software, the following two updated files should be placed in the `C:\OneBusAway\GTFS-realtimeGenerator\application` folder on the server:
 
-* cutr-gtfs-realtime-hart-0.0.1-SNAPSHOT-withAllDependencies.jar - Java file that contains the HART-GTFS-realtime-Generator software
-* cutr-gtfs-realtime-hart-autorun.bat - batch file that is executed by a Windows Service on startup to configure and start the HART-GTFS-realtime-Generator software by executing the cutr-gtfs-realtime-hart-0.0.1-SNAPSHOT-withAllDependencies.jar file.
+* *cutr-gtfs-realtime-hart-0.0.1-SNAPSHOT-withAllDependencies.jar* - Java file that contains the HART-GTFS-realtime-Generator software
+* *cutr-gtfs-realtime-hart-autorun.bat* - batch file that is executed by a Windows Service on startup to configure and start the HART-GTFS-realtime-Generator software by executing the cutr-gtfs-realtime-hart-0.0.1-SNAPSHOT-withAllDependencies.jar file.
 
 You should be able to see the GTFS-realtime feed in plain text format by visiting the below two links:
 
-* http://onebusaway.forest.usf.edu:8088/trip-updates?debug - For estimate arrival time updates
-* http://onebusaway.forest.usf.edu:8088/vehicle-positions?debug - For vehicle positions
+* *http://onebusaway.forest.usf.edu:8088/trip-updates?debug* - For estimate arrival time updates
+* *http://onebusaway.forest.usf.edu:8088/vehicle-positions?debug* - For vehicle positions
 
