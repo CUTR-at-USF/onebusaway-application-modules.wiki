@@ -33,3 +33,7 @@ You should be able to see the GTFS-realtime feed in plain text format by visitin
 
 * *http://onebusaway.forest.usf.edu:8088/trip-updates?debug* - For estimate arrival time updates
 * *http://onebusaway.forest.usf.edu:8088/vehicle-positions?debug* - For vehicle positions
+
+### XWiki Instance
+
+All OBA Tampa website content (e.g., text, images, etc.) is managed through an XWiki instance running on onebusaway.forest.usf.edu on port 8081.  It is installed to the location `C:\OneBusAway\XWiki\XWiki_Enterprise_4.2`, and can be started by double-clicking on the file `start_xwiki.bat`, and can be stopped by double-clicking on the file `stop_xwiki.bat`.  `start_xwiki.bat` can be edited to change the port number if needed.  NOTE: if the XWiki port number is changed, the OBA-webapp data-sources.xml file will also need to be changed to point to the new port number.
