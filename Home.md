@@ -37,3 +37,21 @@ You should be able to see the GTFS-realtime feed in plain text format by visitin
 ### XWiki Instance
 
 All OBA Tampa website content (e.g., text, images, etc.) is managed through an XWiki instance ([XWiki Enterprise 4.2](http://enterprise.xwiki.org/xwiki/bin/view/Main/Download)) running on onebusaway.forest.usf.edu on port 8081.  It is installed to the location `C:\OneBusAway\XWiki\XWiki_Enterprise_4.2`, and can be started by double-clicking on the file `start_xwiki.bat`, and can be stopped by double-clicking on the file `stop_xwiki.bat`.  `start_xwiki.bat` can be edited to change the port number if needed.  NOTE: if the XWiki port number is changed, the OBA-webapp data-sources.xml file will also need to be changed and redeployed to point to the new port number.
+
+## Maintenance Instructions - For the OBA Tampa team
+
+Every time HART updates their GTFS data, we need to follow the following steps:
+
+1. Build the OBA graph with the new HART data on your computer
+   * Put new HART GTFS data in the directory `C:\OneBusAway\HART_GTFS\HART_GTFS_fixed.zip`.
+   * Execute `org.onebusaway.transit_data_federation.bundle.FederatedTransitDataBundleCreatorMain` in the OBA project [**onebusaway-transit-data-federation-builder**](https://github.com/CUTR-at-USF/onebusaway-application-modules/tree/master/onebusaway-transit-data-federation-builder) with the Program Arguments of `C:\OneBusAway\HART_GTFS\HART_GTFS_fixed.zip C:\OneBusAway\bundle` and VM arguments of `-Xmx4000m`.  This will produce new bundle files in the directory `C:\OneBusAway\bundle`.
+
+2. Remote Desktop into the server onebusaway.forest.usf.edu
+
+3. Copy the files created on today's date from the directory `C:\OneBusAway\bundle` on your computer and paste them using Remote Desktop into the directories `C:\OneBusAway\bundle`, `C:\OneBusAway\bundle_api_webapp`, and `C:\OneBusAway\bundle_webapp` on the server onebusaway.forest.usf.edu, overwriting the current files in that directory with the same file names.
+
+3. In Remote Desktop on onebusaway.forest.usf.edu, right-click on the "OneBusAway - Tomcat 6 Port 80" icon in the status bar in the lower-right hand corner of the screen, and select "Stop Service."  This will stop the OBA service and the http://www.usf.edu/onebusaway website will not be available until the service is restarted.
+
+4. Right-click on the "OneBusAway - Tomcat 6 Port 80" icon in the status bar again, and select "Start Service."  This will start the OBA service and the http://www.usf.edu/onebusaway website should become available again with the newly loaded bundle data.
+
+As of Nov. 13, 2012, there are errors with HART's public GTFS data ([see Issue #9](https://github.com/CUTR-at-USF/onebusaway-application-modules/issues/9)) which requires HART to send a special post-processed GTFS data file to the USF team before OBA can be updated, so the public GTFS data cannot be used to update OBA.  Therefore, step number 1 currently requires that a GTFS zip file be received from HART and manually placed in a directory so a bundle can be built.
