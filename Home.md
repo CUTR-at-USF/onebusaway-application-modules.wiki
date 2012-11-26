@@ -55,3 +55,16 @@ Every time HART updates their GTFS data, we need to follow the following steps:
 4. Right-click on the "OneBusAway - Tomcat 6 Port 80" icon in the status bar again, and select "Start Service."  This will start the OBA service and the http://www.usf.edu/onebusaway website should become available again with the newly loaded bundle data.
 
 As of Nov. 13, 2012, there are errors with HART's public GTFS data ([see Issue #9](https://github.com/CUTR-at-USF/onebusaway-application-modules/issues/9)) which requires HART to send a special post-processed GTFS data file to the USF team before OBA can be updated, so the public GTFS data cannot be used to update OBA.  Therefore, Step #1 currently requires that a GTFS zip file be received from HART and manually placed in a directory so a bundle can be built.
+
+## OneBusAway Android app for Tampa
+
+We are currently working with the developer of the original OneBusAway Android app in Seattle, WA to make this app available in Tampa by [supporting multiple "regions"](https://github.com/paulcwatts/onebusaway-android/tree/feature/MultiRegion).  However, this app isn't yet available to the public and is still undergoing testing.
+
+In the meantime, Tampa OneBusAway users can follow these steps to get the existing OneBusAway Android app on Google Play to work in Tampa:
+
+1. Download the current OBA app from [Google Play](https://play.google.com/store/apps/details?id=com.joulespersecond.seattlebusbot)
+2. Start the app, hit the Menu key, Tap on “Help->Preferences->OneBusAway API Server”
+3. In the dialog that pops up, delete the current text, and enter “onebusaway.forest.usf.edu/onebusaway-api-webapp” (without the quotes).  
+4. Tap Ok, and then hit the “Back” button to return to the main map screen in OBA app.
+
+This should point the app at our Tampa OBA server.  If you tap on the "My Location" icon, you should see buses on the map in Tampa, and be able to see estimated arrival times when tapping on each bus.
