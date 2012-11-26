@@ -64,7 +64,7 @@ We are currently working with the developer of the original OneBusAway Android a
 
 In the meantime, Tampa OneBusAway users can follow these steps to get the existing OneBusAway Android app on Google Play to work in Tampa on any Android phone:
 
-1. Download the current OBA app from [Google Play](https://play.google.com/store/apps/details?id=com.joulespersecond.seattlebusbot)
+1. Download the current OneBusAway app from [Google Play](https://play.google.com/store/apps/details?id=com.joulespersecond.seattlebusbot)
 2. Start the app, hit the Menu key, Tap on “Help->Preferences->OneBusAway API Server”
 3. In the dialog that pops up, delete the current text, and enter “onebusaway.forest.usf.edu/onebusaway-api-webapp” (without the quotes).  See the screenshot to the right for how this screen should look on your phone.
 4. Tap Ok, and then hit the “Back” button to return to the main map screen in OBA app.
