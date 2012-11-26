@@ -62,7 +62,7 @@ As of Nov. 13, 2012, there are errors with HART's public GTFS data ([see Issue #
 
 We are currently working with the developer of the original OneBusAway Android app in Seattle, WA to make this app available in Tampa by [supporting multiple "regions"](https://github.com/paulcwatts/onebusaway-android/tree/feature/MultiRegion).  However, this app isn't yet available to the public and is still undergoing testing.
 
-In the meantime, Tampa OneBusAway users can follow these steps to get the existing OneBusAway Android app on Google Play to work in Tampa:
+In the meantime, Tampa OneBusAway users can follow these steps to get the existing OneBusAway Android app on Google Play to work in Tampa on any Android phone:
 
 1. Download the current OBA app from [Google Play](https://play.google.com/store/apps/details?id=com.joulespersecond.seattlebusbot)
 2. Start the app, hit the Menu key, Tap on “Help->Preferences->OneBusAway API Server”
