@@ -38,6 +38,13 @@ You should be able to see the GTFS-realtime feed in plain text format by visitin
 
 All OBA Tampa website content (e.g., text, images, etc.) is managed through an XWiki instance ([XWiki Enterprise 4.2](http://enterprise.xwiki.org/xwiki/bin/view/Main/Download)) running on onebusaway.forest.usf.edu on port 8081.  It is installed to the location `C:\OneBusAway\XWiki\XWiki_Enterprise_4.2`, and can be started by double-clicking on the file `start_xwiki.bat`, and can be stopped by double-clicking on the file `stop_xwiki.bat`.  `start_xwiki.bat` can be edited to change the port number if needed.  NOTE: if the XWiki port number is changed, the OBA-webapp data-sources.xml file will also need to be changed and redeployed to point to the new port number.
 
+### Mobile Apps
+
+For the OBA mobile apps to work with OneBusAway, you must add the following keys to the data-sources.xml file for the opentripplanner-api-webapp:
+
+* Android: v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=
+* iPhone: org.onebusaway.iphone
+
 ## Maintenance Instructions - For the OBA Tampa team
 
 Every time HART updates their GTFS data, we need to follow the following steps:
