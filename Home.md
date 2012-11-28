@@ -40,7 +40,7 @@ You should be able to see the GTFS-realtime feed in plain text format by visitin
 
 All OBA Tampa website content (e.g., text, images, etc.) is managed through an XWiki instance ([XWiki Enterprise 4.2](http://enterprise.xwiki.org/xwiki/bin/view/Main/Download)) running on onebusaway.forest.usf.edu on port 8081.  It is installed to the location `C:\OneBusAway\XWiki\XWiki_Enterprise_4.2`, and can be started by double-clicking on the file `start_xwiki.bat`, and can be stopped by double-clicking on the file `stop_xwiki.bat`.  `start_xwiki.bat` can be edited to change the port number if needed.  NOTE: if the XWiki port number is changed, the OBA-webapp data-sources.xml file will also need to be changed and redeployed to point to the new port number.
 
-### Mobile Apps
+### Mobile App Server Configuration
 
 For the OBA mobile apps to work with OneBusAway, the following keys must be added to the data-sources.xml file for the opentripplanner-api-webapp:
 
@@ -48,6 +48,7 @@ For the OBA mobile apps to work with OneBusAway, the following keys must be adde
 * **iPhone:** `org.onebusaway.iphone`
 * **Windows Phone 7:** `v1_C5+aiesgg8DxpmG1yS2F/pj2zHk=c3BoZW5yeUBnbWFpbC5jb20=`
 
+Note that we are still working on a permanent solution to provide the Android app to Tampa OBA users (see the entry at the bottom of this page).  iPhone and Windows Phone 7 mobile apps currently aren't available for Tampa OBA users.
 
 ## Maintenance Instructions - For the OBA Tampa team
 
