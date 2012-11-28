@@ -42,10 +42,12 @@ All OBA Tampa website content (e.g., text, images, etc.) is managed through an X
 
 ### Mobile Apps
 
-For the OBA mobile apps to work with OneBusAway, you must add the following keys to the data-sources.xml file for the opentripplanner-api-webapp:
+For the OBA mobile apps to work with OneBusAway, the following keys must be added to the data-sources.xml file for the opentripplanner-api-webapp:
 
-* Android: v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=
-* iPhone: org.onebusaway.iphone
+* **Android:** `v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=`
+* **iPhone:** `org.onebusaway.iphone`
+* **Windows Phone 7:** `v1_C5+aiesgg8DxpmG1yS2F/pj2zHk=c3BoZW5yeUBnbWFpbC5jb20=`
+
 
 ## Maintenance Instructions - For the OBA Tampa team
 
