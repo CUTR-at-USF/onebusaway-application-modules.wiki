@@ -8,7 +8,7 @@ You can find the active OneBusAway instance for Tampa, FL at http://www.usf.edu/
 
 ## Deployment Instructions - For the OBA Tampa team
 
-**Note:** if you're testing new OBA webapps on your local PC, you must use the full machine name of your USF computer (e.g., USF111111.cutr.usf.edu), and not localhost, when testing from a browser.  This is because the Google Maps API used in OBA is restricted to servers running in the *.usf.edu domain.  To change the valid domains for the Google Maps API key, have someone with credentials change this in the [Google API console](https://code.google.com/apis/console/).
+**Note:** if you're testing new OBA webapps on your local PC using the CUTR-at-USF OBA code (i.e., this Github project), you must use the full machine name of your USF computer (e.g., USF111111.cutr.usf.edu), and not localhost, when testing from a browser.  This is because the Google Maps API used in OBA is restricted to servers running in the *.usf.edu domain.  To change the valid domains for the Google Maps API key, have someone with credentials change this in the [Google API console](https://code.google.com/apis/console/).
 
 To deploy new WAR files to OBA Tampa, use the code in this Github repository and the data-sources.xml files [here](https://docs.google.com/open?id=0B8oU647elPShaU9fSDJmR3U5bmM).  You'll need to rename each of the XML files to just `data-sources.xml` and put in the respective project `/src/main/resources folders`.
 
