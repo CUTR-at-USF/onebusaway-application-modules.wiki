@@ -48,7 +48,7 @@ For the OBA mobile apps to work with OneBusAway, the following keys must be adde
 * **iPhone:** `org.onebusaway.iphone`
 * **Windows Phone 7:** `v1_C5+aiesgg8DxpmG1yS2F/pj2zHk=c3BoZW5yeUBnbWFpbC5jb20=`
 
-Note that we are still working on a permanent solution to provide the Android app to Tampa OBA users (see the entry at the bottom of this page).  iPhone and Windows Phone 7 mobile apps currently aren't available for Tampa OBA users.
+Note that we are still working on a permanent solution to provide the Android app to Tampa OBA users (see the entry at the bottom of this page).  iPhone and Windows Phone 7 mobile apps currently aren't available for Tampa OBA users.  See [this page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Mobile-App-Design-Considerations) for more general mobile app configuration info.
 
 ## Maintenance Instructions - For the OBA Tampa team
 
