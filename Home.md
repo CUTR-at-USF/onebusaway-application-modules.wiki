@@ -40,6 +40,10 @@ You should be able to see the GTFS-realtime feed in plain text format by visitin
 
 All OBA Tampa website content (e.g., text, images, etc.) is managed through an XWiki instance ([XWiki Enterprise 4.2](http://enterprise.xwiki.org/xwiki/bin/view/Main/Download)) running on onebusaway.forest.usf.edu on port 8081.  It is installed to the location `C:\OneBusAway\XWiki\XWiki_Enterprise_4.2`, and can be started by double-clicking on the file `start_xwiki.bat`, and can be stopped by double-clicking on the file `stop_xwiki.bat`.  `start_xwiki.bat` can be edited to change the port number if needed.  NOTE: if the XWiki port number is changed, the OBA-webapp data-sources.xml file will also need to be changed and redeployed to point to the new port number.
 
+### Database Server
+
+We are currently using MySQL as a database server, running on the onebusaway.forest.usf.edu machine on port 3306.  This database server is only accessible locally from software running on onebusaway.forest.usf.edu.  The MySQL server is set up to start via a Windows Service `MySQL-OneBusAway` that starts at Windows startup.
+
 ### Mobile App Server Configuration
 
 For the OBA mobile apps to work with OneBusAway, the following keys must exist in the data-sources.xml file for the opentripplanner-api-webapp:
