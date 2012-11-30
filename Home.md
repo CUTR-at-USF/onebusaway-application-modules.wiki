@@ -82,7 +82,7 @@ As of Nov. 13, 2012, there are errors with HART's public GTFS data ([see Issue #
 
 If you're an admin user for the Tampa OBA instance, you can create "service alerts" via the OBA admin page that users of the OBA website and mobile apps will see when they access a page related to an affected route/stop.  
 
-To access the OBA admin page Service Alerts management page, click [here](http://onebusaway.forest.usf.edu/onebusaway-webapp/admin/console/service-alerts!agency.action?agencyId=Hillsborough+Area+Regional+Transit).  You'll be prompted to login if you're not currently logged in.
+To access the OBA admin page Service Alerts management page, click [here](http://onebusaway.forest.usf.edu/onebusaway-webapp/admin/console/service-alerts!agency.action?agencyId=Hillsborough+Area+Regional+Transit).  You'll be prompted to login (use your ADMIN account) if you're not currently logged in.
 
 You should now see options to:
 
