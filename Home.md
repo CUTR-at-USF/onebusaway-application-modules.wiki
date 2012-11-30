@@ -108,9 +108,9 @@ To specify what is affected, click on the "Add Affects Clause" link.
 * **To specify a system-wide alert** - Enter the text `Hillsborough Area Regional Transit` in the "Agency Id" box, and click the "Update Affects Clause" button.
 * **To specify a stop-specific alerts** - Enter the text `Hillsborough Area Regional Transit` in the "Stop Id" box, followed by an underscore (`_`) and the stop ID.  For example, to specify a service alert for stop 3105, enter the text `Hillsborough Area Regional Transit_3105` in the "Stop Id" box.  Then, click the "Update Affects Clause" button.
 
-To remove the alert, click teh "Delete" link at the bottom of the service alert page.  To remove all alerts, return to the main Service Alerts management page and click the "Remove ALL Service Alerts" link.
+To remove the alert, click the "Delete" link at the bottom of the service alert page.  To remove all alerts, return to the main Service Alerts management page and click the "Remove ALL Service Alerts" link.
 
-- **KNOWN ISSUES** - For some reason, route-specific alerts are not working.  Additionally, if you return to the "Service Alerts" main management page after creating a stop-specific alert, it will not appear in the list of current service alerts.  Also, do not enter text in more than one "Affects Clause" field, or no alert will be created.
+**KNOWN ISSUES** - For some reason, route-specific alerts are not working.  Additionally, if you return to the "Service Alerts" main management page after creating a stop-specific alert, it will not appear in the list of current service alerts.  Also, do not enter text in more than one "Affects Clause" field, or no alert will be created.
 
 ## OneBusAway Android app for Tampa
 
