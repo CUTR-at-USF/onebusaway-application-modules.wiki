@@ -89,7 +89,7 @@ You should now see options to:
 * Create a Service Alert
 * Remove ALL Service Alerts
 
-If you click on "Create a Service Alert", you'll be shown several fields where you can enter various information about the alerts, such as:
+**To create a Service Alert** - Click on "Create a Service Alert", and you'll be shown several fields where you can enter various information about the alerts, such as:
 
 * Summary - (e.g., "Route 5 detour")
 * Description - (e.g., "Route 5 is currently being detoured due to emergency construction")
@@ -110,7 +110,7 @@ To specify what is affected, click on the "Add Affects Clause" link.
 
 To remove the alert, click teh "Delete" link at the bottom of the service alert page.  To remove all alerts, return to the main Service Alerts management page and click the "Remove ALL Service Alerts" link.
 
-- **KNOWN ISSUES** - For some reason, route-specific alerts are not working.  Additionally, if you return to the "Service Alerts" main management page after creating a stop-specific alert, it will not appear in the list of current service alerts.
+- **KNOWN ISSUES** - For some reason, route-specific alerts are not working.  Additionally, if you return to the "Service Alerts" main management page after creating a stop-specific alert, it will not appear in the list of current service alerts.  Also, do not enter text in more than one "Affects Clause" field, or no alert will be created.
 
 ## OneBusAway Android app for Tampa
 
