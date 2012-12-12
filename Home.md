@@ -108,7 +108,7 @@ As of Nov. 13, 2012, there are errors with HART's public GTFS data ([see Issue #
 
 ### Creating OBA Service Alerts
 
-Please see the wiki page [Creating Tampa Service Alerts](https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki/Creating-Tampa-Service-Alerts) for detailed instructions on creating service alerts that will be seen by OneBusAway users in Tampa.
+Please see the wiki page [Tampa - Creating Service Alerts](https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki/Tampa---Creating-Service-Alerts) for detailed instructions on creating service alerts that will be seen by OneBusAway users in Tampa.
 
 ## Third party App Interfaces
 
