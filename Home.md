@@ -48,7 +48,7 @@ NOTE: if the XWiki port number is changed, the OBA-webapp data-sources.xml file 
 
 ### Database Server
 
-We are currently using [MySQL Community Server](http://www.mysql.com/downloads/) (installed via the MySQL Installer for Windows)) as a database server, running on the onebusaway.forest.usf.edu machine on port 3306.  This database server is only accessible locally from software running on onebusaway.forest.usf.edu, as port 3306 is not currently open in the firewall.  The MySQL server is set up to start via a Windows Service `MySQL-OneBusAway` that starts at Windows startup.
+We are currently using [MySQL Community Server](http://www.mysql.com/downloads/) (installed via the MySQL Installer for Windows)) as a database server for all user account info and the transit data cache, running on the onebusaway.forest.usf.edu machine on port 3306.  This database server is only accessible locally from software running on onebusaway.forest.usf.edu, as port 3306 is not currently open in the firewall.  The MySQL server is set up to start via a Windows Service `MySQL-OneBusAway` that starts at Windows startup.
 
 ### Mobile App Server Configuration
 
