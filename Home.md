@@ -6,6 +6,15 @@ If you're looking for the main OneBusAway project, please see the [OneBusAway Ap
 
 You can find the active OneBusAway instance for Tampa, FL at http://www.usf.edu/onebusaway.
 
+The OneBusAway software is current running on a virtualized server, onebusaway.forest.usf.edu, out of [USF's Data Center](http://it.usf.edu/services/infrastructure).
+
+Current virtualized server specs are:
+
+* Processor - Intel Xeon E7340 @2.40GHz
+* Memory - 4GB RAM
+* OS - Windows Server 2008 64-bit R2 Standard Service Pack 1
+* Data storage - 2 hard drives - 40GB (11.1GB free) and 50GB (49.7GB free)
+
 ## System architecture
 
 <img src="https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki/OBA_Tampa_System_Architecture.png" width="816" height="488" align=center title="OneBusAway Tampa System Architecture"/>
