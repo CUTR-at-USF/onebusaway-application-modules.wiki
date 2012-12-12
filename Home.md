@@ -11,7 +11,7 @@ You can find the active OneBusAway instance for Tampa, FL at http://www.usf.edu/
 The OBA Tampa deployment consists of the following components:
 
 * OneBusAway (onebusaway-application-modules - this Github project)
-* GTFS-realtime feed software - retrieves real-time transit data from HART's AVL system and formats it into GTFS-realtime format
+* [GTFS-realtime feed software](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki) - retrieves real-time transit data from HART's AVL system and formats it into GTFS-realtime format
 * MySQL Database Server- holds user account information, as well as a cache of transit data
 * XWiki Server - contains the text and images used in the OneBusAway desktop web interface
 
