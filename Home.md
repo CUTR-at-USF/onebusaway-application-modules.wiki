@@ -6,6 +6,17 @@ If you're looking for the main OneBusAway project, please see the [OneBusAway Ap
 
 You can find the active OneBusAway instance for Tampa, FL at http://www.usf.edu/onebusaway.
 
+The following sections discuss the specific technical details and instructions for deploying and maintaining the OneBusAway software system.  At the bottom of the page, we include details for available third-party application programming interfaces (APIs), and well as details on available third-party apps.
+
+## System architecture
+
+The OBA Tampa deployment consists of the following components:
+
+* OneBusAway (onebusaway-application-modules - this Github project)
+* GTFS-realtime feed software - retrieves real-time transit data from HART's AVL system and formats it into GTFS-realtime format
+* MySQL Database Server- holds user account information, as well as a cache of transit data
+* XWiki Server - contains the text and images used in the OneBusAway desktop web interface
+
 ## Deployment Instructions - For the OBA Tampa team
 
 **Note:** if you're testing new OBA webapps on your local PC using the CUTR-at-USF OBA code (i.e., this Github project), you must use the full machine name of your USF computer (e.g., USF111111.cutr.usf.edu), and not localhost, when testing from a browser.  This is because the Google Maps API used in OBA is restricted to servers running in the *.usf.edu domain.  To change the valid domains for the Google Maps API key, have someone with credentials change this in the [Google API console](https://code.google.com/apis/console/).
@@ -22,7 +33,7 @@ Stop the Tomcat server by right-clicking on the `OneBusAway - Tomcat port 80` ic
 
 Delete the current WAR files and folders for onebusaway-transit-data-federation webapp, onebusaway-api-webapp, and the onebusaway-webapp from the server directory `C:\Program Files\Apache Software Foundation\Tomcat 6.0\webapps`.  Place the 3 new WAR files in this directory, and then re-start Tomcat by right-clicking on the `OneBusAway - Tomcat port 80` icon in the lower-right hand corner of the screen and then clicking `Start service`.  This may take several minutes for the server to initialize and the website to come back up.  If 10 minutes or more have passed without a response, please check the Tomcat error log at `C:\Program Files\Apache Software Foundation\Tomcat 6.0\logs`.
 
-### Adding real-time data
+### Adding real-time data (GTFS-realtime Feed)
 
 We're using our [HART-GTFS-realtime-Generator software](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki) to make HART's AVL data available to OBA via a GTFS-realtime feed.  This software also runs on the same server `onebusaway.forest.usf.edu`, but uses an embedded [Jetty](http://jetty.codehaus.org/jetty/) web server running on port 8088.
 
@@ -38,7 +49,7 @@ You should be able to see the GTFS-realtime feed in plain text format by visitin
 * *http://onebusaway.forest.usf.edu:8088/trip-updates?debug* - For estimate arrival time updates
 * *http://onebusaway.forest.usf.edu:8088/vehicle-positions?debug* - For vehicle positions
 
-### XWiki Instance
+### XWiki Server
 
 All OBA Tampa desktop browser website content (e.g., text, images, etc.) is managed through an XWiki instance ([XWiki Enterprise 4.2](http://enterprise.xwiki.org/xwiki/bin/view/Main/Download)) running on onebusaway.forest.usf.edu on port 8081.  It is installed to the location `C:\OneBusAway\XWiki\XWiki_Enterprise_4.2`, and can be started by double-clicking on the file `start_xwiki.bat`, and can be stopped by double-clicking on the file `stop_xwiki.bat`.  `start_xwiki.bat` can be edited to change the port number if needed.  
 
