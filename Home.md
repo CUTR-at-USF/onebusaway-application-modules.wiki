@@ -29,7 +29,7 @@ We're using our [HART-GTFS-realtime-Generator software](https://github.com/CUTR-
 To deploy a new version of the HART-GTFS-realtime-Generator software, the following two updated files should be placed in the `C:\OneBusAway\GTFS-realtimeGenerator\application` folder on the server:
 
 * [*cutr-gtfs-realtime-hart-1.0.0.jar*](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/blob/v1.0.0/target/cutr-gtfs-realtime-hart-1.0.0.jar) - Java file that contains the HART-GTFS-realtime-Generator software (file name and link to file on Github will depend on version number)
-* *cutr-gtfs-realtime-hart-autorun.bat* - batch file that is executed by a Windows Service on startup to configure and start the HART-GTFS-realtime-Generator software by executing the cutr-gtfs-realtime-hart-1.0.0.jar file (note that when a version number changes, you need to update this bat file to point to the new JAR file name.
+* *cutr-gtfs-realtime-hart-autorun.bat* - batch file that is executed by a Windows Service on startup to configure and start the HART-GTFS-realtime-Generator software by executing the cutr-gtfs-realtime-hart-1.0.0.jar file (note that when a version number changes, you need to update this bat file to point to the new JAR file name).
 
 You should be able to see the GTFS-realtime feed in plain text format by visiting the below two links:
 
