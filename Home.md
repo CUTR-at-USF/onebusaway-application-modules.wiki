@@ -8,6 +8,8 @@ You can find the active OneBusAway instance for Tampa, FL at http://www.usf.edu/
 
 ## System architecture
 
+<img src="https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki/OBA_Tampa_System_Architecture.png" width="816" height="488" align=center title="OneBusAway Tampa System Architecture"/>
+
 The OBA Tampa deployment consists of the following components:
 
 * OneBusAway (onebusaway-application-modules - this Github project)
