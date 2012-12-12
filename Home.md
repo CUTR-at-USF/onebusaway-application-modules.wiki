@@ -114,7 +114,7 @@ To remove the alert, click the "Delete" link at the bottom of the service alert 
 
 ## Third party App Interfaces
 
-There are two interfaces provided by the above OneBusAway Tampa server that can be used by 3rd party apps to retrieve real-time transit information:
+There are two interfaces provided by the software deployed on the server onebusaway.forest.usf.edu that can be used by 3rd party apps to retrieve real-time transit information:
 
 1. GTFS-realtime feed
 2. OneBusAway REST API
