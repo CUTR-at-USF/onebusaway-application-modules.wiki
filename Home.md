@@ -127,13 +127,13 @@ A GTFS-realtime contains a snapshot of the real-time status of the entire system
 
 We offer two types of GTFS-realtime feeds for HART data:
 
-1. Trip Updates Feed
-* Applications should access this feed at the URL `http://onebusaway.forest.usf.edu:8088/trip-updates` to retrieve the file in [Protocol Buffer format](https://developers.google.com/protocol-buffers/), which is the default GTFS-realtime format that would be consumed by applications.
-* A plain-text version can be seen at `http://onebusaway.forest.usf.edu:8088/trip-updates?debug`, for debugging purposes only (should NOT be used by apps).
+1. **Trip Updates Feed**
+  * Applications should access this feed at the URL `http://onebusaway.forest.usf.edu:8088/trip-updates` to retrieve the file in [Protocol Buffer format](https://developers.google.com/protocol-buffers/), which is the default GTFS-realtime format that would be consumed by applications.
+  * A plain-text version can be seen at `http://onebusaway.forest.usf.edu:8088/trip-updates?debug`, for debugging purposes only (should NOT be used by apps).
  
-2. Vehicle Positions Feed
-* Applications should access this feed at the URL `http://onebusaway.forest.usf.edu:8088/vehicle-positions` to retrieve the file in [Protocol Buffer format](https://developers.google.com/protocol-buffers/), which is the default GTFS-realtime format that would be consumed by applications.
-* A plain-text version can be seen at `http://onebusaway.forest.usf.edu:8088/vehicle-positions?debug`, for debugging purposes only (should NOT be used by apps).
+2. **Vehicle Positions Feed**
+  * Applications should access this feed at the URL `http://onebusaway.forest.usf.edu:8088/vehicle-positions` to retrieve the file in [Protocol Buffer format](https://developers.google.com/protocol-buffers/), which is the default GTFS-realtime format that would be consumed by applications.
+  * A plain-text version can be seen at `http://onebusaway.forest.usf.edu:8088/vehicle-positions?debug`, for debugging purposes only (should NOT be used by apps).
 
 See more details on the Tampa GTFS-realtime feed implementation on the [project wiki](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki).
 
@@ -159,7 +159,9 @@ An example request to retrieve all transit agencies that this OBA instance cover
 
 An example request to retrieve estimated arrival information for bus stop ID 3105 is:
 
-`http://onebusaway.forest.usf.edu/onebusaway-api-webapp/api/where/arrivals-and-departures-for-stop/Hillsborough%20Area%20Regional%20Transit_3105.json?key=ADD_YOUR_KEY_HERE`
+~~~
+http://onebusaway.forest.usf.edu/onebusaway-api-webapp/api/where/arrivals-and-departures-for-stop/Hillsborough%20Area%20Regional%20Transit_3105.json?key=ADD_YOUR_KEY_HERE
+~~~
 
 ...where ADD_YOUR_KEY_HERE is replaced by the API key you receive from OBA Tampa administrators.
 
