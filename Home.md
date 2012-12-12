@@ -112,7 +112,7 @@ To remove the alert, click the "Delete" link at the bottom of the service alert 
 
 **KNOWN ISSUES** - For some reason, route-specific alerts are not working.  Additionally, if you return to the "Service Alerts" main management page after creating a stop-specific alert, it will not appear in the list of current service alerts.  Also, do not enter text in more than one "Affects Clause" field, or no alert will be created.
 
-## Third party app interfaces
+## Third party App Interfaces
 
 There are two interfaces provided by the above OneBusAway Tampa server that can be used by 3rd party apps to retrieve real-time transit information:
 
