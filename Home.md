@@ -137,7 +137,7 @@ We offer two types of GTFS-realtime feeds for HART data:
 
 See more details on the Tampa GTFS-realtime feed implementation on the [project wiki](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki).
 
-### OneBusAway REST Application Programming Inteface (API)
+### OneBusAway REST Application Programming Interface (API)
 
 The OBA REST API is used to retrieve targeted real-time information for a specific bus stop or route.  Typically this interface is used by mobile apps to retrieve information about a specific bus stop or route that the mobile app user has requested.
 
@@ -151,13 +151,13 @@ The base URL for the Tampa REST API is:
 
 We recommend you use the JSON format for API responses, instead of XML.
 
-An example request to retrieve all transit agencies that this OBA instance covers is:
+An example request to retrieve all transit agencies that this OBA instance covers formatted via JSON is:
 
 `http://onebusaway.forest.usf.edu/onebusaway-api-webapp/api/where/agencies-with-coverage.json?key=ADD_YOUR_KEY_HERE`
 
 ...where ADD_YOUR_KEY_HERE is replaced by the API key you receive from OBA Tampa administrators.
 
-An example request to retrieve estimated arrival information for bus stop ID 3105 is:
+An example request to retrieve estimated arrival information for bus stop ID 3105 formatted via JSON is:
 
 ~~~
 http://onebusaway.forest.usf.edu/onebusaway-api-webapp/api/where/arrivals-and-departures-for-stop/Hillsborough%20Area%20Regional%20Transit_3105.json?key=ADD_YOUR_KEY_HERE
