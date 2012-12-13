@@ -11,7 +11,7 @@ The OneBusAway software is current running on a virtualized server, onebusaway.f
 Current virtualized server specs are:
 
 * Processor - Intel Xeon E7340 @2.40GHz
-* Memory - 4GB RAM
+* Memory - 8GB RAM
 * OS - Windows Server 2008 64-bit R2 Standard Service Pack 1
 * Data storage - 2 hard drives - 40GB (11.1GB free) and 50GB (49.7GB free)
 
