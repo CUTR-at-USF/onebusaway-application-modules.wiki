@@ -1,12 +1,13 @@
 ## Third party Mobile Apps
 
+We're currently working with the developers of the original official OneBusAway apps in Seattle, WA to make them available in Tampa by [supporting multiple "regions"](https://github.com/paulcwatts/onebusaway-android/tree/feature/MultiRegion).  However, this app isn't yet available to the public and is still undergoing testing.  In the mean-time, you can manually configure the existing OBA Android and iPhone apps to work with the OBA Tampa server by following the directions below.
+
 ### OneBusAway Android app for Tampa
 
 <img src="https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki/Setting-OBA-Android-App-Server.png" width="240" height="426" align=right />
 
-We are currently working with the developer of the original OneBusAway Android app in Seattle, WA to make this app available in Tampa by [supporting multiple "regions"](https://github.com/paulcwatts/onebusaway-android/tree/feature/MultiRegion).  However, this app isn't yet available to the public and is still undergoing testing.
 
-In the meantime, Tampa OneBusAway users can follow these steps to get the existing OneBusAway Android app on Google Play to work in Tampa on any Android phone:
+Tampa OneBusAway users can follow these steps to get the existing OneBusAway Android app on Google Play to work in Tampa on any Android phone:
 
 1. Download the current OneBusAway app from [Google Play](https://play.google.com/store/apps/details?id=com.joulespersecond.seattlebusbot)
 2. Start the app, hit the Menu key, Tap on “Help->Preferences->OneBusAway API Server”
