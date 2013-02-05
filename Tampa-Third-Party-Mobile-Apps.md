@@ -1,6 +1,6 @@
 ## Third party Mobile Apps
 
-We're currently working with the developers of the original official OneBusAway apps in Seattle, WA to make them available in Tampa by [supporting multiple "regions"](https://github.com/paulcwatts/onebusaway-android/tree/feature/MultiRegion).  However, this app isn't yet available to the public and is still undergoing testing.  In the mean-time, you can manually configure the existing OBA Android and iPhone apps to work with the OBA Tampa server by following the directions below.
+We're currently working with the developers of the original official OneBusAway apps in Seattle, WA to make them available in Tampa by [supporting multiple "regions"](https://github.com/paulcwatts/onebusaway-android/tree/feature/MultiRegion).  However, these apps aren't yet available to the public and are still undergoing testing.  In the mean-time, you can manually configure the existing OBA Android and iPhone apps to work with the OBA Tampa server by following the directions below.
 
 ### OneBusAway Android app for Tampa
 
