@@ -60,7 +60,7 @@ You should be able to see the GTFS-realtime feed in plain text format by visitin
 * *http://onebusaway.forest.usf.edu:8088/trip-updates?debug* - For estimate arrival time updates
 * *http://onebusaway.forest.usf.edu:8088/vehicle-positions?debug* - For vehicle positions
 
-To change how often the OneBusAway software refreshes its real-time info from the GTFS-realtime feed, you need to change the data-sources.xml file in the onebusaway-transit-data-federation-webapp - for example:
+To change how often the OneBusAway software refreshes its real-time info from the GTFS-realtime feed, you need to change the `data-sources.xml` file in the onebusaway-transit-data-federation-webapp - for example:
 
 ~~~
 <bean class="org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.GtfsRealtimeSource">
