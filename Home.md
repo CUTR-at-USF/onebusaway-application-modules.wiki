@@ -60,6 +60,19 @@ You should be able to see the GTFS-realtime feed in plain text format by visitin
 * *http://onebusaway.forest.usf.edu:8088/trip-updates?debug* - For estimate arrival time updates
 * *http://onebusaway.forest.usf.edu:8088/vehicle-positions?debug* - For vehicle positions
 
+To change how often the OneBusAway software refreshes its real-time info from the GTFS-realtime feed, you need to change the data-sources.xml file in the onebusaway-transit-data-federation-webapp - for example:
+
+~~~
+<bean class="org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.GtfsRealtimeSource">
+    <property name="tripUpdatesUrl" value="http://localhost:8088/trip-updates" />
+    <property name="vehiclePositionsUrl" value="http://localhost:8088/vehicle-positions" /> 
+    <!-- Optionally set the refresh interval - how often we query the URLs, in seconds (default=30) -->
+    <property name="refreshInterval" value="15" />
+</bean>
+~~~
+
+...would refresh the real-time data in OBA every 15 seconds.
+
 ### XWiki Server
 
 All OBA Tampa desktop browser website content (e.g., text, images, etc.) is managed through an XWiki instance ([XWiki Enterprise 4.2](http://enterprise.xwiki.org/xwiki/bin/view/Main/Download)) running on onebusaway.forest.usf.edu on port 8081.  It is installed to the location `C:\OneBusAway\XWiki\XWiki_Enterprise_4.2`, and can be started by double-clicking on the file `start_xwiki.bat`, and can be stopped by double-clicking on the file `stop_xwiki.bat`.  `start_xwiki.bat` can be edited to change the port number if needed.  
