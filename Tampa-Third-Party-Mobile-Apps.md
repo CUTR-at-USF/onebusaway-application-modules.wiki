@@ -22,6 +22,6 @@ Tampa OneBusAway users can follow these steps to get the existing OneBusAway iPh
 
 TODO
 
-<img src="https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki/Setting-OBA-iPhone-App-Server.jpg" width="240" height="400" align=right />
-
 This should point the app at our Tampa OBA server.  If you tap on the "My Location" icon, you should see buses on the map in Tampa, and be able to see estimated arrival times when tapping on each bus.
+
+<img src="https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki/Setting-OBA-iPhone-App-Server.jpg" width="240" height="400" align=right />
