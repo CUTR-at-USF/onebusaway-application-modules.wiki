@@ -16,7 +16,7 @@ This should point the app at our Tampa OBA server.  If you tap on the "My Locati
 
 ### OneBusAway iPhone app for Tampa
 
-<img src="https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki/Setting-OBA-iPhone-App-Server.png" width="240" height="426" align=right />
+<img src="https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki/Setting-OBA-iPhone-App-Server.jpg" width="240" height="426" align=right />
 
 Tampa OneBusAway users can follow these steps to get the existing OneBusAway iPhone app on the AppStore to work in Tampa on any iOS device:
 
