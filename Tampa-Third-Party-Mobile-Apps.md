@@ -13,6 +13,7 @@ Tampa OneBusAway users can follow these steps to get the existing OneBusAway And
 3. In the pop up, delete the current text, and enter `onebusaway.forest.usf.edu/onebusaway-api-webapp`.      
   *  See the screenshot to the right for how this screen should look on your phone.
   *  Be careful to type the text EXACTLY as it appears (be aware of auto-correct!!)
+  *  Its case-sensitive!  Make sure you enter it in all lower-case!
 4. Tap Ok, and then hit the *Back* button to return to the main map screen in OBA app.
   *  It could take up to 1 minute for the application to begin pulling information about Tampa
 
@@ -30,6 +31,7 @@ Tampa OneBusAway users can follow these steps to get the existing OneBusAway iPh
 3.  In the pop up, delete the current text, and enter `onebusaway.forest.usf.edu/onebusaway-api-webapp`
   *  See the screenshot to the right for how this looks 
   *  Be careful to type the text EXACTLY as it appears (be aware of auto-correct!!)
+  *  Its case-sensitive!  Make sure you enter it in all lower-case!
 4.  Tap More in the upper left corner  to return to the main map screen in OneBusAway app
   *  It could take up to 1 minute for the application to begin pulling information about Tampa
 
