@@ -2,6 +2,7 @@ We're currently working with the developers of the original official OneBusAway 
 
 <img src="https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki/Setting-OBA-Android-App-Server.png" width="230" height="410" align=right />
 
+
 ### OneBusAway Android app for Tampa
 
 Tampa OneBusAway users can follow these steps to get the existing OneBusAway Android app on Google Play to work in Tampa on any Android phone:
