@@ -26,20 +26,20 @@ Before mobile apps can use this interface, they must request a API key from the 
 
 The base URL for the Tampa REST API is:
 
-`http://onebusaway.forest.usf.edu/onebusaway-api-webapp/`
+`http://onebusaway.forest.usf.edu/api/`
 
 We recommend you use the JSON format for API responses, instead of XML.
 
 An example request to retrieve all transit agencies that this OBA instance covers formatted via JSON is:
 
-`http://onebusaway.forest.usf.edu/onebusaway-api-webapp/api/where/agencies-with-coverage.json?key=ADD_YOUR_KEY_HERE`
+`http://onebusaway.forest.usf.edu/api/api/where/agencies-with-coverage.json?key=ADD_YOUR_KEY_HERE`
 
 ...where ADD_YOUR_KEY_HERE is replaced by the API key you receive from OBA Tampa administrators.
 
 An example request to retrieve estimated arrival information for bus stop ID 3105 formatted via JSON is:
 
 ~~~
-http://onebusaway.forest.usf.edu/onebusaway-api-webapp/api/where/arrivals-and-departures-for-stop/Hillsborough%20Area%20Regional%20Transit_3105.json?key=ADD_YOUR_KEY_HERE
+http://onebusaway.forest.usf.edu/api/api/where/arrivals-and-departures-for-stop/Hillsborough%20Area%20Regional%20Transit_3105.json?key=ADD_YOUR_KEY_HERE
 ~~~
 
 ...where ADD_YOUR_KEY_HERE is replaced by the API key you receive from OBA Tampa administrators.
