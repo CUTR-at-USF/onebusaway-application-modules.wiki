@@ -32,7 +32,8 @@ Tampa OneBusAway users can follow these steps to get the existing OneBusAway iPh
   *  See the screenshot to the right for how this looks 
   *  Be careful to type the text EXACTLY as it appears (beware of auto-correct!!)
   *  Its case-sensitive!  Make sure you enter it in all lower-case!
-4.  Tap More in the upper left corner  to return to the main map screen in OneBusAway app
+4.  Tap More in the upper left corner  to return to the main map screen in OneBusAway app 
+  *  Do NOT hit the Done button. This may cause the application to crash. If this happens, start again.
   *  It could take up to 1 minute for the application to begin pulling information about Tampa
 
 This should point the app at our Tampa OBA server.  If you tap on the "My Location" icon, you should see buses on the map in Tampa, and be able to see estimated arrival times when tapping on each bus.
