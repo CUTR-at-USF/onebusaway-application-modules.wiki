@@ -17,7 +17,7 @@ Tampa OneBusAway users can follow these steps to get the existing OneBusAway And
 4. Tap Ok, and then hit the *Back* button to return to the main map screen in OBA app.
   *  It could take up to 1 minute for the application to begin pulling information about Tampa
 
-This should point the app at our Tampa OBA server.  If you tap on the "My Location" icon, you should see buses on the map in Tampa, and be able to see estimated arrival times when tapping on each bus.
+This should point the app at our Tampa OBA server.  If you tap on the "My Location" icon, you should see buses on the map in Tampa, and be able to see estimated arrival times when tapping on each bus.  If you don't see any bus icons or get an error message, return to Step 2 and confirm that the correct text was entered in Step 3.
 
 ### OneBusAway iPhone app for Tampa
 
@@ -33,7 +33,7 @@ Tampa OneBusAway users can follow these steps to get the existing OneBusAway iPh
   *  Be careful to type the text EXACTLY as it appears (beware of auto-correct!!)
   *  Its case-sensitive!  Make sure you enter it in all lower-case!
 4.  Tap More in the upper left corner  to return to the main map screen in OneBusAway app 
-  *  Do NOT hit the Done button. This may cause the application to crash. If this happens, start again.
-  *  It could take up to 1 minute for the application to begin pulling information about Tampa
+  *  Do NOT hit the Done button. This may cause the application to crash. If this happens, start again at Step 2.
+  *  It could take up to 1 minute for the application to begin pulling information about Tampa.
 
-This should point the app at our Tampa OBA server.  If you tap on the "My Location" icon, you should see buses on the map in Tampa, and be able to see estimated arrival times when tapping on each bus.
+This should point the app at our Tampa OBA server.  If you tap on the "My Location" icon, you should see buses on the map in Tampa, and be able to see estimated arrival times when tapping on each bus.  If you don't see any bus icons or get an error message, return to Step 2 and confirm that the correct text was entered in Step 3.
