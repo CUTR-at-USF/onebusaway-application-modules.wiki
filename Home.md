@@ -28,7 +28,7 @@ The OBA Tampa deployment consists of the following components:
 
 The following sections discuss the specific technical details and instructions for deploying and maintaining the above components of the OBA Tampa software system.  At the bottom of the page, we include details for available third-party application programming interfaces (APIs), and well as details on available third-party apps.
 
-## Data Exchange
+## Data Flow
 
 As shown by the above architecture figure, data is exchanged between the different components of the system.  This section contains information on the size and frequency of data exchange.  Note that data exchange that happens within the same virtualized server doesn't have an impact on the net data input/output for that server.  Also note that the frequency of data updates for the GTFS-realtime Genereator application and OneBusAway server can be adjusted.
 
