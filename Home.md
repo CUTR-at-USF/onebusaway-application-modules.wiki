@@ -36,7 +36,7 @@ As shown by the above architecture figure, data is exchanged between the differe
 
 The GTFS-realtime Generator issues a JDBC query to the HART OrbCAD SQL Server to retrieve the current AVL data, and formats it according to the GTFS-realtime spec.
 
-* Frequency - SQL query is executed every 5 seconds.
+* Frequency - SQL query is currently executed every 5 seconds.
 
 * Data Size - Request = Unknown, Response = Unknown
 
@@ -44,7 +44,7 @@ The GTFS-realtime Generator issues a JDBC query to the HART OrbCAD SQL Server to
 
 The OneBusAway Tomcat Server issues a HTTP request to the HART OrbCAD SQL Server to retrieve the GTFS-realtime Trip Updates and Vehicle Positions Protobuf files.
 
-* Frequency - OneBusAway retrieves updated GTFS-realtime data every 15 seconds.
+* Frequency - OneBusAway currently retrieves updated GTFS-realtime data every 15 seconds.
 
 * Data Size - Request = Unknown, Response = (tripUpdate.pb at 8kb + vehiclePositions.pb at 9kb) = 17kb total
 
