@@ -28,6 +28,34 @@ The OBA Tampa deployment consists of the following components:
 
 The following sections discuss the specific technical details and instructions for deploying and maintaining the above components of the OBA Tampa software system.  At the bottom of the page, we include details for available third-party application programming interfaces (APIs), and well as details on available third-party apps.
 
+## Data Exchange
+
+As shown by the above architecture figure, data is exchanged between the different components of the system.  This section contains information on the size and frequency of data exchange.  Note that data exchange that happens within the same virtualized server doesn't have an impact on the net data input/output for that server.  Also note that the frequency of data updates for the GTFS-realtime Genereator application and OneBusAway server can be adjusted.
+
+### HART OrbCAD SQL Server -> GTFS-realtime Generator
+
+The GTFS-realtime Generator issues a JDBC query to the HART OrbCAD SQL Server to retrieve the current AVL data, and formats it according to the GTFS-realtime spec.
+
+* Frequency - SQL query is executed every 5 seconds.
+
+* Data Size - Request = Unknown, Response = Unknown
+
+### GTFS-realtime Generator -> OneBusAway Tomcat Server
+
+The OneBusAway Tomcat Server issues a HTTP request to the HART OrbCAD SQL Server to retrieve the GTFS-realtime Trip Updates and Vehicle Positions Protobuf files.
+
+* Frequency - OneBusAway retrieves updated GTFS-realtime data every 15 seconds.
+
+* Data Size - Request = Unknown, Response = (tripUpdate.pb at 8kb + vehiclePositions.pb at 9kb) = 17kb total
+
+### OneBusAway Tomcat Server -> OneBusAway clients (e.g., Android app, OBA Desktop browser, OBA smartphone browser, OBA text-only browser)
+
+The many different OBA clients can all request information about static or real-time transit data from the OneBusAway Tomcat Server, and receive a response.
+
+* Frequency - Based on rate that clients decide to query OBA
+
+* Data Size - Request = Unknown, Response = Unknown
+
 ## Deployment Instructions - For the OBA Tampa team
 
 **Note:** if you're testing new OBA webapps on your local PC using the CUTR-at-USF OBA code (i.e., this Github project), you must use the full machine name of your USF computer (e.g., USF111111.cutr.usf.edu), and not localhost, when testing from a browser.  This is because the Google Maps API used in OBA is restricted to servers running in the *.usf.edu domain.  To change the valid domains for the Google Maps API key, have someone with credentials change this in the [Google API console](https://code.google.com/apis/console/).
