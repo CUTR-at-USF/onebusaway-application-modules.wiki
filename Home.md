@@ -46,7 +46,7 @@ The OneBusAway Tomcat Server issues a HTTP request to the HART OrbCAD SQL Server
 
 * **Frequency** - OneBusAway currently retrieves updated GTFS-realtime data every 15 seconds.
 
-* **Data Size** - **Request** = Unknown, **Response** = (tripUpdate.pb at 8kb + vehiclePositions.pb at 9kb) = 17kb total
+* **Data Size** - **Request** = Unknown, **Response** = (tripUpdate.pb at 8kB + vehiclePositions.pb at 9kB) = 17kB total
 
 ### OneBusAway Tomcat Server -> OneBusAway clients (e.g., Android app, OBA Desktop browser, OBA smartphone browser, OBA text-only browser)
 
