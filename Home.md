@@ -141,7 +141,7 @@ Every time HART updates their GTFS data, we need to follow the following steps:
 
 4. Right-click on the "OneBusAway - Tomcat 6 Port 80" icon in the status bar in the lower-right hand corner of the screen, and select "Stop Service."  This will stop the OBA service and the http://www.usf.edu/onebusaway website will not be available until the service is restarted.  You must wait for the service to completely stop, so Tomcat releases the lock on the old transit data files.
 
-4. Delete any files in the directory `C:\OneBusAway\bundle` on the server.  Copy all files from the directory `C:\OneBusAway\bundle` on your computer and paste them using Remote Desktop into the directory `C:\OneBusAway\bundle` on the server onebusaway.forest.usf.edu (**NOTE** - you cannot just overwrite files, and not all OBA information will be updated.  You must delete all old files and copy the new files into a clean directory).
+4. Delete any files in the directory `C:\OneBusAway\bundle` on the server.  Copy all files from the directory `C:\OneBusAway\bundle` on your computer and paste them using Remote Desktop into the directory `C:\OneBusAway\bundle` on the server onebusaway.forest.usf.edu (**NOTE** - you cannot just overwrite the files on the server, as not all OBA information will be updated.  You must delete all old files and copy the new files into a clean directory).
 
 3. In Remote Desktop on onebusaway.forest.usf.edu, right-click on the "OneBusAway - Tomcat 6 Port 80" icon in the status bar again, and select "Start Service."  This will start the OBA service and the http://www.usf.edu/onebusaway website should become available again with the newly loaded bundle data.
 
