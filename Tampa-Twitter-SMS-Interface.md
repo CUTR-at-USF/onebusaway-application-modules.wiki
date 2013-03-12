@@ -9,7 +9,7 @@ First, sign up for Twitter and sign in via text message:
 
 Now, follow these steps every time you want to find out real-time info for your bus:
 
-* Text your route and stop number to the Twitter account @stop_313 in the format `40404 @stop_313 <route number> near <cross streets>`.  For example: `40404 @stop_313 53 near woodward and columbia`.
+* Text your route and stop number to `40404` and include the OBA Twitter handle @stop313 in the format `@stop_313 <route number> near <cross streets>`.  For example: text `@stop_313 53 near woodward and columbia` to `40404`.
 
 That's it!  You should get real-time information in a response.
 
