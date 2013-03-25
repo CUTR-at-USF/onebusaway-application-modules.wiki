@@ -1,5 +1,9 @@
 The following two sections discuss the details of real-time transit information interfaces provided by  the software behind the [OneBusAway Tampa deployment](https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki).  This documentation would traditionally be hosted in a "Developer Page" for HART when in production use.
 
+**NOTE** - In Tampa we are currently conducting a research experiment to see how real-time transit affects transit riders.  As part of this, 200 riders in the experiment have access to real-time info, and 200 do not.  We will compare the experiences of the riders at the end of the research project.
+
+**Please do NOT launch any public-facing application using these interfaces prior to June 1st, 2013 without contacting Sean Barbeau (barbeau@cutr.usf.edu) first!**  We do not want to affect the experience of riders in the study without access to real-time info before the end of the study.
+
 ## GTFS-realtime feed
 
 A GTFS-realtime contains a snapshot of the real-time status of the entire system.  Typically, this interface is used by other servers to retrieve data for all routes and buses.  See the [GTFS-realtime spec](https://developers.google.com/transit/gtfs-realtime/) for more documentation on the GTFS-realtime format.
