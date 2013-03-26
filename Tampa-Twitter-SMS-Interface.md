@@ -1,3 +1,5 @@
+Note that while the Twitter SMS interface is free to use, you will incur any normal text messaging fees from your cellular provider.
+
 First, sign up for Twitter and sign in via text message:
 
 * Sign up for Twitter.com account using the [Twitter website](https://twitter.com/) (if you don't have one)
@@ -13,4 +15,4 @@ Predicted 11:09:46 AM at Cass St @ Ashley Dr(7196).  Next Stop: Main St @ N Boul
 
 ### Troubleshooting
 
-Please check the [Twitter via SMS website](https://support.twitter.com/articles/14589-how-to-add-your-phone-via-sms) to make sure you're logged in with your Twitter account properly, and that you've configured your account to get response to your Tweets via SMS.
+Please check the [Twitter via SMS website](https://support.twitter.com/articles/14589-how-to-add-your-phone-via-sms) to make sure you're logged in with your Twitter account properly, and that you've configured your account to get responses to your Tweets via SMS.
