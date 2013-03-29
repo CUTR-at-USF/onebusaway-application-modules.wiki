@@ -16,3 +16,7 @@ Predicted 11:09:46 AM at Cass St @ Ashley Dr(7196).  Next Stop: Main St @ N Boul
 ### Troubleshooting
 
 Please check the [Twitter via SMS website](https://support.twitter.com/articles/14589-how-to-add-your-phone-via-sms) to make sure you're logged in with your Twitter account properly, and that you've configured your account to get responses to your Tweets via SMS.
+
+#### Known Issues
+
+Currently phones with Google Voice-enabled cannot send an SMS with the `@tweetmybus` tag embedded, due to technical issues with how the text content is handled.  You can still tweet from a Twitter mobile app or website and receive the alerts as text messages - you just can't request them via SMS.
