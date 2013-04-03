@@ -47,3 +47,7 @@ http://onebusaway.forest.usf.edu/api/api/where/arrivals-and-departures-for-stop/
 ~~~
 
 ...where ADD_YOUR_KEY_HERE is replaced by the API key you receive from OBA Tampa administrators.
+
+## HART GTFS data
+
+All IDs (tripIDs, stopIDs, etc.) for the above real-time data match with HART's static GTFS data.  You can download HART's GTFS data from a link on [HART's Developer Page](http://gohart.org/developers/).  Check out the [GTFS Reference page](https://developers.google.com/transit/gtfs/reference) for more info on GTFS format.
