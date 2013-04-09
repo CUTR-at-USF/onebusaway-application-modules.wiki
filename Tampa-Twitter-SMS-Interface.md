@@ -19,4 +19,4 @@ Please check the [Twitter via SMS website](https://support.twitter.com/articles/
 
 #### Known Issues
 
-Currently phones with [Google Voice](https://www.google.com/voice) enabled cannot send an SMS with the `@tweetmybus` tag to Twitter, due to technical issues with how the text content is handled.  You can still tweet from a Twitter mobile app or website and receive the alerts as text messages - you just can't request them via SMS.
+Currently, you can not send an SMS with the `@tweetmybus` tag to Twitter from a [Google Voice] phone number, due to technical issues with how the text content is handled.  You can still tweet from a Twitter mobile app or website and receive the alerts as text messages - you just can't request them via SMS.
