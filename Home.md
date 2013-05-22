@@ -1,6 +1,8 @@
 This is project is OneBusAway software modified for a Tampa, FL deployment.
 
-If you're looking for the main OneBusAway project, please see the [OneBusAway Application Suite wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki).
+If you're looking for the main OneBusAway (OBA) project, please see the [OneBusAway Application Suite wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki).
+
+The below instructions discuss the specific deployment of the OBA software to the OBA Tampa server infrastructure.  For more general instructions on how to compile the web applications using Eclipse, please see the [OBA Developer Installation Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide).
 
 ## OneBusAway Tampa Website
 
@@ -28,6 +30,34 @@ The OBA Tampa deployment consists of the following components:
 
 The following sections discuss the specific technical details and instructions for deploying and maintaining the above components of the OBA Tampa software system.  At the bottom of the page, we include details for available third-party application programming interfaces (APIs), and well as details on available third-party apps.
 
+## Data Flow
+
+As shown by the above architecture figure, data is exchanged between the different components of the system.  This section contains information on the size and frequency of data exchange.  Note that data exchange that happens within the same virtualized server doesn't have an impact on the net data input/output for that server.  Also note that the frequency of data updates for the GTFS-realtime Generator application and OneBusAway server can be adjusted.
+
+### HART OrbCAD SQL Server -> GTFS-realtime Generator
+
+The GTFS-realtime Generator issues a JDBC query to the HART OrbCAD SQL Server to retrieve the current AVL data, and formats it according to the GTFS-realtime spec.
+
+* **Frequency** - SQL query is currently executed every 5 seconds.
+
+* **Data Size** - **Request** = Unknown, **Response** = Unknown
+
+### GTFS-realtime Generator -> OneBusAway Tomcat Server
+
+The OneBusAway Tomcat Server issues a HTTP request to the HART OrbCAD SQL Server to retrieve the GTFS-realtime Trip Updates and Vehicle Positions Protobuf files.
+
+* **Frequency** - OneBusAway currently retrieves updated GTFS-realtime data every 15 seconds.
+
+* **Data Size** - **Request** = Unknown, **Response** = (tripUpdate.pb at 8kB + vehiclePositions.pb at 9kB) = 17kB total
+
+### OneBusAway Tomcat Server -> OneBusAway clients (e.g., Android app, OBA Desktop browser, OBA smartphone browser, OBA text-only browser)
+
+The many different OBA clients can all request information about static or real-time transit data from the OneBusAway Tomcat Server via HTTP, and receive a response.
+
+* **Frequency** - Based on rate that clients decide to query OBA
+
+* **Data Size** - **Request** = Unknown, **Response** = Unknown
+
 ## Deployment Instructions - For the OBA Tampa team
 
 **Note:** if you're testing new OBA webapps on your local PC using the CUTR-at-USF OBA code (i.e., this Github project), you must use the full machine name of your USF computer (e.g., USF111111.cutr.usf.edu), and not localhost, when testing from a browser.  This is because the Google Maps API used in OBA is restricted to servers running in the *.usf.edu domain.  To change the valid domains for the Google Maps API key, have someone with credentials change this in the [Google API console](https://code.google.com/apis/console/).
@@ -36,7 +66,7 @@ To deploy new WAR files to OBA Tampa server, use the code in this Github reposit
 
 Then, build the projects using the instructions at the primary [OBA Developer Installation page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) (be sure to follow the instructions for building the Google Web Toolkit components).
 
-For the onebusaway-transit-data-federation webapp, onebusaway-api-webapp, and the onebusaway-webapp projects, you'll need to right-click on each and do "Export->WAR file".  Select a place to save the WAR file on your local computer, and select the option to "Optimize for Tomcat v6".
+For the onebusaway-transit-data-federation webapp, onebusaway-api-webapp, and the onebusaway-webapp projects, you'll need to right-click on each and do "Export->WAR file".  Select a place to save the WAR file on your local computer, and select the option to "Optimize for Tomcat v6".  Rename the file `onebusaway-api-webapp.war` to `api.war`.
 
 Remote desktop into `onebusaway.forest.usf.edu`.
 
@@ -73,13 +103,15 @@ To change how often the OneBusAway software refreshes its real-time info from th
 
 ...would refresh the real-time data in OBA every 15 seconds.
 
+Note that the current `data-sources.xml` file in the onebusaway-transit-data-federation-webapp assumes that the GTFS-realtime feed is running on the same server as OBA, hence the `localhost` entry.  If the GTFS-realtime feed is moved to another server, this same config file will need to be updated with the new servername.  You may be able to modify this file within an existing compiled onebusaway-transit-data-federation-webapp WAR archive and redeploy the WAR to the Tomcat server.  If this approach doesn't work, you'll need to recompile the onebusaway-transit-data-federation-webapp application using the approach documented on the main OBA app modules [developer installation guide wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide), and then redeploy the newly compiled application to the Tomcat server.
+
 ### XWiki Server
 
 All OBA Tampa desktop browser website content (e.g., text, images, etc.) is managed through an XWiki instance ([XWiki Enterprise 4.2](http://enterprise.xwiki.org/xwiki/bin/view/Main/Download)) running on onebusaway.forest.usf.edu on port 8081.  It is installed to the location `C:\OneBusAway\XWiki\XWiki_Enterprise_4.2`, and can be started by double-clicking on the file `start_xwiki.bat`, and can be stopped by double-clicking on the file `stop_xwiki.bat`.  `start_xwiki.bat` can be edited to change the port number if needed.  
 
 Currently, `start_xwiki.bat` is executed on server startup via a Windows Task "XWiki".
 
-NOTE: if the XWiki port number is changed, the OBA-webapp data-sources.xml file will also need to be changed and redeployed to point to the new port number.
+NOTE: if the XWiki port number or IP/servername is changed, the onebusaway-webapp data-sources.xml file will also need to be changed and redeployed to point to the new port number and server.  Since a remote call is made to the XWiki servername from the user's web browser, the XWiki servername in the onebusaway-webapp data-sources.xml file *CANNOT* be `localhost`.  Therefore, even if the image is moved as a whole to a new server, the XWiki servername will still need to be updated to the new public facing XWiki servername.  After modifying the file you'll need to recompile the onebusaway-webapp using the approach documented on the main OBA app modules [developer installation guide wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide), and then redeploy the newly compiled application to the Tomcat server.
 
 ### Database Server
 
@@ -103,7 +135,7 @@ Note that we are still working on a permanent solution to provide the Android ap
 
 Every time HART updates their GTFS data, we need to follow the following steps:
 
-1.  Delete any current files in the directory `C:\OneBusAway\bundle`.
+1.  Delete any current files in the directory `C:\OneBusAway\bundle` on the computer where you're building the bundle.
 
 2. Build the OBA graph with the new HART data on your computer
    * Put new HART GTFS data in the directory `C:\OneBusAway\HART_GTFS\HART_GTFS_fixed.zip`.
@@ -113,7 +145,7 @@ Every time HART updates their GTFS data, we need to follow the following steps:
 
 4. Right-click on the "OneBusAway - Tomcat 6 Port 80" icon in the status bar in the lower-right hand corner of the screen, and select "Stop Service."  This will stop the OBA service and the http://www.usf.edu/onebusaway website will not be available until the service is restarted.  You must wait for the service to completely stop, so Tomcat releases the lock on the old transit data files.
 
-4. Copy all files from the directory `C:\OneBusAway\bundle` on your computer and paste them using Remote Desktop into the directory `C:\OneBusAway\bundle` on the server onebusaway.forest.usf.edu, overwriting the current files in that directory with the same file names.
+4. Delete any files in the directory `C:\OneBusAway\bundle` on the server.  Copy all files from the directory `C:\OneBusAway\bundle` on your computer and paste them using Remote Desktop into the directory `C:\OneBusAway\bundle` on the server onebusaway.forest.usf.edu (**NOTE** - you cannot just overwrite the files on the server, as not all OBA information will be updated.  You must delete all old files and copy the new files into a clean directory).
 
 3. In Remote Desktop on onebusaway.forest.usf.edu, right-click on the "OneBusAway - Tomcat 6 Port 80" icon in the status bar again, and select "Start Service."  This will start the OBA service and the http://www.usf.edu/onebusaway website should become available again with the newly loaded bundle data.
 
