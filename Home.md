@@ -101,7 +101,7 @@ To change how often the OneBusAway software refreshes its real-time info from th
 
 ...would refresh the real-time data in OBA every 15 seconds.
 
-Note that the current `data-sources.xml` file in the onebusaway-transit-data-federation-webapp assumes that the GTFS-realtime feed is running on the same server as OBA, hence the `localhost` entry.  If the GTFS-realtime feed is moved to another server, this same config file will need to be updated with the new servername.  You may be able to modify this file within an existing compiled WAR archive, and then re-zip the archive and redeploy the application in the Tomcat server.  If this approach doesn't work, you'll need to recompile the application using the approach documented on the main OBA app modules [developer installation guide wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide).
+Note that the current `data-sources.xml` file in the onebusaway-transit-data-federation-webapp assumes that the GTFS-realtime feed is running on the same server as OBA, hence the `localhost` entry.  If the GTFS-realtime feed is moved to another server, this same config file will need to be updated with the new servername.  You may be able to modify this file within an existing compiled onebusaway-transit-data-federation-webapp WAR archive and redeploy the WAR to the Tomcat server.  If this approach doesn't work, you'll need to recompile the onebusaway-transit-data-federation-webapp application using the approach documented on the main OBA app modules [developer installation guide wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide), and then redeploy the newly compiled application to the Tomcat server.
 
 ### XWiki Server
 
