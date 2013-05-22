@@ -109,7 +109,7 @@ All OBA Tampa desktop browser website content (e.g., text, images, etc.) is mana
 
 Currently, `start_xwiki.bat` is executed on server startup via a Windows Task "XWiki".
 
-NOTE: if the XWiki port number or IP/servername is changed, the onebusaway-webapp data-sources.xml file will also need to be changed and redeployed to point to the new port number and server.  After modifying the file you'll need to recompile the onebusaway-webapp using the approach documented on the main OBA app modules [developer installation guide wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide), and then redeploy the newly compiled application to the Tomcat server.
+NOTE: if the XWiki port number or IP/servername is changed, the onebusaway-webapp data-sources.xml file will also need to be changed and redeployed to point to the new port number and server.  Since a remote call is made to the XWiki servername from the user's web browser, the XWiki servername in the onebusaway-webapp data-sources.xml file *CANNOT* be `localhost`.  Therefore, even if the image is moved as a whole to a new server, the XWiki servername will still need to be updated to the new public facing XWiki servername.  After modifying the file you'll need to recompile the onebusaway-webapp using the approach documented on the main OBA app modules [developer installation guide wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide), and then redeploy the newly compiled application to the Tomcat server.
 
 ### Database Server
 
