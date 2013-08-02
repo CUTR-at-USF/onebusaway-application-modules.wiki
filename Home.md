@@ -80,8 +80,8 @@ We're using our [HART-GTFS-realtime-Generator software](https://github.com/CUTR-
 
 To deploy a new version of the HART-GTFS-realtime-Generator software, the following two updated files should be placed in the `C:\OneBusAway\GTFS-realtimeGenerator\application` folder on the server:
 
-* [*cutr-gtfs-realtime-hart-1.0.0.jar*](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/blob/v1.0.0/target/cutr-gtfs-realtime-hart-1.0.0.jar) - Java file that contains the HART-GTFS-realtime-Generator software (file name and link to file on Github will depend on version number)
-* *cutr-gtfs-realtime-hart-autorun.bat* - batch file that configures and starts the HART-GTFS-realtime-Generator software (The .bat file executes the cutr-gtfs-realtime-hart-1.0.0.jar file) (note that when a version number changes, you need to update this bat file to point to the new JAR file name).  Note that you can change how often the GTFS-realtime feed refreshes the transit info from HART's system by changing the `--refreshInterval=5` value (units is seconds) in this file.
+* [*cutr-gtfs-realtime-hart-1.0.1.jar*](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/blob/master/target/cutr-gtfs-realtime-hart-1.0.1.jar) - Java file that contains the HART-GTFS-realtime-Generator software (file name and link to file on Github will depend on version number)
+* *cutr-gtfs-realtime-hart-autorun.bat* - batch file that configures and starts the HART-GTFS-realtime-Generator software (The .bat file executes the cutr-gtfs-realtime-hart-1.0.1.jar file) (note that when a version number changes, you need to update this bat file to point to the new JAR file name).  Note that you can change how often the GTFS-realtime feed refreshes the transit info from HART's system by changing the `--refreshInterval=5` value (units is seconds) in this file.
 
 Currently, `cutr-gtfs-realtime-hart-autorun.bat` is executed on server startup via a Windows Task "GTFS-realtime".
 
@@ -104,6 +104,8 @@ To change how often the OneBusAway software refreshes its real-time info from th
 ...would refresh the real-time data in OBA every 15 seconds.
 
 Note that the current `data-sources.xml` file in the onebusaway-transit-data-federation-webapp assumes that the GTFS-realtime feed is running on the same server as OBA, hence the `localhost` entry.  If the GTFS-realtime feed is moved to another server, this same config file will need to be updated with the new servername.  You may be able to modify this file within an existing compiled onebusaway-transit-data-federation-webapp WAR archive and redeploy the WAR to the Tomcat server.  If this approach doesn't work, you'll need to recompile the onebusaway-transit-data-federation-webapp application using the approach documented on the main OBA app modules [developer installation guide wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide), and then redeploy the newly compiled application to the Tomcat server.
+
+If the HART OrbCAD database server moves to a new servername (or database server credentials change), you can stop the existing GTFS-realtime feed, and then edit the file `C:\OneBusAway\GTFS-realtimeGenerator\config.properties` and change the `host` field to a new value.  When you restart the GTFS-realtime application, it should pick up these new values.
 
 ### XWiki Server
 
