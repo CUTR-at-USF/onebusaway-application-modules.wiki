@@ -10,7 +10,7 @@ Tampa OneBusAway users can follow these steps to get the existing OneBusAway And
 1. Download the current OneBusAway app from [Google Play](https://play.google.com/store/apps/details?id=com.joulespersecond.seattlebusbot)
 2. Start the app, hit the *Menu* key, tap on Help, then Preferences
   *  “Help->Preferences->OneBusAway API Server”
-3. In the pop up, delete the current text, and enter `onebusaway.forest.usf.edu/api`.      
+3. In the pop up, delete the current text, and enter `api.tampa.onebusaway.org/api`.      
   *  See the screenshot to the right for how this screen should look on your phone.
   *  Be careful to type the text EXACTLY as it appears (beware of auto-correct!!)
   *  Its case-sensitive!  Make sure you enter it in all lower-case!
@@ -28,7 +28,7 @@ Tampa OneBusAway users can follow these steps to get the existing OneBusAway iPh
 1.  Download the current OneBusAway app from the [Apple App Store](https://itunes.apple.com/us/app/onebusaway/id329380089?mt=8)
 2.  Start the app, hit the More key, tap on Settings, and then OneBusAway API Server
   *  More->Settings->OneBusAway API Server
-3.  In the pop up, delete the current text, and enter `onebusaway.forest.usf.edu/api`
+3.  In the pop up, delete the current text, and enter `api.tampa.onebusaway.org/api`
   *  See the screenshot to the right for how this looks 
   *  Be careful to type the text EXACTLY as it appears (beware of auto-correct!!)
   *  Its case-sensitive!  Make sure you enter it in all lower-case!
