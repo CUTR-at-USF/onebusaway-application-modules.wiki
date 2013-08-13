@@ -1,23 +1,4 @@
-We're currently working with the developers of the original official OneBusAway apps in Seattle, WA to make them available in Tampa by [supporting multiple "regions"](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region).  However, these apps aren't yet available to the public and are still undergoing testing.  In the mean-time, you can manually configure the existing OBA Android and iPhone apps to work with the OBA Tampa server by following the directions below.
-
-<img src="https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki/Setting-OBA-Android-App-Server-OBATampaAddress.png" width="230" height="410" align=right />
-
-
-### OneBusAway Android app for Tampa
-
-Tampa OneBusAway users can follow these steps to get the existing OneBusAway Android app on Google Play to work in Tampa on any Android phone:
-
-1. Download the current OneBusAway app from [Google Play](https://play.google.com/store/apps/details?id=com.joulespersecond.seattlebusbot)
-2. Start the app, hit the *Menu* key, tap on Help, then Preferences
-  *  “Help->Preferences->OneBusAway API Server”
-3. In the pop up, delete the current text, and enter `api.tampa.onebusaway.org/api`.      
-  *  See the screenshot to the right for how this screen should look on your phone.
-  *  Be careful to type the text EXACTLY as it appears (beware of auto-correct!!)
-  *  Its case-sensitive!  Make sure you enter it in all lower-case!
-4. Tap Ok, and then hit the *Back* button to return to the main map screen in OBA app.
-  *  It could take up to 1 minute for the application to begin pulling information about Tampa
-
-This should point the app at our Tampa OBA server.  If you tap on the "My Location" icon, you should see buses on the map in Tampa, and be able to see estimated arrival times when tapping on each bus.  If you don't see any bus icons or get an error message, return to Step 2 and confirm that the correct text was entered in Step 3.
+We're currently working with the developers of the original official OneBusAway (OBA) apps in Seattle, WA to make them available in Tampa by [supporting multiple "regions"](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region).  However, the multi-region version of the OneBusAway iPhone app isn't yet publicly launched.  In the mean-time, you can manually configure the existing OBA iPhone app to work with the OBA Tampa server by following the directions below.
 
 ### OneBusAway iPhone app for Tampa
 
