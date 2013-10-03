@@ -2,7 +2,7 @@ All the OneBusAway apps now automatically work in [all OneBusAway "regions"](htt
 
 The below instructions are kept for future reference, if we need to change the server that the iPhone app points to in future testing of new OneBusAway functionality.
 
-### OneBusAway iPhone app for Tampa
+### OneBusAway iPhone app
 
 You can follow these steps to get the existing OneBusAway iPhone app on the AppStore to work with an alternate OneBusAway server:
 
