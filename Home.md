@@ -31,6 +31,7 @@ The OBA Tampa deployment consists of the following components:
 The following sections discuss the specific technical details and instructions for deploying and maintaining the above components of the OBA Tampa software system.  At the bottom of the page, we include details for available third-party application programming interfaces (APIs), and well as details on available third-party apps.
 
 **UPDATE**
+
 In October 2013, we changed to using HART's official GTFS-realtime feed.  Addition info on this is available in the real-time data section below.
 
 ## Data Flow
@@ -111,6 +112,7 @@ Note that the `data-sources.xml` file in the onebusaway-transit-data-federation-
 If the HART OrbCAD database server had moved to a new servername (or database server credentials change), you can stop the existing GTFS-realtime feed, and then edit the file `C:\OneBusAway\GTFS-realtimeGenerator\config.properties` and change the `host` field to a new value.  When you restart the GTFS-realtime application, it should pick up these new values.
 
 **UPDATE**
+
 In October 2013, we changed to using HART's official GTFS-realtime feed.  To do this, we edited the `data-sources.xml` file in the onebusaway-transit-data-federation-webapp to read:
 
 ~~~
