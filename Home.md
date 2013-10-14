@@ -30,6 +30,9 @@ The OBA Tampa deployment consists of the following components:
 
 The following sections discuss the specific technical details and instructions for deploying and maintaining the above components of the OBA Tampa software system.  At the bottom of the page, we include details for available third-party application programming interfaces (APIs), and well as details on available third-party apps.
 
+**UPDATE**
+In October 2013, we changed to using HART's official GTFS-realtime feed.  Addition info on this is available in the real-time data section below.
+
 ## Data Flow
 
 As shown by the above architecture figure, data is exchanged between the different components of the system.  This section contains information on the size and frequency of data exchange.  Note that data exchange that happens within the same virtualized server doesn't have an impact on the net data input/output for that server.  Also note that the frequency of data updates for the GTFS-realtime Generator application and OneBusAway server can be adjusted.
@@ -76,16 +79,16 @@ Delete the current WAR files and folders for onebusaway-transit-data-federation 
 
 ### Adding real-time data (GTFS-realtime Feed)
 
-We're using our [HART-GTFS-realtime-Generator software](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki) to make HART's AVL data available to OBA via a GTFS-realtime feed.  This software also runs on the same server `onebusaway.forest.usf.edu`, but uses an embedded [Jetty](http://jetty.codehaus.org/jetty/) web server running on port 8088.
+We originally used our [HART-GTFS-realtime-Generator software](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki) to make HART's AVL data available to OBA via a GTFS-realtime feed.  This software ran on the same server `onebusaway.forest.usf.edu`, but used an embedded [Jetty](http://jetty.codehaus.org/jetty/) web server running on port 8088.
 
 To deploy a new version of the HART-GTFS-realtime-Generator software, the following two updated files should be placed in the `C:\OneBusAway\GTFS-realtimeGenerator\application` folder on the server:
 
 * [*cutr-gtfs-realtime-hart-1.0.1.jar*](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/blob/master/target/cutr-gtfs-realtime-hart-1.0.1.jar) - Java file that contains the HART-GTFS-realtime-Generator software (file name and link to file on Github will depend on version number)
 * *cutr-gtfs-realtime-hart-autorun.bat* - batch file that configures and starts the HART-GTFS-realtime-Generator software (The .bat file executes the cutr-gtfs-realtime-hart-1.0.1.jar file) (note that when a version number changes, you need to update this bat file to point to the new JAR file name).  Note that you can change how often the GTFS-realtime feed refreshes the transit info from HART's system by changing the `--refreshInterval=5` value (units is seconds) in this file.
 
-Currently, `cutr-gtfs-realtime-hart-autorun.bat` is executed on server startup via a Windows Task "GTFS-realtime".
+`cutr-gtfs-realtime-hart-autorun.bat` is executed on server startup via a Windows Task "GTFS-realtime".
 
-You should be able to see the GTFS-realtime feed in plain text format by visiting the below two links:
+When the feed is running, you can see the GTFS-realtime feed in plain text format by visiting the below two links:
 
 * *http://onebusaway.forest.usf.edu:8088/trip-updates?debug* - For estimate arrival time updates
 * *http://onebusaway.forest.usf.edu:8088/vehicle-positions?debug* - For vehicle positions
@@ -103,9 +106,23 @@ To change how often the OneBusAway software refreshes its real-time info from th
 
 ...would refresh the real-time data in OBA every 15 seconds.
 
-Note that the current `data-sources.xml` file in the onebusaway-transit-data-federation-webapp assumes that the GTFS-realtime feed is running on the same server as OBA, hence the `localhost` entry.  If the GTFS-realtime feed is moved to another server, this same config file will need to be updated with the new servername.  You may be able to modify this file within an existing compiled onebusaway-transit-data-federation-webapp WAR archive and redeploy the WAR to the Tomcat server.  If this approach doesn't work, you'll need to recompile the onebusaway-transit-data-federation-webapp application using the approach documented on the main OBA app modules [developer installation guide wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide), and then redeploy the newly compiled application to the Tomcat server.
+Note that the `data-sources.xml` file in the onebusaway-transit-data-federation-webapp originally assumed that the GTFS-realtime feed is running on the same server as OBA, hence the `localhost` entry.
 
-If the HART OrbCAD database server moves to a new servername (or database server credentials change), you can stop the existing GTFS-realtime feed, and then edit the file `C:\OneBusAway\GTFS-realtimeGenerator\config.properties` and change the `host` field to a new value.  When you restart the GTFS-realtime application, it should pick up these new values.
+If the HART OrbCAD database server had moved to a new servername (or database server credentials change), you can stop the existing GTFS-realtime feed, and then edit the file `C:\OneBusAway\GTFS-realtimeGenerator\config.properties` and change the `host` field to a new value.  When you restart the GTFS-realtime application, it should pick up these new values.
+
+**UPDATE**
+In October 2013, we changed to using HART's official GTFS-realtime feed.  To do this, we edited the `data-sources.xml` file in the onebusaway-transit-data-federation-webapp to read:
+
+~~~
+<bean class="org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.GtfsRealtimeSource">
+    <property name="tripUpdatesUrl" value="http://api.tampa.onebusaway.org:8088/trip-updates" />
+    <property name="vehiclePositionsUrl" value="http://api.tampa.onebusaway.org:8088/vehicle-positions" /> 
+    <!-- Optionally set the refresh interval - how often we query the URLs, in seconds (default=30) -->
+    <property name="refreshInterval" value="15" />
+</bean>
+~~~
+
+We recompiled the onebusaway-transit-data-federation-webapp application using the approach documented on the main OBA app modules [developer installation guide wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide), and then redeployed the newly compiled application to the Tomcat server.
 
 ### XWiki Server
 
