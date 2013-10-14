@@ -87,7 +87,7 @@ To deploy a new version of the HART-GTFS-realtime-Generator software, the follow
 * [*cutr-gtfs-realtime-hart-1.0.1.jar*](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/blob/master/target/cutr-gtfs-realtime-hart-1.0.1.jar) - Java file that contains the HART-GTFS-realtime-Generator software (file name and link to file on Github will depend on version number)
 * *cutr-gtfs-realtime-hart-autorun.bat* - batch file that configures and starts the HART-GTFS-realtime-Generator software (The .bat file executes the cutr-gtfs-realtime-hart-1.0.1.jar file) (note that when a version number changes, you need to update this bat file to point to the new JAR file name).  Note that you can change how often the GTFS-realtime feed refreshes the transit info from HART's system by changing the `--refreshInterval=5` value (units is seconds) in this file.
 
-`cutr-gtfs-realtime-hart-autorun.bat` is executed on server startup via a Windows Task "GTFS-realtime".
+`cutr-gtfs-realtime-hart-autorun.bat` was executed on server startup via a Windows Task "GTFS-realtime" (this task has since been disabled, since we're now using HART's official GTFS-realtime feed, as specified in the UPDATE section below).
 
 When the feed is running, you can see the GTFS-realtime feed in plain text format by visiting the below two links:
 
