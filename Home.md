@@ -32,7 +32,7 @@ The following sections discuss the specific technical details and instructions f
 
 **UPDATE**
 
-In October 2013, we changed to using HART's official GTFS-realtime feed.  Addition info on this is available in the real-time data section below.
+In October 2013, we changed to using HART's official GTFS-realtime feed.  Additional info on this is available in the real-time data section below.
 
 ## Data Flow
 
