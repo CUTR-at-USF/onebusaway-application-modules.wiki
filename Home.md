@@ -1,12 +1,16 @@
-This is project is OneBusAway software modified for a Tampa, FL deployment.
+This is project is OneBusAway software modified for a pilot deployment in Tampa, FL deployment.
 
 If you're looking for the main OneBusAway (OBA) project, please see the [OneBusAway Application Suite wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki).
 
 The below instructions discuss the specific deployment of the OBA software to the OBA Tampa server infrastructure as it was deployed for the 2012-2013 research project.  For more general instructions on how to compile the web applications using Eclipse, please see the [OBA Developer Installation Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide).
 
-## OneBusAway Tampa Website
+**UPDATE**
 
-You can find the active OneBusAway instance for Tampa, FL at http://www.usf.edu/onebusaway.
+We have transitioned the OneBusAway Tampa software to HART, and it is now available at http://tampa.onebusaway.org/.
+
+## OneBusAway Tampa Pilot
+
+You can find the active pilot OneBusAway instance at http://www.usf.edu/onebusaway.
 
 The OneBusAway software is current running on a virtualized server, onebusaway.forest.usf.edu, out of [USF's Data Center](http://it.usf.edu/services/infrastructure).
 
