@@ -10,7 +10,7 @@ For the production launch of OneBusAway Tampa in August 2013, we have transition
 
 ## OneBusAway Tampa Pilot
 
-You can find the active pilot OneBusAway instance at http://www.usf.edu/onebusaway.
+You can find the original pilot OneBusAway instance for Tampa at http://www.usf.edu/onebusaway.
 
 The OneBusAway software is current running on a virtualized server, onebusaway.forest.usf.edu, out of [USF's Data Center](http://it.usf.edu/services/infrastructure).
 
