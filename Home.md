@@ -6,7 +6,7 @@ The below instructions discuss the specific deployment of the OBA software to th
 
 **UPDATE**
 
-We have transitioned the OneBusAway Tampa software to HART, and it is now available at http://tampa.onebusaway.org/.
+For the production launch of OneBusAway Tampa in August 2013, we have transitioned the software to HART, and it is now available at http://tampa.onebusaway.org/.
 
 ## OneBusAway Tampa Pilot
 
