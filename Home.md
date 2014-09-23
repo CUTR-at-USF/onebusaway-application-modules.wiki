@@ -82,6 +82,16 @@ Stop the Tomcat server by right-clicking on the `OneBusAway - Tomcat port 80` ic
 
 Delete the current WAR files and folders for onebusaway-transit-data-federation webapp, onebusaway-api-webapp, and the onebusaway-webapp from the server directory `C:\Program Files\Apache Software Foundation\Tomcat 6.0\webapps`.  Place the 3 new WAR files in this directory, and then re-start Tomcat by right-clicking on the `OneBusAway - Tomcat port 80` icon in the lower-right hand corner of the screen and then clicking `Start service`.  This may take several minutes for the server to initialize and the website to come back up.  If 10 minutes or more have passed without a response, please check the Tomcat error log at `C:\Program Files\Apache Software Foundation\Tomcat 6.0\logs`.
 
+### Reconfigure the server context path
+
+By default, the web apps will deploy to `http://onebusaway.forest.usf.edu/onebusaway-api-webapp.
+
+If you want to change the context path they deploy to, edit the Tomcat config file `Servers/Tomcat/servers.xml` to include the following:
+
+~~~
+<Context docBase="onebusaway-api-webapp" path="/" reloadable="true" source="org.eclipse.jst.j2ee.server:onebusaway-api-webapp"/>
+~~~
+
 ### Adding real-time data (GTFS-realtime Feed)
 
 We originally used our [HART-GTFS-realtime-Generator software](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki) to make HART's AVL data available to OBA via a GTFS-realtime feed.  This software ran on the same server `onebusaway.forest.usf.edu`, but used an embedded [Jetty](http://jetty.codehaus.org/jetty/) web server running on port 8088.
