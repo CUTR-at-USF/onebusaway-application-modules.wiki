@@ -84,7 +84,7 @@ Delete the current WAR files and folders for onebusaway-transit-data-federation 
 
 ### Reconfigure the server context path
 
-By default, the web apps will deploy to `http://onebusaway.forest.usf.edu/onebusaway-api-webapp.
+By default, the web apps will deploy to context path of the project name (e.g., `http://onebusaway.forest.usf.edu/onebusaway-api-webapp).
 
 If you want to change the context path they deploy to, edit the Tomcat config file `Servers/Tomcat/servers.xml` to include the following:
 
