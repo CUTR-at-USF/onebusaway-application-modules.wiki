@@ -10,11 +10,9 @@ For the production launch of OneBusAway Tampa in August 2013, we have transition
 
 ## OneBusAway Tampa Pilot
 
-You can find the original pilot OneBusAway instance for Tampa at http://www.usf.edu/onebusaway.
+The OneBusAway software for the original Tampa pilot ran on a virtualized server, onebusaway.forest.usf.edu, out of [USF's Data Center](http://it.usf.edu/services/infrastructure).
 
-The OneBusAway software is current running on a virtualized server, onebusaway.forest.usf.edu, out of [USF's Data Center](http://it.usf.edu/services/infrastructure).
-
-Current virtualized server specs are:
+Virtualized server specs were:
 
 * Processor - Intel Xeon E7340 @2.40GHz
 * Memory - 8GB RAM
@@ -25,7 +23,7 @@ Current virtualized server specs are:
 
 <img src="https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki/OBA_Tampa_System_Architecture.png" width="816" height="488" align=center title="OneBusAway Tampa System Architecture"/>
 
-The OBA Tampa deployment consists of the following components:
+The pilot OBA Tampa deployment consisted of the following components:
 
 * OneBusAway (onebusaway-application-modules - this Github project)
 * [GTFS-realtime feed software](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki) - retrieves real-time transit data from HART's AVL system and formats it into GTFS-realtime format
